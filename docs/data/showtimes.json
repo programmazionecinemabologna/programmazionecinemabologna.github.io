@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-11-29T04:42+01:00",
+ "generated_at": "2026-11-29T15:10+01:00",
  "sources": {
   "ccb": {
    "ok": true,
-   "count": 120
+   "count": 117
   },
   "cineteca": {
    "ok": true,
@@ -11,7 +11,7 @@
   },
   "popup": {
    "ok": true,
-   "count": 94
+   "count": 93
   },
   "galliera": {
    "ok": true,
@@ -130,21 +130,6 @@
  ],
  "shows": [
   {
-   "cinema": "odeon",
-   "sala": "Sala A",
-   "title": "Fjord",
-   "director": "Cristian Mungiu",
-   "start": "2026-11-29T10:00+01:00",
-   "vos": true,
-   "tags": [
-    "Matinée"
-   ],
-   "buy": "https://odeon.ccb.18tickets.it/film/fjord_2026/858250#sala",
-   "info": "https://www.circuitocinemabologna.it/film/fjord/",
-   "image": "https://www.circuitocinemabologna.it/wp-content/uploads/rCYzSP07jCA1HuFvrwgaEAPHitT.webp",
-   "film": "https://www.circuitocinemabologna.it/film/fjord"
-  },
-  {
    "cinema": "lumiere",
    "sala": "Sala Scorsese",
    "title": "Fjord",
@@ -155,7 +140,7 @@
     "Prima visione"
    ],
    "ita": false,
-   "buy": "https://lumiere.cinetecabologna.18tickets.it/film/101656",
+   "buy": null,
    "info": "https://cinetecadibologna.it/programmazione/proiezione/fjord/?repeat=23857",
    "image": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/10/coverlg.jpg",
    "film": "https://cinetecadibologna.it/programmazione/proiezione/fjord"
@@ -173,40 +158,10 @@
     "Introduce Gian Luca Farinelli"
    ],
    "ita": false,
-   "buy": "https://modernissimo.cinetecabologna.18tickets.it/film/93866/42cd4445-4040-4bd6-8537-5b40e776d9a7#theater-init",
+   "buy": null,
    "info": "https://cinetecadibologna.it/programmazione/proiezione/digger/?repeat=23437",
    "image": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/09/digger.image-24221115387a40d0a59be9e44bf16fd9.jpg",
    "film": "https://cinetecadibologna.it/programmazione/proiezione/digger"
-  },
-  {
-   "cinema": "odeon",
-   "sala": "Sala C",
-   "title": "Chao",
-   "director": "Yasuhiro Aoki",
-   "start": "2026-11-29T10:45+01:00",
-   "vos": false,
-   "tags": [
-    "Matinée"
-   ],
-   "buy": "https://odeon.ccb.18tickets.it/film/chao_2025-a0bfad3a-2ce1-49e4-9178-1910ff6e1719/836729#sala",
-   "info": "https://www.circuitocinemabologna.it/film/chao/",
-   "image": "https://www.circuitocinemabologna.it/wp-content/uploads/tsItQhylPPcoD5qtEHfsG5Pm4mH.webp",
-   "film": "https://www.circuitocinemabologna.it/film/chao"
-  },
-  {
-   "cinema": "arlecchino",
-   "sala": null,
-   "title": "You can see everything",
-   "director": "Nathan Fielder, Lance Oppenheim",
-   "start": "2026-11-29T11:00+01:00",
-   "vos": true,
-   "tags": [
-    "Eventospeciale"
-   ],
-   "buy": "https://arlecchino.popupcinema.18tickets.it/film/124326/5e6c7c9b-8cf7-4e13-8921-50bfc6eb9472#theater-init",
-   "info": "https://arlecchino.popupcinema.18tickets.it/film/124326",
-   "image": "https://cdn.18tickets.net/ccb/uploads/film/playbill/124326/standard_f364dca4-462a-480e-9acb-69fa41858838.jpg",
-   "film": "https://arlecchino.popupcinema.18tickets.it/film/124326"
   },
   {
    "cinema": "lumiere",
@@ -219,26 +174,10 @@
     "Prima visione"
    ],
    "ita": false,
-   "buy": "https://lumiere.cinetecabologna.18tickets.it/film/112940",
+   "buy": null,
    "info": "https://cinetecadibologna.it/programmazione/proiezione/storie-parallele/?repeat=23893",
    "image": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/11/Storie-parallele.jpg",
    "film": "https://cinetecadibologna.it/programmazione/proiezione/storie-parallele"
-  },
-  {
-   "cinema": "odeon",
-   "sala": "Sala B",
-   "title": "La storia della principessa splendente",
-   "director": "Isao Takahata",
-   "start": "2026-11-29T11:00+01:00",
-   "vos": true,
-   "tags": [
-    "Matinée",
-    "Rassegna"
-   ],
-   "buy": "https://odeon.ccb.18tickets.it/film/la-storia-della-principessa-splendente-ried-2024-_2013-4b4b7ddd-6c3e-4c33-b6ce-c40ba6f78daf/870285#sala",
-   "info": "https://www.circuitocinemabologna.it/film/la-storia-della-principessa-splendente-ried-2024/",
-   "image": "https://www.circuitocinemabologna.it/wp-content/uploads/imUJOrtNf8EWameChpaRLXSaX4w.webp",
-   "film": "https://www.circuitocinemabologna.it/film/la-storia-della-principessa-splendente-ried-2024"
   },
   {
    "cinema": "bristol",
@@ -4792,17 +4731,6 @@
   }
  ],
  "films": {
-  "https://www.circuitocinemabologna.it/film/fjord": {
-   "cast": "Sebastian Stan, Renate Reinsve, Lisa Carlehed, Ellen Dorrit Petersen, Lisa Loven Kongsli, Henrikke Lund Olsen, Markus Tønseth, Vanessa Ceban, Jonathan Ciprian Breazu, Christian Rubeck",
-   "country": "Romania",
-   "duration": 146,
-   "genre": "Drammatico",
-   "plot": "I Gheorghiu, una devota coppia rumeno-norvegese, si trasferiscono in un villaggio situato in un fiordo remoto, dove stringono amicizia con i vicini, gli Halberg. I loro figli si avvicinano nonostante le diverse educazioni ricevute. Quando l'adolescente Elia Gheorghiu si presenta a scuola con alcuni lividi sul corpo, la comunità si chiede se l'educazione tradizionale che i figli Gheorghiu ricevono dai genitori possa avere a che fare con la cosa.",
-   "trailer": "https://www.youtube.com/watch?v=4L8XzvLxyuY",
-   "still": "https://www.circuitocinemabologna.it/wp-content/uploads/rCYzSP07jCA1HuFvrwgaEAPHitT.webp",
-   "fetched_at": "2026-11-22T21:43+01:00",
-   "poster": "https://www.circuitocinemabologna.it/wp-content/uploads/rCYzSP07jCA1HuFvrwgaEAPHitT.webp"
-  },
   "https://cinetecadibologna.it/programmazione/proiezione/fjord": {
    "country": "Norvegia, Romania, Svezia, Finlandia, Danimarca, Francia",
    "year": 2026,
@@ -4823,27 +4751,6 @@
    "still": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/09/digger.image-24221115387a40d0a59be9e44bf16fd9-1200x630.jpg",
    "fetched_at": "2026-11-27T02:00+01:00"
   },
-  "https://www.circuitocinemabologna.it/film/chao": {
-   "cast": "Kenta Miyake, Oji Suzuka, Anna Yamada",
-   "country": "Giappone",
-   "duration": 90,
-   "genre": "Animazione",
-   "plot": "In un mondo futuristico in cui umani e sirene convivono, la vita di un tranquillo impiegato di una compagnia navale viene sconvolta quando riceve improvvisamente una proposta di matrimonio da Chao, la principessa del regno delle sirene. Senza avere il tempo di capire cosa stia succedendo, Stephan si ritrova a vivere con l’imprevedibile e genuina Chao.",
-   "trailer": "https://www.youtube.com/watch?v=pw9SeB7nWI8",
-   "still": "https://www.circuitocinemabologna.it/wp-content/uploads/tsItQhylPPcoD5qtEHfsG5Pm4mH.webp",
-   "fetched_at": "2026-11-22T21:43+01:00",
-   "poster": "https://www.circuitocinemabologna.it/wp-content/uploads/tsItQhylPPcoD5qtEHfsG5Pm4mH.webp"
-  },
-  "https://arlecchino.popupcinema.18tickets.it/film/124326": {
-   "year": 2026,
-   "cast": "Elizabeth Holmes Trama Trentaquattro giorni prima di entrare in carcere per scontare una condanna per frode, Elizabeth Holmes, fondatrice della startup Theranos, invita una troupe a documentare ogni suo movimento. Quello che comincia come un ritratto intimo si trasforma in un viaggio di tre anni, nel quale la relazione tra chi filma e chi viene filmato rende sempre più incerto il confine tra osservazione e messa in scena. Info 174 min",
-   "plot": "Trentaquattro giorni prima di entrare in carcere per scontare una condanna per frode, Elizabeth Holmes, fondatrice della startup Theranos, invita una troupe a documentare ogni suo movimento. Quello che comincia come un ritratto intimo si trasforma in un viaggio di tre anni, nel quale la relazione tra chi filma e chi viene filmato rende sempre più incerto il confine tra osservazione e messa in scena.",
-   "duration": 174,
-   "poster": "https://cdn.18tickets.net/ccb/uploads/film/playbill/124326/standard_f364dca4-462a-480e-9acb-69fa41858838.jpg",
-   "fetched_at": "2026-11-22T21:43+01:00",
-   "wd_checked": true,
-   "country": "Stati Uniti"
-  },
   "https://cinetecadibologna.it/programmazione/proiezione/storie-parallele": {
    "country": "Francia, Belgio, Italia",
    "year": 2026,
@@ -4853,17 +4760,6 @@
    "trailer": "https://www.youtube.com/watch?v=uOC5yhEYNCE",
    "still": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/11/Storie-parallele-1200x630.jpg",
    "fetched_at": "2026-11-26T01:59+01:00"
-  },
-  "https://www.circuitocinemabologna.it/film/la-storia-della-principessa-splendente-ried-2024": {
-   "cast": "Aki Asakura, Takeo Chii, Atsuko Takahata, Tomoko Tabata, Shinosuke Tatekawa, Hikaru Ijūin, Ryudo Uzaki, Shichinosuke Nakamura, Isao Hashizume, Yukiji Asaoka, Tamaki Kojo, Yuji Miyake",
-   "country": "Giappone",
-   "duration": 137,
-   "genre": "Animazione",
-   "plot": "Kaguya, minuscola creatura arrivata dalla Luna e trovata in una canna di bambù da un vecchio tagliatore, viene accolta e cresciuta come una figlia dal tagliabambù e sua moglie. La piccola cresce a vista d’occhio, affascinando tutti quelli che entrano in contatto con lei, fino a diventare una splendida giovane donna. Molti sono i suoi pretendenti, ma nessuno è in grado di portarle quello che davvero desidera, e nessuno, nemmeno l’Imperatore, riesce a conquistare il suo cuore…",
-   "trailer": "https://www.youtube.com/watch?v=VWAqnUnN0Xk",
-   "still": "https://www.circuitocinemabologna.it/wp-content/uploads/imUJOrtNf8EWameChpaRLXSaX4w.webp",
-   "fetched_at": "2026-11-22T21:43+01:00",
-   "poster": "https://www.circuitocinemabologna.it/wp-content/uploads/imUJOrtNf8EWameChpaRLXSaX4w.webp"
   },
   "https://bristol.popupcinema.18tickets.it/film/126603": {
    "year": 2026,
@@ -5060,6 +4956,16 @@
    "still": "https://www.circuitocinemabologna.it/wp-content/uploads/foto-l-estranea-2-low.jpg",
    "fetched_at": "2026-11-22T21:43+01:00",
    "poster": "https://www.circuitocinemabologna.it/wp-content/uploads/foto-l-estranea-2-low.jpg"
+  },
+  "https://arlecchino.popupcinema.18tickets.it/film/124326": {
+   "year": 2026,
+   "cast": "Elizabeth Holmes Trama Trentaquattro giorni prima di entrare in carcere per scontare una condanna per frode, Elizabeth Holmes, fondatrice della startup Theranos, invita una troupe a documentare ogni suo movimento. Quello che comincia come un ritratto intimo si trasforma in un viaggio di tre anni, nel quale la relazione tra chi filma e chi viene filmato rende sempre più incerto il confine tra osservazione e messa in scena. Info 174 min",
+   "plot": "Trentaquattro giorni prima di entrare in carcere per scontare una condanna per frode, Elizabeth Holmes, fondatrice della startup Theranos, invita una troupe a documentare ogni suo movimento. Quello che comincia come un ritratto intimo si trasforma in un viaggio di tre anni, nel quale la relazione tra chi filma e chi viene filmato rende sempre più incerto il confine tra osservazione e messa in scena.",
+   "duration": 174,
+   "poster": "https://cdn.18tickets.net/ccb/uploads/film/playbill/124326/standard_f364dca4-462a-480e-9acb-69fa41858838.jpg",
+   "fetched_at": "2026-11-22T21:43+01:00",
+   "wd_checked": true,
+   "country": "Stati Uniti"
   },
   "https://cinetecadibologna.it/programmazione/proiezione/les-plages-dagnes": {
    "country": "Francia",
