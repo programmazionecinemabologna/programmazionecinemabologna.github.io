@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-28T22:43+01:00",
+ "generated_at": "2026-11-29T04:42+01:00",
  "sources": {
   "ccb": {
    "ok": true,
@@ -7,11 +7,11 @@
   },
   "cineteca": {
    "ok": true,
-   "count": 104
+   "count": 93
   },
   "popup": {
    "ok": true,
-   "count": 95
+   "count": 94
   },
   "galliera": {
    "ok": true,
@@ -129,275 +129,6 @@
   }
  ],
  "shows": [
-  {
-   "cinema": "modernissimo",
-   "sala": null,
-   "title": "America inquieta. ‘Minnie e Moskowitz’ e la nuova Hollywood degli outsider",
-   "director": null,
-   "start": "2026-11-28T10:30+01:00",
-   "vos": false,
-   "tags": [
-    "Appuntamento",
-    "New Hollywood"
-   ],
-   "ita": false,
-   "buy": null,
-   "info": "https://cinetecadibologna.it/programmazione/proiezione/america-inquieta-minnie-e-moskowitz-e-la-nuova-hollywood-degli-outsider/?repeat=23284",
-   "image": "https://cinetecadibologna.it/programmazione/wp-content/uploads/sites/2/2026/10/large_big_minnie_et_moskowitz_1200x675_2.jpg",
-   "film": "https://cinetecadibologna.it/programmazione/proiezione/america-inquieta-minnie-e-moskowitz-e-la-nuova-hollywood-degli-outsider"
-  },
-  {
-   "cinema": "lumiere",
-   "sala": "Sala Scorsese",
-   "title": "Storie parallele",
-   "director": "Asghar Farhadi",
-   "start": "2026-11-28T14:30+01:00",
-   "vos": true,
-   "tags": [
-    "Prima visione"
-   ],
-   "ita": false,
-   "buy": null,
-   "info": "https://cinetecadibologna.it/programmazione/proiezione/storie-parallele/?repeat=23891",
-   "image": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/11/Storie-parallele.jpg",
-   "film": "https://cinetecadibologna.it/programmazione/proiezione/storie-parallele"
-  },
-  {
-   "cinema": "lumiere",
-   "sala": "Sala Mastroianni",
-   "title": "Fjord",
-   "director": "Cristian Mungiu",
-   "start": "2026-11-28T14:45+01:00",
-   "vos": true,
-   "tags": [
-    "Prima visione"
-   ],
-   "ita": false,
-   "buy": null,
-   "info": "https://cinetecadibologna.it/programmazione/proiezione/fjord/?repeat=23854",
-   "image": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/10/coverlg.jpg",
-   "film": "https://cinetecadibologna.it/programmazione/proiezione/fjord"
-  },
-  {
-   "cinema": "modernissimo",
-   "sala": null,
-   "title": "La città incantata",
-   "director": "Hayao Miyazaki",
-   "start": "2026-11-28T15:30+01:00",
-   "vos": false,
-   "tags": [
-    "Sold out",
-    "Schermi e Lavagne"
-   ],
-   "ita": false,
-   "buy": null,
-   "info": "https://cinetecadibologna.it/programmazione/proiezione/la-citta-incantata/?repeat=23285",
-   "image": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2022/08/la-citta-incantata.jpg",
-   "film": "https://cinetecadibologna.it/programmazione/proiezione/la-citta-incantata"
-  },
-  {
-   "cinema": "cervi",
-   "sala": null,
-   "title": "La Gradiva",
-   "director": "Marine Atlan",
-   "start": "2026-11-28T16:15+01:00",
-   "vos": true,
-   "tags": [
-    "Prima visione"
-   ],
-   "ita": false,
-   "buy": null,
-   "info": "https://cinetecadibologna.it/programmazione/proiezione/la-gradiva/?repeat=23870",
-   "image": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/10/La-Gradiva-scaled.jpg",
-   "film": "https://cinetecadibologna.it/programmazione/proiezione/la-gradiva"
-  },
-  {
-   "cinema": "lumiere",
-   "sala": "Sala Scorsese",
-   "title": "Fjord",
-   "director": "Cristian Mungiu",
-   "start": "2026-11-28T17:00+01:00",
-   "vos": true,
-   "tags": [
-    "Prima visione"
-   ],
-   "ita": false,
-   "buy": null,
-   "info": "https://cinetecadibologna.it/programmazione/proiezione/fjord/?repeat=23855",
-   "image": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/10/coverlg.jpg",
-   "film": "https://cinetecadibologna.it/programmazione/proiezione/fjord"
-  },
-  {
-   "cinema": "lumiere",
-   "sala": "Sala Mastroianni",
-   "title": "Wild Horse Nine",
-   "director": "Martin McDonagh",
-   "start": "2026-11-28T17:30+01:00",
-   "vos": true,
-   "tags": [
-    "Prima visione"
-   ],
-   "ita": false,
-   "buy": null,
-   "info": "https://cinetecadibologna.it/programmazione/proiezione/wild-horse-nine/?repeat=23836",
-   "image": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/10/Wild-Horse-Nine.jpg",
-   "film": "https://cinetecadibologna.it/programmazione/proiezione/wild-horse-nine"
-  },
-  {
-   "cinema": "modernissimo",
-   "sala": null,
-   "title": "Talk con Kiana Hayeri – Children Who Do Not Exist",
-   "director": null,
-   "start": "2026-11-28T18:00+01:00",
-   "vos": false,
-   "tags": [
-    "Appuntamento"
-   ],
-   "ita": false,
-   "buy": null,
-   "info": "https://cinetecadibologna.it/programmazione/proiezione/talk-con-kiana-hayeri/?repeat=23112",
-   "image": "https://cinetecadibologna.it/programmazione/wp-content/uploads/sites/2/2026/10/image-4-e1792148818968.webp",
-   "film": "https://cinetecadibologna.it/programmazione/proiezione/talk-con-kiana-hayeri"
-  },
-  {
-   "cinema": "cervi",
-   "sala": null,
-   "title": "Look Back",
-   "director": "Hirokazu Koreeda",
-   "start": "2026-11-28T19:00+01:00",
-   "vos": true,
-   "tags": [
-    "Prima visione"
-   ],
-   "ita": false,
-   "buy": null,
-   "info": "https://cinetecadibologna.it/programmazione/proiezione/look-back/?repeat=23879",
-   "image": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/11/Look-Back.jpg",
-   "film": "https://cinetecadibologna.it/programmazione/proiezione/look-back"
-  },
-  {
-   "cinema": "lumiere",
-   "sala": "Sala Mastroianni",
-   "title": "Storie parallele",
-   "director": "Asghar Farhadi",
-   "start": "2026-11-28T19:45+01:00",
-   "vos": true,
-   "tags": [
-    "Prima visione"
-   ],
-   "ita": false,
-   "buy": null,
-   "info": "https://cinetecadibologna.it/programmazione/proiezione/storie-parallele/?repeat=23892",
-   "image": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/11/Storie-parallele.jpg",
-   "film": "https://cinetecadibologna.it/programmazione/proiezione/storie-parallele"
-  },
-  {
-   "cinema": "lumiere",
-   "sala": "Sala Scorsese",
-   "title": "Wild Horse Nine",
-   "director": "Martin McDonagh",
-   "start": "2026-11-28T19:45+01:00",
-   "vos": true,
-   "tags": [
-    "Prima visione"
-   ],
-   "ita": false,
-   "buy": null,
-   "info": "https://cinetecadibologna.it/programmazione/proiezione/wild-horse-nine/?repeat=23837",
-   "image": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/10/Wild-Horse-Nine.jpg",
-   "film": "https://cinetecadibologna.it/programmazione/proiezione/wild-horse-nine"
-  },
-  {
-   "cinema": "modernissimo",
-   "sala": null,
-   "title": "La città dei vivi",
-   "director": "Edoardo Gabbriellini",
-   "start": "2026-11-28T19:45+01:00",
-   "vos": false,
-   "tags": [
-    "Cinema del presente"
-   ],
-   "ita": true,
-   "buy": null,
-   "info": "https://cinetecadibologna.it/programmazione/proiezione/la-citta-dei-vivi/?repeat=23286",
-   "image": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/09/la-citta-dei-vivi.jpg",
-   "film": "https://cinetecadibologna.it/programmazione/proiezione/la-citta-dei-vivi"
-  },
-  {
-   "cinema": "cervi",
-   "sala": null,
-   "title": "La Gradiva",
-   "director": "Marine Atlan",
-   "start": "2026-11-28T21:00+01:00",
-   "vos": true,
-   "tags": [
-    "Prima visione"
-   ],
-   "ita": false,
-   "buy": null,
-   "info": "https://cinetecadibologna.it/programmazione/proiezione/la-gradiva/?repeat=23871",
-   "image": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/10/La-Gradiva-scaled.jpg",
-   "film": "https://cinetecadibologna.it/programmazione/proiezione/la-gradiva"
-  },
-  {
-   "cinema": "modernissimo",
-   "sala": null,
-   "title": "Goksung – La presenza del diavolo",
-   "director": "Na Hong-jin",
-   "start": "2026-11-28T21:45+01:00",
-   "vos": true,
-   "tags": [],
-   "ita": false,
-   "buy": "https://modernissimo.cinetecabologna.18tickets.it/film/102215",
-   "info": "https://cinetecadibologna.it/programmazione/proiezione/goksung-la-presenza-del-diavolo/?repeat=23287",
-   "image": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/10/goksung.jpg",
-   "film": "https://cinetecadibologna.it/programmazione/proiezione/goksung-la-presenza-del-diavolo"
-  },
-  {
-   "cinema": "lumiere",
-   "sala": "Sala Scorsese",
-   "title": "Fjord",
-   "director": "Cristian Mungiu",
-   "start": "2026-11-28T22:00+01:00",
-   "vos": true,
-   "tags": [
-    "Prima visione"
-   ],
-   "ita": false,
-   "buy": "https://lumiere.cinetecabologna.18tickets.it/film/101656",
-   "info": "https://cinetecadibologna.it/programmazione/proiezione/fjord/?repeat=23856",
-   "image": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/10/coverlg.jpg",
-   "film": "https://cinetecadibologna.it/programmazione/proiezione/fjord"
-  },
-  {
-   "cinema": "lumiere",
-   "sala": "Sala Mastroianni",
-   "title": "Wild Horse Nine",
-   "director": "Martin McDonagh",
-   "start": "2026-11-28T22:15+01:00",
-   "vos": true,
-   "tags": [
-    "Prima visione"
-   ],
-   "ita": false,
-   "buy": "https://lumiere.cinetecabologna.18tickets.it/film/100367",
-   "info": "https://cinetecadibologna.it/programmazione/proiezione/wild-horse-nine/?repeat=23838",
-   "image": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/10/Wild-Horse-Nine.jpg",
-   "film": "https://cinetecadibologna.it/programmazione/proiezione/wild-horse-nine"
-  },
-  {
-   "cinema": "medica",
-   "sala": null,
-   "title": "Hunger games l’alba sulla mietitura",
-   "director": "Francis Lawrence",
-   "start": "2026-11-28T22:15+01:00",
-   "vos": true,
-   "tags": [],
-   "buy": "https://medica.popupcinema.18tickets.it/film/131058/1bcd6737-9d71-4b70-886a-65f6beee5872#theater-init",
-   "info": "https://medica.popupcinema.18tickets.it/film/131058",
-   "image": "https://cdn.18tickets.net/ccb/uploads/film/playbill/131058/standard_e3f1f6d5-e7c8-469a-a3c2-308dcf456192.jpg",
-   "film": "https://medica.popupcinema.18tickets.it/film/131058"
-  },
   {
    "cinema": "odeon",
    "sala": "Sala A",
@@ -4426,6 +4157,51 @@
    "film": "https://medica.popupcinema.18tickets.it/film/134391"
   },
   {
+   "cinema": "modernissimo",
+   "sala": null,
+   "title": "Solaris",
+   "director": "Andrej Tarkovskij",
+   "start": "2026-12-08T10:30+01:00",
+   "vos": true,
+   "tags": [],
+   "ita": false,
+   "buy": "https://modernissimo.cinetecabologna.18tickets.it/film/8207",
+   "info": "https://cinetecadibologna.it/programmazione/proiezione/solaris/?repeat=23708",
+   "image": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2021/09/mk2_solaris3.jpg",
+   "film": "https://cinetecadibologna.it/programmazione/proiezione/solaris"
+  },
+  {
+   "cinema": "modernissimo",
+   "sala": null,
+   "title": "Pesciolino & Superverme",
+   "director": "Alex Bain, Andy Martin, Jac Hamman e Sarah Scrimgeour",
+   "start": "2026-12-08T16:00+01:00",
+   "vos": false,
+   "tags": [],
+   "ita": false,
+   "buy": "https://modernissimo.cinetecabologna.18tickets.it/film/101918",
+   "info": "https://cinetecadibologna.it/programmazione/proiezione/pesciolino-superverme/?repeat=23709",
+   "image": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/09/MLP_SW_Episodic_Stills_CrowandSuperwormStandoff.png",
+   "film": "https://cinetecadibologna.it/programmazione/proiezione/pesciolino-superverme"
+  },
+  {
+   "cinema": "modernissimo",
+   "sala": null,
+   "title": "Fuksas. Da tutta la vita",
+   "director": "Elisa Fuksas",
+   "start": "2026-12-08T17:00+01:00",
+   "vos": false,
+   "tags": [
+    "Evento speciale",
+    "Uno sguardo al documentario"
+   ],
+   "ita": true,
+   "buy": "https://modernissimo.cinetecabologna.18tickets.it/film/111191?ref_date=2026-12-08",
+   "info": "https://cinetecadibologna.it/programmazione/proiezione/fuksas-da-tutta-la-vita/?repeat=23710",
+   "image": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/11/1783433681365-e1795086820814.jpg",
+   "film": "https://cinetecadibologna.it/programmazione/proiezione/fuksas-da-tutta-la-vita"
+  },
+  {
    "cinema": "medica",
    "sala": null,
    "title": "Club kid",
@@ -4439,6 +4215,38 @@
    "info": "https://medica.popupcinema.18tickets.it/film/134391",
    "image": "https://cdn.18tickets.net/ccb/uploads/film/playbill/134391/standard_227acb41-1b0f-46b5-a202-b79fb1740789.jpg",
    "film": "https://medica.popupcinema.18tickets.it/film/134391"
+  },
+  {
+   "cinema": "modernissimo",
+   "sala": null,
+   "title": "Bianca",
+   "director": "Nanni Moretti",
+   "start": "2026-12-08T19:45+01:00",
+   "vos": false,
+   "tags": [
+    "Omaggio a Nanni Moretti"
+   ],
+   "ita": true,
+   "buy": "https://modernissimo.cinetecabologna.18tickets.it/film/6885",
+   "info": "https://cinetecadibologna.it/programmazione/proiezione/bianca/?repeat=23713",
+   "image": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2020/09/bianca.jpg",
+   "film": "https://cinetecadibologna.it/programmazione/proiezione/bianca"
+  },
+  {
+   "cinema": "modernissimo",
+   "sala": null,
+   "title": "Velluto blu",
+   "director": "David Lynch",
+   "start": "2026-12-08T21:30+01:00",
+   "vos": true,
+   "tags": [
+    "Best of Il Cinema Ritrovato"
+   ],
+   "ita": false,
+   "buy": "https://modernissimo.cinetecabologna.18tickets.it/film/4347",
+   "info": "https://cinetecadibologna.it/programmazione/proiezione/velluto-blu/?repeat=23714",
+   "image": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2022/12/Blue-Velvet-3_da-Criterion-e1671478935917.jpg",
+   "film": "https://cinetecadibologna.it/programmazione/proiezione/velluto-blu"
   },
   {
    "cinema": "medica",
@@ -4984,99 +4792,6 @@
   }
  ],
  "films": {
-  "https://cinetecadibologna.it/programmazione/proiezione/america-inquieta-minnie-e-moskowitz-e-la-nuova-hollywood-degli-outsider": {
-   "plot": "Lezione di Roy Menarini A partire da Minnie e Moskowitz , un viaggio nel cinema americano tra fine anni Sessanta e anni Settanta, quando Hollywood smette di raccontare solo i vincenti e apre le porte a storie irregolari, solitudini urbane e fughe senza meta. Il film di Cassavetes diventa il punto d’ingresso per una stagione segnata da libertà espressiva e controcultura. Da Easy Rider a Mean Streets , passando attraverso Cimino, Coppola, Friedkin, Polanski e tanti altri, la New Hollywood appare come un laboratorio elettrico e vitale, cui tornare con nuovi strumenti.",
-   "still": "https://cinetecadibologna.it/programmazione/wp-content/uploads/sites/2/2026/10/large_big_minnie_et_moskowitz_1200x675_2-1200x630.jpg",
-   "fetched_at": "2026-11-26T16:07+01:00"
-  },
-  "https://cinetecadibologna.it/programmazione/proiezione/storie-parallele": {
-   "country": "Francia, Belgio, Italia",
-   "year": 2026,
-   "duration": 139,
-   "cast": "Vincent Cassel, Isabelle Huppert, Virginie Efira e Pierre Niney",
-   "plot": "Una solitaria romanziera parigina trova l’ispirazione spiando nell’appartamento di fronte. È l’innesco di una catena di eventi che riscrive vite e relazioni di tutti i personaggi coinvolti. È tratto dal Decalogo 6 di Krzysztof Kieślowski il nuovo film dell’iraniano Asghar Farhadi, il terzo girato in Europa, ma è anche un omaggio ad Alfred Hitchcock. Tra osservazione umana e tensione drammatica, il regista di Una separazione e Un eroe riflette sul processo creativo esplorando la permeabilità del confine tra realtà e finzione, immaginazione e falsificazione. Con un cast di star francesi guidato da Isabelle Huppert.",
-   "trailer": "https://www.youtube.com/watch?v=uOC5yhEYNCE",
-   "still": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/11/Storie-parallele-1200x630.jpg",
-   "fetched_at": "2026-11-26T01:59+01:00"
-  },
-  "https://cinetecadibologna.it/programmazione/proiezione/fjord": {
-   "country": "Norvegia, Romania, Svezia, Finlandia, Danimarca, Francia",
-   "year": 2026,
-   "duration": 146,
-   "cast": "Renate Reinsve",
-   "plot": "“Famiglia evangelista dalla Romania alla Norvegia, causa lavoro. L’affidamento della prole (cinque bimbi, con un neonato) è tolto ai genitori (Stan e Reinsve), a causa di un livido sul volto della figlia adolescente: la loro educazione rigida (no a device e musica, sì a punizioni) non è adatta a un paese laico e progressista. Le destre protestano. Con il solito realismo lucido e sardonico Mungiu mette a paradossale processo una cultura subdola che, tramite la lingua della burocrazia, impone la propria verità” (Giorgio Sangiorgio). Palma d’Oro a Cannes 2026, seconda per il regista rumeno diciassette anni dopo 4 mesi, 3 settimane, 2 giorni .",
-   "trailer": "https://www.youtube.com/watch?v=frg59VOungA",
-   "still": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/10/coverlg-1200x630.jpg",
-   "fetched_at": "2026-11-25T02:25+01:00"
-  },
-  "https://cinetecadibologna.it/programmazione/proiezione/la-citta-incantata": {
-   "country": "Giappone",
-   "year": 2001,
-   "duration": 122,
-   "plot": "Il punto più alto della composizione di Miyazaki. La perigliosa avventura della piccola Chihiro, entrata in un mondo fiabesco popolato da creature fantastiche, ha conquistato l’Orso d’Oro a Berlino e il primo Oscar per l’animazione mai assegnato a un anime . “Ispirato alle divinità e alle magie della tradizione nipponica, il film è un incanto da cima a fondo” (Tullio Kezich), che unisce alla strabiliante bellezza delle invenzioni visive la forza aggiuntiva di un apologo buono per grandi e piccini. Animazione. Dagli 8 anni in su",
-   "still": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2022/08/la-citta-incantata.jpg",
-   "fetched_at": "2026-11-26T16:07+01:00"
-  },
-  "https://cinetecadibologna.it/programmazione/proiezione/la-gradiva": {
-   "country": "Francia, Italia",
-   "year": 2026,
-   "duration": 145,
-   "plot": "È l'ultimo anno del liceo pubblico francese e una scolaresca va in gita a Pompei, accompagnata dall'insegnante di latino.[...] La Gradiva , una coproduzione italo-francese con un cast di giovanissimi d'oltralpe, è la storia di un gruppo di adolescenti sulle soglie della vita adulta, vicini alla scelta - universitaria o di avviamento professionale - che darà forma al loro futuro, relegandoli in uno dei gironi socioeconomici di un mondo sempre più a compartimenti stagni.[...] Marine Atlan entra nella loro confusione e segue i loro sbandamenti, in un'illustrazione della condizione umana a 18 anni, ingenerosa verso tutti, anche gli adulti che accompagnano l'uscita obbligatoria dall'adolescenza. (Paola Casella, Mymovies.it)",
-   "trailer": "https://www.youtube.com/watch?v=5yY6V9MbEoE",
-   "still": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/10/La-Gradiva-1200x630.jpg",
-   "fetched_at": "2026-11-22T21:43+01:00"
-  },
-  "https://cinetecadibologna.it/programmazione/proiezione/wild-horse-nine": {
-   "country": "GB, USA",
-   "year": 2026,
-   "duration": 118,
-   "cast": "Sam Rockwell, John Malkovich e Steve Buscemi",
-   "plot": "Due agenti della CIA lasciano il Cile poco prima del golpe contro Allende per una gita sull’isola di Pasqua, ma il loro non è un viaggio di piacere. Dopo Tre manifesti a Ebbing, Missouri e Gli spiriti dell’isola , McDonagh si conferma “uno dei più ispirati cantori cinematografici della brutalità e dell’imprevedibilità dell’esistenza. […] Wild Horse Nine gioca, infatti, in maniera brillante col genere spionistico […] e nel frattempo si stratifica progressivamente e si trasforma in un apologo tragico e politico. […] Si muore dal ridere, mentre si assiste allo spettacolo di un confronto senza vincitori possibili, che riflette amaramente sugli abusi del potere” (Marianna Cappi). Coppa Volpi a Venezia 2026 per John Malkovich, irresistibile in coppia con Sam Rockwell.",
-   "trailer": "https://www.youtube.com/watch?v=kqxuamKxRTo",
-   "still": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/10/Wild-Horse-Nine-1200x630.jpg",
-   "fetched_at": "2026-11-22T21:43+01:00"
-  },
-  "https://cinetecadibologna.it/programmazione/proiezione/talk-con-kiana-hayeri": {
-   "plot": "Fotografa iraniano-canadese, vincitrice del World Press Photo nel 2025 e nel 2026, Kiana Hayeri presenta Children Who Do Not Exist , il lavoro premiato quest’anno che racconta la storia di una madre kenyota e della figlia nata in Arabia Saudita, rimasta per anni senza documenti e senza riconoscimento legale. Attraverso una fotografia intima e profondamente umana, Hayeri affronta temi come migrazione, diritti e identità, dando voce a storie spesso invisibili. Evento con la partecipazione di FUJIFILM Italia. Ore 11.00–12.00 – Galleria Modernissimo: visita guidata alla mostra World Press Photo 2026 con Fulvio Bugani e Kiana Hayeri. Evento nell'ambito della mostra World Press Photo 2026 (Galleria Modernissimo, 28 ottobre - 29 novembre), con il sostengo di FUJIFILM Italia. Dettagli e info contatti: Tel: +39 051 2194150 Email: biglietteriamodernissimo@cineteca.bologna.it",
-   "still": "https://cinetecadibologna.it/programmazione/wp-content/uploads/sites/2/2026/10/image-4-940x630.webp",
-   "fetched_at": "2026-11-26T16:07+01:00"
-  },
-  "https://cinetecadibologna.it/programmazione/proiezione/look-back": {
-   "country": "Giappone",
-   "year": 2026,
-   "duration": 100,
-   "plot": "Fujino, adolescente determinata e piena di talento, sogna di diventare una mangaka. Kyomoto, schiva e solitaria, vive quasi sempre chiusa nella sua stanza, dedicando ogni istante al disegno. Unite dalla stessa passione, le due ragazze, cresciute in una piccola città, inseguono per tredici anni il sogno di diventare autrici di manga.",
-   "trailer": "https://www.youtube.com/watch?v=ILBDFlYMGAY",
-   "still": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/11/Look-Back-1200x630.jpg",
-   "fetched_at": "2026-11-22T21:43+01:00"
-  },
-  "https://cinetecadibologna.it/programmazione/proiezione/la-citta-dei-vivi": {
-   "country": "Italia",
-   "year": 2026,
-   "duration": 103,
-   "plot": "Luca ha ventitré anni. Vive in una famiglia che lo ha adottato e che lo ama. Si muove tra la periferia e il centro con i suoi amici e ha una ragazza di cui è innamorato. Mentre cerca di capire chi vuole essere, conduce una doppia vita. Una notte, dopo un incontro apparentemente casuale, tutto si spezza: la sua esistenza viene travolta da una violenza cieca e insensata. Dall’omonimo romanzo di Nicola Lagioia, il racconto della formazione interrotta di un ragazzo e il ritratto di una città le cui crepe, solitudini e contraddizioni sembrano condurre inevitabilmente verso una tragedia assurda e inspiegabile. “Sullo schermo, suggerire è diventato più forte che mostrare. Non c’è violenza esplicita in nessun movimento e in nessuno sguardo. Solo tenerezza” (Edoardo Gabbriellini).",
-   "still": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/09/la-citta-dei-vivi-1200x630.jpg",
-   "fetched_at": "2026-11-26T16:07+01:00"
-  },
-  "https://cinetecadibologna.it/programmazione/proiezione/goksung-la-presenza-del-diavolo": {
-   "country": "Corea del Sud",
-   "year": 2016,
-   "duration": 155,
-   "plot": "In un villaggio di montagna, una serie di morti inspiegabili sconvolge la comunità. Jong-gu, poliziotto svogliato, indaga su delitti sempre più atroci, mentre i sospetti si concentrano su un misterioso straniero. Quando anche la figlia manifesta inquietanti segni di possessione, la ricerca della verità si trasforma in una disperata lotta per la salvezza. Na Hong-jin costruisce un labirinto narrativo in cui ogni indizio apre nuovi interrogativi e nessuna verità appare definitiva. Il registro poliziesco si contamina con l’horror, il grottesco e il soprannaturale, mentre la suspense si alimenta di improvvise esplosioni di violenza.",
-   "still": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/10/goksung.jpg",
-   "fetched_at": "2026-11-26T16:07+01:00"
-  },
-  "https://medica.popupcinema.18tickets.it/film/131058": {
-   "year": 2026,
-   "cast": "Joseph Zada, Mckenna Grace, Ralph Fiennes, Jesse Plemons, Glenn Close, Whitney Peak, Elle Fanning, Kieran Culkin, Maya Hawke,... Trama Ventiquattro anni prima delle vicende di Katniss Everdeen, il giovane Haymitch Abernathy viene scelto come tributo del Distretto 12 per i cinquantesimi Hunger Games, la seconda Edizione della Memoria. Nell’arena dovrà lottare per sopravvivere contro avversari e un sistema spietato. Info 158 min",
-   "plot": "Ventiquattro anni prima delle vicende di Katniss Everdeen, il giovane Haymitch Abernathy viene scelto come tributo del Distretto 12 per i cinquantesimi Hunger Games, la seconda Edizione della Memoria. Nell’arena dovrà lottare per sopravvivere contro avversari e un sistema spietato.",
-   "genre": "Avventura, Fantascienza, Azione",
-   "duration": 158,
-   "trailer": "https://www.youtube.com/watch?v=Nr5M3PhPrEo",
-   "poster": "https://cdn.18tickets.net/ccb/uploads/film/playbill/131058/standard_e3f1f6d5-e7c8-469a-a3c2-308dcf456192.jpg",
-   "fetched_at": "2026-11-24T16:49+01:00",
-   "wd_checked": true
-  },
   "https://www.circuitocinemabologna.it/film/fjord": {
    "cast": "Sebastian Stan, Renate Reinsve, Lisa Carlehed, Ellen Dorrit Petersen, Lisa Loven Kongsli, Henrikke Lund Olsen, Markus Tønseth, Vanessa Ceban, Jonathan Ciprian Breazu, Christian Rubeck",
    "country": "Romania",
@@ -5087,6 +4802,16 @@
    "still": "https://www.circuitocinemabologna.it/wp-content/uploads/rCYzSP07jCA1HuFvrwgaEAPHitT.webp",
    "fetched_at": "2026-11-22T21:43+01:00",
    "poster": "https://www.circuitocinemabologna.it/wp-content/uploads/rCYzSP07jCA1HuFvrwgaEAPHitT.webp"
+  },
+  "https://cinetecadibologna.it/programmazione/proiezione/fjord": {
+   "country": "Norvegia, Romania, Svezia, Finlandia, Danimarca, Francia",
+   "year": 2026,
+   "duration": 146,
+   "cast": "Renate Reinsve",
+   "plot": "“Famiglia evangelista dalla Romania alla Norvegia, causa lavoro. L’affidamento della prole (cinque bimbi, con un neonato) è tolto ai genitori (Stan e Reinsve), a causa di un livido sul volto della figlia adolescente: la loro educazione rigida (no a device e musica, sì a punizioni) non è adatta a un paese laico e progressista. Le destre protestano. Con il solito realismo lucido e sardonico Mungiu mette a paradossale processo una cultura subdola che, tramite la lingua della burocrazia, impone la propria verità” (Giorgio Sangiorgio). Palma d’Oro a Cannes 2026, seconda per il regista rumeno diciassette anni dopo 4 mesi, 3 settimane, 2 giorni .",
+   "trailer": "https://www.youtube.com/watch?v=frg59VOungA",
+   "still": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/10/coverlg-1200x630.jpg",
+   "fetched_at": "2026-11-25T02:25+01:00"
   },
   "https://cinetecadibologna.it/programmazione/proiezione/digger": {
    "country": "USA, GB, Messico",
@@ -5118,6 +4843,16 @@
    "fetched_at": "2026-11-22T21:43+01:00",
    "wd_checked": true,
    "country": "Stati Uniti"
+  },
+  "https://cinetecadibologna.it/programmazione/proiezione/storie-parallele": {
+   "country": "Francia, Belgio, Italia",
+   "year": 2026,
+   "duration": 139,
+   "cast": "Vincent Cassel, Isabelle Huppert, Virginie Efira e Pierre Niney",
+   "plot": "Una solitaria romanziera parigina trova l’ispirazione spiando nell’appartamento di fronte. È l’innesco di una catena di eventi che riscrive vite e relazioni di tutti i personaggi coinvolti. È tratto dal Decalogo 6 di Krzysztof Kieślowski il nuovo film dell’iraniano Asghar Farhadi, il terzo girato in Europa, ma è anche un omaggio ad Alfred Hitchcock. Tra osservazione umana e tensione drammatica, il regista di Una separazione e Un eroe riflette sul processo creativo esplorando la permeabilità del confine tra realtà e finzione, immaginazione e falsificazione. Con un cast di star francesi guidato da Isabelle Huppert.",
+   "trailer": "https://www.youtube.com/watch?v=uOC5yhEYNCE",
+   "still": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/11/Storie-parallele-1200x630.jpg",
+   "fetched_at": "2026-11-26T01:59+01:00"
   },
   "https://www.circuitocinemabologna.it/film/la-storia-della-principessa-splendente-ried-2024": {
    "cast": "Aki Asakura, Takeo Chii, Atsuko Takahata, Tomoko Tabata, Shinosuke Tatekawa, Hikaru Ijūin, Ryudo Uzaki, Shichinosuke Nakamura, Isao Hashizume, Yukiji Asaoka, Tamaki Kojo, Yuji Miyake",
@@ -5210,6 +4945,16 @@
    "fetched_at": "2026-11-22T21:43+01:00",
    "poster": "https://www.circuitocinemabologna.it/wp-content/uploads/EK_06735-scaled-1.webp"
   },
+  "https://cinetecadibologna.it/programmazione/proiezione/wild-horse-nine": {
+   "country": "GB, USA",
+   "year": 2026,
+   "duration": 118,
+   "cast": "Sam Rockwell, John Malkovich e Steve Buscemi",
+   "plot": "Due agenti della CIA lasciano il Cile poco prima del golpe contro Allende per una gita sull’isola di Pasqua, ma il loro non è un viaggio di piacere. Dopo Tre manifesti a Ebbing, Missouri e Gli spiriti dell’isola , McDonagh si conferma “uno dei più ispirati cantori cinematografici della brutalità e dell’imprevedibilità dell’esistenza. […] Wild Horse Nine gioca, infatti, in maniera brillante col genere spionistico […] e nel frattempo si stratifica progressivamente e si trasforma in un apologo tragico e politico. […] Si muore dal ridere, mentre si assiste allo spettacolo di un confronto senza vincitori possibili, che riflette amaramente sugli abusi del potere” (Marianna Cappi). Coppa Volpi a Venezia 2026 per John Malkovich, irresistibile in coppia con Sam Rockwell.",
+   "trailer": "https://www.youtube.com/watch?v=kqxuamKxRTo",
+   "still": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/10/Wild-Horse-Nine-1200x630.jpg",
+   "fetched_at": "2026-11-22T21:43+01:00"
+  },
   "https://www.circuitocinemabologna.it/film/look-back": {
    "cast": "Natsuki Deguchi, Aju Makita, Fuuri Nanase, Rokka Okada, Masaki Suda",
    "country": "Giappone",
@@ -5261,6 +5006,15 @@
    "plot": "Tre fratelli si recano dai nonni, ma quel giorno niente è come al solito: il nonno è svampito, la nonna non si trova, tutto sembra andare per il verso sbagliato. Così tocca a uno dei tre improvvisarsi cantastorie per cercare di colmare l’assenza della nonna. Tratto da tre racconti di Arnošt Goldflam, una tenera storia sulla forza dell’immaginazione. Animazione. Dai 7 anni in su In collaborazione con Trent Film",
    "still": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/09/Tales-From-the-Magic-Garden-2-scaled-1-1200x630.webp",
    "fetched_at": "2026-11-27T02:00+01:00"
+  },
+  "https://cinetecadibologna.it/programmazione/proiezione/la-gradiva": {
+   "country": "Francia, Italia",
+   "year": 2026,
+   "duration": 145,
+   "plot": "È l'ultimo anno del liceo pubblico francese e una scolaresca va in gita a Pompei, accompagnata dall'insegnante di latino.[...] La Gradiva , una coproduzione italo-francese con un cast di giovanissimi d'oltralpe, è la storia di un gruppo di adolescenti sulle soglie della vita adulta, vicini alla scelta - universitaria o di avviamento professionale - che darà forma al loro futuro, relegandoli in uno dei gironi socioeconomici di un mondo sempre più a compartimenti stagni.[...] Marine Atlan entra nella loro confusione e segue i loro sbandamenti, in un'illustrazione della condizione umana a 18 anni, ingenerosa verso tutti, anche gli adulti che accompagnano l'uscita obbligatoria dall'adolescenza. (Paola Casella, Mymovies.it)",
+   "trailer": "https://www.youtube.com/watch?v=5yY6V9MbEoE",
+   "still": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/10/La-Gradiva-1200x630.jpg",
+   "fetched_at": "2026-11-22T21:43+01:00"
   },
   "https://www.circuitocinemabologna.it/film/wild-horse-nine": {
    "cast": "John Malkovich, Sam Rockwell, Steve Buscemi, Mariana Di Girolamo, Ailín Salas, Tom Waits, Parker Posey, Samuel Wayt",
@@ -5337,6 +5091,15 @@
    "fetched_at": "2026-11-24T16:49+01:00",
    "poster": "https://www.circuitocinemabologna.it/wp-content/uploads/232609_ppl-e1795534439393.jpg"
   },
+  "https://cinetecadibologna.it/programmazione/proiezione/look-back": {
+   "country": "Giappone",
+   "year": 2026,
+   "duration": 100,
+   "plot": "Fujino, adolescente determinata e piena di talento, sogna di diventare una mangaka. Kyomoto, schiva e solitaria, vive quasi sempre chiusa nella sua stanza, dedicando ogni istante al disegno. Unite dalla stessa passione, le due ragazze, cresciute in una piccola città, inseguono per tredici anni il sogno di diventare autrici di manga.",
+   "trailer": "https://www.youtube.com/watch?v=ILBDFlYMGAY",
+   "still": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/11/Look-Back-1200x630.jpg",
+   "fetched_at": "2026-11-22T21:43+01:00"
+  },
   "https://www.circuitocinemabologna.it/film/mustang": {
    "cast": "Kasia Smutniak, Pietro Taricone, Sophie Taricone",
    "country": "Italia",
@@ -5389,6 +5152,17 @@
    "fetched_at": "2026-11-24T16:49+01:00",
    "wd_checked": true,
    "country": "Stati Uniti, Regno Unito"
+  },
+  "https://medica.popupcinema.18tickets.it/film/131058": {
+   "year": 2026,
+   "cast": "Joseph Zada, Mckenna Grace, Ralph Fiennes, Jesse Plemons, Glenn Close, Whitney Peak, Elle Fanning, Kieran Culkin, Maya Hawke,... Trama Ventiquattro anni prima delle vicende di Katniss Everdeen, il giovane Haymitch Abernathy viene scelto come tributo del Distretto 12 per i cinquantesimi Hunger Games, la seconda Edizione della Memoria. Nell’arena dovrà lottare per sopravvivere contro avversari e un sistema spietato. Info 158 min",
+   "plot": "Ventiquattro anni prima delle vicende di Katniss Everdeen, il giovane Haymitch Abernathy viene scelto come tributo del Distretto 12 per i cinquantesimi Hunger Games, la seconda Edizione della Memoria. Nell’arena dovrà lottare per sopravvivere contro avversari e un sistema spietato.",
+   "genre": "Avventura, Fantascienza, Azione",
+   "duration": 158,
+   "trailer": "https://www.youtube.com/watch?v=Nr5M3PhPrEo",
+   "poster": "https://cdn.18tickets.net/ccb/uploads/film/playbill/131058/standard_e3f1f6d5-e7c8-469a-a3c2-308dcf456192.jpg",
+   "fetched_at": "2026-11-24T16:49+01:00",
+   "wd_checked": true
   },
   "https://www.circuitocinemabologna.it/film/storie-parallele-histoires-paralleles-v-o": {
    "cast": "Isabelle Huppert, Virginie Efira, Vincent Cassel, Pierre Niney, Adam Bessa, Catherine Deneuve, India Hair, Véronique Ruggia Saura, Iris Bry, François Delaive, Julie Fournier, Ismaël Sy Savané",
@@ -5529,7 +5303,7 @@
    "duration": 59,
    "plot": "“Una lezione di giornalismo ci dà Nanni Moretti con i suoi sessanta minuti girati in alcune sezioni comuniste dopo la proposta di Occhetto sul cambiamento del nome o del partito, prima che consenso e dissenso si coagulassero in mozioni. […] La prima lezione sta nell’aver colto un momento che non si ripeterà, nascente, sorpreso, scosso, incerto. La seconda è l’aver guardato al corpo dell’esperimento e non ai medici che operavano. […] Moretti si è occupato dell’altro, il resto, le vite, volti e mani di chi è base, partito senza nomi”. (Rossana Rossanda)",
    "still": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2021/06/cosa-1200x630.jpg",
-   "fetched_at": "2026-11-22T04:05+01:00"
+   "fetched_at": "2026-11-29T04:42+01:00"
   },
   "https://cinetecadibologna.it/programmazione/proiezione/vogliamo-anche-le-rose": {
    "country": "Italia, Svizzera",
@@ -5537,7 +5311,7 @@
    "duration": 87,
    "plot": "Il film indaga lo sviluppo dei movimenti femminili tra gli anni Sessanta e Settanta, un momento della storia italiana contraddistinto da un fenomeno prima di allora inedito: il bisogno da parte delle donne di esprimere l’identità femminile intesa come realtà complessa e indipendente dal mondo maschile. Realizzato in gran parte attraverso l’uso di found footage , esprime le potenzialità del montaggio restituendo le atmosfere culturali e sociali di un’epoca.",
    "still": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2022/03/1615191894649_2048x1152.jpg",
-   "fetched_at": "2026-11-22T04:05+01:00"
+   "fetched_at": "2026-11-29T04:42+01:00"
   },
   "https://cinetecadibologna.it/programmazione/proiezione/il-grande-lebowski": {
    "country": "USA",
@@ -5545,7 +5319,7 @@
    "duration": 117,
    "plot": "Il grande Jeffrey ‘Dude’ Lebowski, un reduce di giuste battaglie. Un eroe dei nostri (altri) tempi. Un’icona di stile, con le sue camicie hawaiane, i bermuda, i sandali, e quella stazza debordante e filosofica, la malinconica coscienza di trovarsi sempre altrove rispetto al senso delle cose (che comunque non esiste). Lebowski è un Marlowe post-hippy, cinico quanto basta a salvarsi la vita, fedele ai propri principi etici ed estetici, incline a certi sogni lisergici. (pcris)",
    "still": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2022/10/big-lebowski.png",
-   "fetched_at": "2026-11-22T04:05+01:00"
+   "fetched_at": "2026-11-29T04:42+01:00"
   },
   "https://www.cinemateatrogalliera.it/la-leggenda-di-zagor": {
    "country": "Italia",
@@ -5873,6 +5647,47 @@
    "still": "https://www.circuitocinemabologna.it/wp-content/uploads/SJqQWNxO4Inzf2GFKFVDaodD6m.webp",
    "fetched_at": "2026-11-24T16:49+01:00",
    "poster": "https://www.circuitocinemabologna.it/wp-content/uploads/SJqQWNxO4Inzf2GFKFVDaodD6m.webp"
+  },
+  "https://cinetecadibologna.it/programmazione/proiezione/solaris": {
+   "country": "Soljaris",
+   "year": 1972,
+   "duration": 165,
+   "plot": "Nella stazione spaziale in orbita intorno a Solaris accadono strani incidenti. I membri dell’equipaggio vedono materializzarsi le proprie ossessioni e fantasticherie in una nebulosa di radiazioni prodotta dall’oceano del pianeta, sorta di magma pensante di cui la stessa Terra potrebbe essere un’emanazione. Individuato il ‘male’, uno psicologo si trova a sua volta invischiato dall’entità aliena. Viaggio ipnotico e mentale, indagine sul- la conoscenza, il rapporto con l’ignoto, la comunicazione tra diverse forme di vita",
+   "still": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2021/09/mk2_solaris3.jpg",
+   "fetched_at": "2026-11-29T04:42+01:00"
+  },
+  "https://cinetecadibologna.it/programmazione/proiezione/pesciolino-superverme": {
+   "country": "GB",
+   "year": 2026,
+   "plot": "Superverme è forte e coraggioso, ma quando viene rapito dal malvagio Mago servirà un piano accorto per farlo uscire dai guai. Un piccolo pesciolino racconta grandi storie. Finito nelle profondità dell’oceano, sarà la sua immaginazione a salvarlo. Due nuovi splendidi adattamenti degli amatissimi albi illustrati di Julia Donaldson e Axel Scheffler – creatori di Il Gruffalò e La strega Rossella – realizzati dalla casa di produzione inglese Magic Light Pictures. Animazione. Dai 3 anni in su",
+   "trailer": "https://www.youtube.com/watch?v=CBKl3EqVXsY",
+   "still": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/09/MLP_SW_Episodic_Stills_CrowandSuperwormStandoff-1200x630.png",
+   "fetched_at": "2026-11-29T04:42+01:00"
+  },
+  "https://cinetecadibologna.it/programmazione/proiezione/fuksas-da-tutta-la-vita": {
+   "country": "Italia",
+   "year": 2026,
+   "duration": 115,
+   "plot": "“Quanti anni sono che abbiamo iniziato a girare questo film?”, chiede la regista al protagonista. E lui: “Da tutta la vita”. Il racconto pubblico e privato di Massimiliano Fuksas, fatto di architettura, pittura, incontri straordinari, passione, ma anche perdite e ricordi incongruenti. Tra presente e passato, il rapporto tra protagonista e regista si specchia in quello tra padre e figlia che finalmente, grazie a questo film di una vita, riescono a conoscersi e, soprattutto, a inventarsi.",
+   "still": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/11/1783433681365-e1795086820814-1200x630.jpg",
+   "fetched_at": "2026-11-29T04:42+01:00"
+  },
+  "https://cinetecadibologna.it/programmazione/proiezione/bianca": {
+   "country": "Italia",
+   "year": 1984,
+   "duration": 95,
+   "cast": "Nanni Moretti",
+   "plot": "Quarto atto del cinema di Moretti e del suo Michele Apicella, qui insegnate di matematica nella grottesca scuola “Marilyn Monroe”. Combattuto tra l’amore per la collega Bianca (Laura Morante) e le sue ossessioni, passa il tempo a osservare e giudicare le situazioni sentimentali di amici e conoscenti. “Facciamoci del male”: l’umorismo satirico del regista si carica di dolore e feroce rassegnazione. Moretti scava nel proprio personaggio portandone a galla la sua parte più inquietante e inquieta, delusa dagli altri e da se stesso, dal rapporta tra ideale e realtà. Nella sua sarcastica amarezza è anche il film più ‘dolce’ di Moretti: tra Mont Blanc e Sacher Torte, indimenticabile la scena del gigantesco barattolone di Nutella. (gds)",
+   "still": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2020/09/bianca.jpg",
+   "fetched_at": "2026-11-29T04:42+01:00"
+  },
+  "https://cinetecadibologna.it/programmazione/proiezione/velluto-blu": {
+   "country": "USA",
+   "year": 1986,
+   "duration": 120,
+   "plot": "Più che universi paralleli, quelli di Lynch fanno pensare a mondi che sprofondano in altri mondi. Scatole che contengono altre scatole (e “cosa c’è nella scatola?”, ci si chiede in Dune . “Dolore”). Entrando (e uscendo) da un orecchio, Velluto blu ci porta a spasso in una scatola cranica. “È un mondo strano”, ci dicono. Sì, ma anche molto familiare, a guardarlo onestamente. È così strano che un delizioso pettirosso stritoli uno scarafaggio nel becco? (am)",
+   "still": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2022/12/Blue-Velvet-3_da-Criterion-e1671478935917.jpg",
+   "fetched_at": "2026-11-29T04:42+01:00"
   },
   "https://www.circuitocinemabologna.it/film/succedera-questa-notte": {
    "cast": "Louis Garrel, Jasmine Trinca, Angela Finocchiaro, Elena Lietti, Antonio De Matteo, Andrea Lattanzi, Hippolyte Girardot, Elisabetta Traversa, Nanni Moretti, Melina åkerman Kvie, Leonardo Callegaro, Pi",
