@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T00:52+01:00",
+ "generated_at": "2026-12-05T15:16+01:00",
  "sources": {
   "ccb": {
    "ok": true,
@@ -11,7 +11,7 @@
   },
   "popup": {
    "ok": true,
-   "count": 133
+   "count": 128
   },
   "galliera": {
    "ok": true,
@@ -130,34 +130,6 @@
  ],
  "shows": [
   {
-   "cinema": "arlecchino",
-   "sala": null,
-   "title": "Original version: Spider-Man: Brand new day",
-   "director": "D. D. Cretton",
-   "start": "2026-12-05T10:30+01:00",
-   "vos": true,
-   "tags": [],
-   "buy": "https://arlecchino.popupcinema.18tickets.it/film/92515/b01d1305-5165-4d1c-8d5b-dbd3d3cb9e3a#theater-init",
-   "info": "https://arlecchino.popupcinema.18tickets.it/film/92515",
-   "image": "https://cdn.18tickets.net/ccb/uploads/film/playbill/92515/standard_9fa34153-ddb3-4345-b984-98bbcc329969.jpg",
-   "film": "https://arlecchino.popupcinema.18tickets.it/film/92515"
-  },
-  {
-   "cinema": "medica",
-   "sala": "Medica TARIFFA 7 EURO",
-   "title": "Rider",
-   "director": "Davide Pavanello, Roan Johnson",
-   "start": "2026-12-05T10:30+01:00",
-   "vos": false,
-   "tags": [
-    "Tariffa 7 euro"
-   ],
-   "buy": "https://medica.popupcinema.18tickets.it/film/117331/986df4b2-62be-42fa-9ff5-907aceb4a3dc#theater-init",
-   "info": "https://medica.popupcinema.18tickets.it/film/117331",
-   "image": "https://cdn.18tickets.net/ccb/uploads/film/playbill/117331/standard_36f15a3a-e139-4eb9-994a-97df26309403.jpg",
-   "film": "https://medica.popupcinema.18tickets.it/film/117331"
-  },
-  {
    "cinema": "modernissimo",
    "sala": null,
    "title": "Elliott Erwitt: La serietà del sarcasmo",
@@ -166,55 +138,13 @@
    "vos": false,
    "tags": [
     "Appuntamento",
-    "Lezione di Michele Smargiassi",
-    "ingresso libero con prenotazione"
+    "Lezione di Michele Smargiassi"
    ],
    "ita": false,
    "buy": null,
    "info": "https://cinetecadibologna.it/programmazione/proiezione/elliott-erwitt/?repeat=23696",
    "image": "https://cinetecadibologna.it/programmazione/wp-content/uploads/sites/2/2026/11/new-york-city-usa-2000-c-elliott-erwitt-magnum-photos-1532020862.avif",
    "film": "https://cinetecadibologna.it/programmazione/proiezione/elliott-erwitt"
-  },
-  {
-   "cinema": "medica",
-   "sala": "Medica TARIFFA 7 EURO",
-   "title": "Le occasioni dell’amore (Hors saison)",
-   "director": "Stéphane Brizé",
-   "start": "2026-12-05T12:20+01:00",
-   "vos": false,
-   "tags": [
-    "Tariffa 7 euro"
-   ],
-   "buy": "https://medica.popupcinema.18tickets.it/film/27028/ed82c780-1d5e-4a41-9971-97025f24e414#theater-init",
-   "info": "https://medica.popupcinema.18tickets.it/film/27028",
-   "image": "https://cdn.18tickets.net/ccb/uploads/film/playbill/27028/standard_25fab2c7-4193-4875-8590-d41166fc000d.jpg",
-   "film": "https://medica.popupcinema.18tickets.it/film/27028"
-  },
-  {
-   "cinema": "arlecchino",
-   "sala": null,
-   "title": "Original version: L’hangar rosso",
-   "director": "Juan Pablo Sallato",
-   "start": "2026-12-05T13:15+01:00",
-   "vos": true,
-   "tags": [],
-   "buy": "https://arlecchino.popupcinema.18tickets.it/film/113601/376f3bb2-453c-4b78-815c-2c63e70eda82#theater-init",
-   "info": "https://arlecchino.popupcinema.18tickets.it/film/113601",
-   "image": "https://cdn.18tickets.net/ccb/uploads/film/playbill/113601/standard_7eac978d-e870-473e-895e-35c834b20de6.jpg",
-   "film": "https://arlecchino.popupcinema.18tickets.it/film/113601"
-  },
-  {
-   "cinema": "medica",
-   "sala": null,
-   "title": "Club kid",
-   "director": "Jordan Firstman",
-   "start": "2026-12-05T14:15+01:00",
-   "vos": true,
-   "tags": [],
-   "buy": "https://medica.popupcinema.18tickets.it/film/134392/e574e3b3-cbc9-42cb-a479-fd7acd484003#theater-init",
-   "info": "https://medica.popupcinema.18tickets.it/film/134392",
-   "image": "https://cdn.18tickets.net/ccb/uploads/film/playbill/134392/standard_2b4daf6f-6cef-4ade-b5ea-41be3601711c.jpg",
-   "film": "https://medica.popupcinema.18tickets.it/film/134392"
   },
   {
    "cinema": "bristol",
@@ -5716,65 +5646,10 @@
   }
  ],
  "films": {
-  "https://arlecchino.popupcinema.18tickets.it/film/92515": {
-   "year": 2026,
-   "cast": "T. Holland, Zendaya, M. Ruffalo Trama PETER PARKER CERCA DI CONCENTRARSI SULL'UNIVERSITÀ E DI LASCIARSI SPIDER-MAN ALLE SPALLE. MA QUANDO UNA NUOVA MINACCIA METTE IN PERICOLO I SUOI AMICI, DEVE INFRANGERE LA PROMESSA E VESTIRSI NUOVAMENTE Info 140 min",
-   "plot": "PETER PARKER CERCA DI CONCENTRARSI SULL'UNIVERSITÀ E DI LASCIARSI SPIDER-MAN ALLE SPALLE. MA QUANDO UNA NUOVA MINACCIA METTE IN PERICOLO I SUOI AMICI, DEVE INFRANGERE LA PROMESSA E VESTIRSI NUOVAMENTE",
-   "genre": "Animazione",
-   "duration": 140,
-   "poster": "https://cdn.18tickets.net/ccb/uploads/film/playbill/92515/standard_9fa34153-ddb3-4345-b984-98bbcc329969.jpg",
-   "fetched_at": "2026-12-02T06:44+01:00",
-   "wd_checked": true
-  },
-  "https://medica.popupcinema.18tickets.it/film/117331": {
-   "year": 2026,
-   "cast": "Lorenzo Aloi, Paola Gioia Kaze Formisano, Mattia Mor, Kyshan Wilson, Johnny Marsiglia, Levante, Ensi, Rosa Chemical, Axos, Al... Trama Samuele, detto Sami, è un giovane rider, che ogni giorno si muove per le strade di Milano con la sua bici. La notte di Capodanno, mentre la città esplode di luci, consegna un enorme ordine di sushi in una lussuosa villa. Invitato a rimanere per la serata, incontra Nia, una ragazza libera e irrequieta che come lui si sente fuori posto nel mondo, con cui scatta subito una forte connessione. Ma, mentre un nuovo amore muove i primi passi, Sami dovrà decidere se affrontare le conseguenze fatali di una decisione presa d’impulso. Info 86 min",
-   "plot": "Samuele, detto Sami, è un giovane rider, che ogni giorno si muove per le strade di Milano con la sua bici. La notte di Capodanno, mentre la città esplode di luci, consegna un enorme ordine di sushi in una lussuosa villa. Invitato a rimanere per la serata, incontra Nia, una ragazza libera e irrequieta che come lui si sente fuori posto nel mondo, con cui scatta subito una forte connessione. Ma, mentre un nuovo amore muove i primi passi, Sami dovrà decidere se affrontare le conseguenze fatali di una decisione presa d’impulso.",
-   "genre": "Dramma",
-   "duration": 86,
-   "trailer": "https://www.youtube.com/watch?v=q7YWdkDbebw",
-   "poster": "https://cdn.18tickets.net/ccb/uploads/film/playbill/117331/standard_36f15a3a-e139-4eb9-994a-97df26309403.jpg",
-   "fetched_at": "2026-12-02T06:44+01:00",
-   "wd_checked": true,
-   "country": "Italia"
-  },
   "https://cinetecadibologna.it/programmazione/proiezione/elliott-erwitt": {
    "plot": "Ha cercato con grande serietà di non essere serio. Tra grandi scoop della storia e storie minime di uomini e animali, ha attraversato il secolo degli orrori con l’ottimismo ironico della ragione e il pessimismo analitico dello sguardo. Erwitt ha saputo, forse unico nella storia della fotografia, mettere assieme il sarcasmo con la coscienza, lasciando fuori dalla porta la retorica. La storia di un sovversivo sorridente. Con il sostegno di Fondazione del Monte",
    "still": "https://cinetecadibologna.it/programmazione/wp-content/uploads/sites/2/2026/11/new-york-city-usa-2000-c-elliott-erwitt-magnum-photos-1532020862-1055x630.avif",
    "fetched_at": "2026-12-03T11:11+01:00"
-  },
-  "https://medica.popupcinema.18tickets.it/film/27028": {
-   "year": 2023,
-   "cast": "Guillaume Canet, Alba Rohrwacher, Sharif Andoura, Emmy Boissard Paumelle, Marie Drucker, Lucette Beudin, Gilberte Bellus, Hug... Trama Mathieu vive a Parigi, Alice in una piccola localita' di mare nella Francia occidentale. Lui e' un famoso attore in procinto di compiere cinquant’anni, lei un’insegnante di piano sulla quarantina. Innamorati quindici anni fa, successivamente separati. Il tempo e' passato. Ciascuno ha preso la propria strada e le ferite si sono lentamente rimarginate. Quando Mathieu va in una spa per cercare di superare la malinconia che lo attanaglia, si imbatte in Alice. Info 115 min",
-   "plot": "Mathieu vive a Parigi, Alice in una piccola localita' di mare nella Francia occidentale. Lui e' un famoso attore in procinto di compiere cinquant’anni, lei un’insegnante di piano sulla quarantina. Innamorati quindici anni fa, successivamente separati. Il tempo e' passato. Ciascuno ha preso la propria strada e le ferite si sono lentamente rimarginate. Quando Mathieu va in una spa per cercare di superare la malinconia che lo attanaglia, si imbatte in Alice.",
-   "genre": "Dramma",
-   "duration": 115,
-   "trailer": "https://www.youtube.com/watch?v=VvM8yj4X-Gk",
-   "poster": "https://cdn.18tickets.net/ccb/uploads/film/playbill/27028/standard_25fab2c7-4193-4875-8590-d41166fc000d.jpg",
-   "fetched_at": "2026-12-02T06:44+01:00",
-   "wd_checked": true
-  },
-  "https://arlecchino.popupcinema.18tickets.it/film/113601": {
-   "year": 2026,
-   "cast": "Nicolás Zárate, Boris Quercia, Marcial Tagle, Catalina Stuardo, Arón Hernández, Taiu Braver Iosovich, Juan Cano Trama Cile, 11 settembre 1973, colpo di stato militare. Il capitano Jorge Silva, ex capo dell’intelligence dell’Aeronautica, viene incaricato di trasformare l’Accademia in cui sta addestrando i giovani cadetti in un centro di detenzione e tortura. Mentre gli hangar si riempiono di prigionieri e la repressione diventa sempre più brutale, Silva si ritrova a un bivio: obbedire agli ordini e appoggiare il nuovo regime, o disobbedire e aiutare chi lotta per sopravvivere? Info 81 min",
-   "plot": "Cile, 11 settembre 1973, colpo di stato militare. Il capitano Jorge Silva, ex capo dell’intelligence dell’Aeronautica, viene incaricato di trasformare l’Accademia in cui sta addestrando i giovani cadetti in un centro di detenzione e tortura. Mentre gli hangar si riempiono di prigionieri e la repressione diventa sempre più brutale, Silva si ritrova a un bivio: obbedire agli ordini e appoggiare il nuovo regime, o disobbedire e aiutare chi lotta per sopravvivere?",
-   "genre": "Thriller, Storia, Dramma",
-   "duration": 81,
-   "trailer": "https://www.youtube.com/watch?v=uwGIRH82_us",
-   "poster": "https://cdn.18tickets.net/ccb/uploads/film/playbill/113601/standard_7eac978d-e870-473e-895e-35c834b20de6.jpg",
-   "fetched_at": "2026-12-02T06:44+01:00",
-   "wd_checked": true
-  },
-  "https://medica.popupcinema.18tickets.it/film/134392": {
-   "year": 2026,
-   "cast": "Jordan Firstman, Reggie Absolom, Cara Delevingne, Diego Calva, Kirby Howell Baptiste, Colleen Camp, Vicki Pepperdine, Nigil W... Trama Diretto da Jordan Firstman Info 126 min",
-   "plot": "Diretto da Jordan Firstman",
-   "genre": "Commedia, Dramma",
-   "duration": 126,
-   "poster": "https://cdn.18tickets.net/ccb/uploads/film/playbill/134392/standard_2b4daf6f-6cef-4ade-b5ea-41be3601711c.jpg",
-   "fetched_at": "2026-12-03T11:11+01:00",
-   "wd_checked": true,
-   "country": "Stati Uniti d'America"
   },
   "https://bristol.popupcinema.18tickets.it/film/136635": {
    "plot": "IL KOLOSSAL D’ANIMAZIONE ALLA SCOPERTA DELLA VITA DI GESÙ IN UN VIAGGIO STRAORDINARIO TRA AVVENTURA E SPIRITUALITÀ. LO SCRITTORE CHARLES DICKENS RACCONTA AL PICCOLO FIGLIO WALTER E ALL'INSEPARABILE GA",
@@ -6041,6 +5916,17 @@
    "wd_checked": true,
    "country": "Italia"
   },
+  "https://medica.popupcinema.18tickets.it/film/134392": {
+   "year": 2026,
+   "cast": "Jordan Firstman, Reggie Absolom, Cara Delevingne, Diego Calva, Kirby Howell Baptiste, Colleen Camp, Vicki Pepperdine, Nigil W... Trama Diretto da Jordan Firstman Info 126 min",
+   "plot": "Diretto da Jordan Firstman",
+   "genre": "Commedia, Dramma",
+   "duration": 126,
+   "poster": "https://cdn.18tickets.net/ccb/uploads/film/playbill/134392/standard_2b4daf6f-6cef-4ade-b5ea-41be3601711c.jpg",
+   "fetched_at": "2026-12-03T11:11+01:00",
+   "wd_checked": true,
+   "country": "Stati Uniti d'America"
+  },
   "https://bristol.popupcinema.18tickets.it/film/133434": {
    "year": 2026,
    "cast": "Salvatore Ficarra, Valentino Picone, Vittoria Puccini, Anna Foglietta, Giulia Fiume, Enzo Casertano, Pif, Rocco Loschiavo Trama Valentino (Valentino Picone) ha una vita perfettamente organizzata, accanto alla moglie Elena (Anna Foglietta) e a Carolina (Giovanna Rosace), la figlia adolescente di lei. Il suo equilibrio viene però stravolto dall’arrivo di Salvo (Salvo Ficarra), ex marito di Elena e padre di Carolina, un uomo impulsivo, disordinato e imprevedibile. Dopo una lite con la compagna Tania (Giulia Fiume), Salvo chiede ospitalità per una sola notte, ma finisce per stabilirsi in casa, scatenando una serie di equivoci, bugie e situazioni esilaranti. L’arrivo di Francesca (Vittoria Puccini), la sua nuova fiamma, complica ulteriormente la situazione, mettendo a dura prova i già fragili equilibri familiari. Tra convivenze impossibili, amori inattesi e seconde possibilità, i protagonisti scopriranno che la vita, soprattutto in amore, raramente segue i piani prestabiliti. Info 91 min",
@@ -6126,6 +6012,16 @@
    "fetched_at": "2026-12-02T06:44+01:00",
    "wd_checked": true
   },
+  "https://arlecchino.popupcinema.18tickets.it/film/92515": {
+   "year": 2026,
+   "cast": "T. Holland, Zendaya, M. Ruffalo Trama PETER PARKER CERCA DI CONCENTRARSI SULL'UNIVERSITÀ E DI LASCIARSI SPIDER-MAN ALLE SPALLE. MA QUANDO UNA NUOVA MINACCIA METTE IN PERICOLO I SUOI AMICI, DEVE INFRANGERE LA PROMESSA E VESTIRSI NUOVAMENTE Info 140 min",
+   "plot": "PETER PARKER CERCA DI CONCENTRARSI SULL'UNIVERSITÀ E DI LASCIARSI SPIDER-MAN ALLE SPALLE. MA QUANDO UNA NUOVA MINACCIA METTE IN PERICOLO I SUOI AMICI, DEVE INFRANGERE LA PROMESSA E VESTIRSI NUOVAMENTE",
+   "genre": "Animazione",
+   "duration": 140,
+   "poster": "https://cdn.18tickets.net/ccb/uploads/film/playbill/92515/standard_9fa34153-ddb3-4345-b984-98bbcc329969.jpg",
+   "fetched_at": "2026-12-02T06:44+01:00",
+   "wd_checked": true
+  },
   "https://cinetecadibologna.it/programmazione/proiezione/bellissima": {
    "country": "Italia",
    "year": 1951,
@@ -6145,6 +6041,29 @@
    "still": "https://www.circuitocinemabologna.it/wp-content/uploads/gatto-col-cappello.jpg",
    "fetched_at": "2026-11-29T22:43+01:00",
    "poster": "https://www.circuitocinemabologna.it/wp-content/uploads/gatto-col-cappello.jpg"
+  },
+  "https://medica.popupcinema.18tickets.it/film/117331": {
+   "year": 2026,
+   "cast": "Lorenzo Aloi, Paola Gioia Kaze Formisano, Mattia Mor, Kyshan Wilson, Johnny Marsiglia, Levante, Ensi, Rosa Chemical, Axos, Al... Trama Samuele, detto Sami, è un giovane rider, che ogni giorno si muove per le strade di Milano con la sua bici. La notte di Capodanno, mentre la città esplode di luci, consegna un enorme ordine di sushi in una lussuosa villa. Invitato a rimanere per la serata, incontra Nia, una ragazza libera e irrequieta che come lui si sente fuori posto nel mondo, con cui scatta subito una forte connessione. Ma, mentre un nuovo amore muove i primi passi, Sami dovrà decidere se affrontare le conseguenze fatali di una decisione presa d’impulso. Info 86 min",
+   "plot": "Samuele, detto Sami, è un giovane rider, che ogni giorno si muove per le strade di Milano con la sua bici. La notte di Capodanno, mentre la città esplode di luci, consegna un enorme ordine di sushi in una lussuosa villa. Invitato a rimanere per la serata, incontra Nia, una ragazza libera e irrequieta che come lui si sente fuori posto nel mondo, con cui scatta subito una forte connessione. Ma, mentre un nuovo amore muove i primi passi, Sami dovrà decidere se affrontare le conseguenze fatali di una decisione presa d’impulso.",
+   "genre": "Dramma",
+   "duration": 86,
+   "trailer": "https://www.youtube.com/watch?v=q7YWdkDbebw",
+   "poster": "https://cdn.18tickets.net/ccb/uploads/film/playbill/117331/standard_36f15a3a-e139-4eb9-994a-97df26309403.jpg",
+   "fetched_at": "2026-12-02T06:44+01:00",
+   "wd_checked": true,
+   "country": "Italia"
+  },
+  "https://arlecchino.popupcinema.18tickets.it/film/113601": {
+   "year": 2026,
+   "cast": "Nicolás Zárate, Boris Quercia, Marcial Tagle, Catalina Stuardo, Arón Hernández, Taiu Braver Iosovich, Juan Cano Trama Cile, 11 settembre 1973, colpo di stato militare. Il capitano Jorge Silva, ex capo dell’intelligence dell’Aeronautica, viene incaricato di trasformare l’Accademia in cui sta addestrando i giovani cadetti in un centro di detenzione e tortura. Mentre gli hangar si riempiono di prigionieri e la repressione diventa sempre più brutale, Silva si ritrova a un bivio: obbedire agli ordini e appoggiare il nuovo regime, o disobbedire e aiutare chi lotta per sopravvivere? Info 81 min",
+   "plot": "Cile, 11 settembre 1973, colpo di stato militare. Il capitano Jorge Silva, ex capo dell’intelligence dell’Aeronautica, viene incaricato di trasformare l’Accademia in cui sta addestrando i giovani cadetti in un centro di detenzione e tortura. Mentre gli hangar si riempiono di prigionieri e la repressione diventa sempre più brutale, Silva si ritrova a un bivio: obbedire agli ordini e appoggiare il nuovo regime, o disobbedire e aiutare chi lotta per sopravvivere?",
+   "genre": "Thriller, Storia, Dramma",
+   "duration": 81,
+   "trailer": "https://www.youtube.com/watch?v=uwGIRH82_us",
+   "poster": "https://cdn.18tickets.net/ccb/uploads/film/playbill/113601/standard_7eac978d-e870-473e-895e-35c834b20de6.jpg",
+   "fetched_at": "2026-12-02T06:44+01:00",
+   "wd_checked": true
   },
   "https://cinetecadibologna.it/programmazione/proiezione/la-gabbianella-e-il-gatto": {
    "country": "Italia",
@@ -6222,6 +6141,17 @@
    "still": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2022/01/grande_silenzio2-e1643110349876.jpg",
    "fetched_at": "2026-12-04T08:20+01:00"
   },
+  "https://medica.popupcinema.18tickets.it/film/27028": {
+   "year": 2023,
+   "cast": "Guillaume Canet, Alba Rohrwacher, Sharif Andoura, Emmy Boissard Paumelle, Marie Drucker, Lucette Beudin, Gilberte Bellus, Hug... Trama Mathieu vive a Parigi, Alice in una piccola localita' di mare nella Francia occidentale. Lui e' un famoso attore in procinto di compiere cinquant’anni, lei un’insegnante di piano sulla quarantina. Innamorati quindici anni fa, successivamente separati. Il tempo e' passato. Ciascuno ha preso la propria strada e le ferite si sono lentamente rimarginate. Quando Mathieu va in una spa per cercare di superare la malinconia che lo attanaglia, si imbatte in Alice. Info 115 min",
+   "plot": "Mathieu vive a Parigi, Alice in una piccola localita' di mare nella Francia occidentale. Lui e' un famoso attore in procinto di compiere cinquant’anni, lei un’insegnante di piano sulla quarantina. Innamorati quindici anni fa, successivamente separati. Il tempo e' passato. Ciascuno ha preso la propria strada e le ferite si sono lentamente rimarginate. Quando Mathieu va in una spa per cercare di superare la malinconia che lo attanaglia, si imbatte in Alice.",
+   "genre": "Dramma",
+   "duration": 115,
+   "trailer": "https://www.youtube.com/watch?v=VvM8yj4X-Gk",
+   "poster": "https://cdn.18tickets.net/ccb/uploads/film/playbill/27028/standard_25fab2c7-4193-4875-8590-d41166fc000d.jpg",
+   "fetched_at": "2026-12-02T06:44+01:00",
+   "wd_checked": true
+  },
   "https://arlecchino.popupcinema.18tickets.it/film/92514": {
    "year": 2026,
    "cast": "T. Holland, Zendaya, M. Ruffalo Trama PETER PARKER CERCA DI CONCENTRARSI SULL'UNIVERSITÀ E DI LASCIARSI SPIDER-MAN ALLE SPALLE. MA QUANDO UNA NUOVA MINACCIA METTE IN PERICOLO I SUOI AMICI, DEVE INFRANGERE LA PROMESSA E VESTIRSI NUOVAMENTE Info 140 min",
@@ -6240,7 +6170,7 @@
    "plot": "Realizzato a basso costo, dopo un ‘corso intensivo’ di regia impartito dal produttore Sergio Leone (che aveva messo il debuttante Verdone sotto le ali di esperti sceneggiatori quali Leo Benvenuti e Piero De Bernardi), Un sacco bello racconta tre storie che si intersecano nel Ferragosto romano. Attento ai dettagli che disegnano le fisionomie dei suoi caratteri, Verdone dimostra un efficace camaleontismo e inquadra, non senza cattiveria, un’Italia sul finire degli anni Settanta caratterizzata da velleitarismo e immaturità. (rch)",
    "trailer": "https://www.youtube.com/watch?v=K9DqWFQrYZM",
    "still": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2025/06/Un_sacco_bello_02-1024x630.jpg",
-   "fetched_at": "2026-11-28T01:31+01:00"
+   "fetched_at": "2026-12-05T15:17+01:00"
   },
   "https://arlecchino.popupcinema.18tickets.it/film/136800": {
    "year": 1976,
@@ -6258,7 +6188,7 @@
    "duration": 150,
    "plot": "Sadako è una giovane moglie intrappolata in un matrimonio infelice, dominato dalle umiliazioni del marito e della suocera. Quando un ladro si introduce in casa e la violenta, la donna tenta inizialmente di rimuovere l’accaduto, ma l’uomo torna più volte a cercarla, instaurando con lei un rapporto ambiguo e contraddittorio. Attraverso una vicenda di sopraffazione e desiderio, Imamura rovescia progressivamente i rapporti di forza, componendo un ritratto spiazzante di emancipazione femminile, istinti e sopravvivenza, lontano da ogni convenzione morale.",
    "still": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/11/Imamura-Desiderio-domicidio-Murder-intentions-e1795086486973-1200x630.jpg",
-   "fetched_at": "2026-11-28T01:31+01:00"
+   "fetched_at": "2026-12-05T15:17+01:00"
   },
   "https://www.cinemateatrogalliera.it/alice-nel-paese-dei-coloni": {
    "country": "Francia",
@@ -6287,9 +6217,9 @@
    "country": "Italia, URSS",
    "year": 1987,
    "duration": 141,
-   "plot": "Ispirato a diversi racconti di Čechov, un’elegante commedia sentimentale con Marcello Mastroianni in uno dei ruoli più memorabili della sua maturità. Agli inizi del Novecento, durante una crociera, Romano rievoca l’incontro, alle terme di Monte- catini, con una giovane misteriosa nobildonna russa (Marthe Keller), accompagnata da un inseparabile cagnolino, e l’amore che mette in crisi i rispettivi matrimoni. Michalkov orchestra un racconto ironico e malinconico di raffinata leggerezza, sostenuto da un cast straordinario. Il restauro del 2017 ha reintegrato una ventina di minuti tagliati all’uscita, recuperando anche il personaggio della figlia di Romano, interpretato da Isabella Rossellini.",
+   "plot": "Ispirato a diversi racconti di Čechov, un’elegante commedia sentimentale con Marcello Mastroianni in uno dei ruoli più memorabili della sua maturità. Agli inizi del Novecento, durante una crociera, Romano rievoca l’incontro, alle terme di Montecatini, con una giovane misteriosa nobildonna russa (Marthe Keller), accompagnata da un inseparabile cagnolino, e l’amore che mette in crisi i rispettivi matrimoni. Michalkov orchestra un racconto ironico e malinconico di raffinata leggerezza, sostenuto da un cast straordinario. Il restauro del 2017 ha reintegrato una ventina di minuti tagliati all’uscita, recuperando anche il personaggio della figlia di Romano, interpretato da Isabella Rossellini.",
    "still": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/11/MV5BOTU1YjYwZWMtNDJlZC00MGE0LWFkM2EtOWZlNjUzNjdjOTViXkEyXkFqcGc@._V1_-1200x630.jpg",
-   "fetched_at": "2026-11-28T01:31+01:00"
+   "fetched_at": "2026-12-05T15:17+01:00"
   },
   "https://www.circuitocinemabologna.it/film/the-virgin-of-the-quarry-lake": {
    "cast": "Dolores Oliverio, Fernanda Echevarría, Luisa Merelas, Isabel Bracamonte, Candela Flores, Agustín Sosa, Dady Brieva, Maicol Orihuela, Víctor López, Marcelo Antonio Diaz, Alejandra Peralta Ramos, Pa",
