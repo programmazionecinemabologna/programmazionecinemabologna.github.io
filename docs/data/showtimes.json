@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T21:48+01:00",
+ "generated_at": "2026-12-11T13:00+01:00",
  "sources": {
   "ccb": {
    "ok": true,
@@ -7,15 +7,15 @@
   },
   "cineteca": {
    "ok": true,
-   "count": 130
+   "count": 120
   },
   "popup": {
    "ok": true,
-   "count": 111
+   "count": 105
   },
   "galliera": {
    "ok": true,
-   "count": 24
+   "count": 21
   }
  },
  "cinemas": [
@@ -130,362 +130,6 @@
  ],
  "shows": [
   {
-   "cinema": "lumiere",
-   "sala": "Sala Scorsese",
-   "title": "Fjord",
-   "director": "Cristian Mungiu",
-   "start": "2026-12-10T16:00+01:00",
-   "vos": true,
-   "tags": [
-    "Prima visione"
-   ],
-   "ita": false,
-   "buy": null,
-   "info": "https://cinetecadibologna.it/programmazione/proiezione/fjord/?repeat=24033",
-   "image": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/10/coverlg.jpg",
-   "film": "https://cinetecadibologna.it/programmazione/proiezione/fjord"
-  },
-  {
-   "cinema": "lumiere",
-   "sala": "Sala Mastroianni",
-   "title": "Succederà questa notte",
-   "director": "Nanni Moretti",
-   "start": "2026-12-10T16:00+01:00",
-   "vos": false,
-   "tags": [
-    "Prima visione"
-   ],
-   "ita": true,
-   "buy": null,
-   "info": "https://cinetecadibologna.it/programmazione/proiezione/succedera-questa-notte/?repeat=23998",
-   "image": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/11/SuccederA020notte20film.webp",
-   "film": "https://cinetecadibologna.it/programmazione/proiezione/succedera-questa-notte"
-  },
-  {
-   "cinema": "modernissimo",
-   "sala": null,
-   "title": "Bronte: Cronaca di un massacro che i libri di storia non hanno raccontato",
-   "director": "Florestano Vancini",
-   "start": "2026-12-10T16:00+01:00",
-   "vos": false,
-   "tags": [
-    "Florestano Vancini 100"
-   ],
-   "ita": true,
-   "buy": null,
-   "info": "https://cinetecadibologna.it/programmazione/proiezione/bronte-cronaca-di-un-massacro-che-i-libri-di-storia-non-hanno-raccontato/?repeat=23719",
-   "image": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/11/coverlg-39.jpg",
-   "film": "https://cinetecadibologna.it/programmazione/proiezione/bronte-cronaca-di-un-massacro-che-i-libri-di-storia-non-hanno-raccontato"
-  },
-  {
-   "cinema": "cervi",
-   "sala": null,
-   "title": "Ricordando Abbas Kiarostami",
-   "director": null,
-   "start": "2026-12-10T17:00+01:00",
-   "vos": false,
-   "tags": [
-    "Appuntamento"
-   ],
-   "ita": false,
-   "buy": null,
-   "info": "https://cinetecadibologna.it/programmazione/proiezione/ricordando-abbas-kiarostami/?repeat=23720",
-   "image": "https://cinetecadibologna.it/programmazione/wp-content/uploads/sites/2/2026/11/kiarostami.jpg",
-   "film": "https://cinetecadibologna.it/programmazione/proiezione/ricordando-abbas-kiarostami"
-  },
-  {
-   "cinema": "galliera",
-   "sala": null,
-   "title": "Il corsetto",
-   "director": "Luis Clichy",
-   "start": "2026-12-10T17:00+01:00",
-   "vos": false,
-   "tags": [
-    "Selezione doc + salaopen",
-    "Prima visione"
-   ],
-   "buy": "https://linktr.ee/Galliera_Prenotazioni",
-   "info": "https://www.cinemateatrogalliera.it/il-corsetto/",
-   "image": null,
-   "film": "https://www.cinemateatrogalliera.it/il-corsetto"
-  },
-  {
-   "cinema": "lumiere",
-   "sala": "Sala Mastroianni",
-   "title": "Succederà questa notte",
-   "director": "Nanni Moretti",
-   "start": "2026-12-10T18:00+01:00",
-   "vos": false,
-   "tags": [
-    "Prima visione"
-   ],
-   "ita": true,
-   "buy": null,
-   "info": "https://cinetecadibologna.it/programmazione/proiezione/succedera-questa-notte/?repeat=23999",
-   "image": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/11/SuccederA020notte20film.webp",
-   "film": "https://cinetecadibologna.it/programmazione/proiezione/succedera-questa-notte"
-  },
-  {
-   "cinema": "modernissimo",
-   "sala": null,
-   "title": "La messa è finita",
-   "director": "Nanni Moretti",
-   "start": "2026-12-10T18:00+01:00",
-   "vos": false,
-   "tags": [
-    "Omaggio a Nanni Moretti"
-   ],
-   "ita": true,
-   "buy": null,
-   "info": "https://cinetecadibologna.it/programmazione/proiezione/la-messa-e-finita/?repeat=23721",
-   "image": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2020/09/messafinita-scaled.jpg",
-   "film": "https://cinetecadibologna.it/programmazione/proiezione/la-messa-e-finita"
-  },
-  {
-   "cinema": "cervi",
-   "sala": null,
-   "title": "Mustang",
-   "director": "Kasia Smutniak",
-   "start": "2026-12-10T18:10+01:00",
-   "vos": false,
-   "tags": [
-    "Prima visione"
-   ],
-   "ita": true,
-   "buy": null,
-   "info": "https://cinetecadibologna.it/programmazione/proiezione/mustang-2/?repeat=24050",
-   "image": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/10/1784013747285-scaled.jpg",
-   "film": "https://cinetecadibologna.it/programmazione/proiezione/mustang-2"
-  },
-  {
-   "cinema": "lumiere",
-   "sala": "Sala Scorsese",
-   "title": "Fjord",
-   "director": "Cristian Mungiu",
-   "start": "2026-12-10T18:45+01:00",
-   "vos": true,
-   "tags": [
-    "Prima visione"
-   ],
-   "ita": false,
-   "buy": null,
-   "info": "https://cinetecadibologna.it/programmazione/proiezione/fjord/?repeat=24034",
-   "image": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/10/coverlg.jpg",
-   "film": "https://cinetecadibologna.it/programmazione/proiezione/fjord"
-  },
-  {
-   "cinema": "galliera",
-   "sala": null,
-   "title": "Ingeborg bachmann – Qui non c’è nessuna donna",
-   "director": "Regina Schilling",
-   "start": "2026-12-10T19:00+01:00",
-   "vos": true,
-   "tags": [
-    "Selezione doc + salaopen",
-    "Prima visione esclusiva"
-   ],
-   "buy": "https://linktr.ee/Galliera_Prenotazioni",
-   "info": "https://www.cinemateatrogalliera.it/ingeborg-bachmann/",
-   "image": null,
-   "film": "https://www.cinemateatrogalliera.it/ingeborg-bachmann"
-  },
-  {
-   "cinema": "cervi",
-   "sala": null,
-   "title": "Fuksas. Da tutta la vita",
-   "director": "Elisa Fuksas",
-   "start": "2026-12-10T20:00+01:00",
-   "vos": false,
-   "tags": [
-    "Uno sguardo al documentario"
-   ],
-   "ita": true,
-   "buy": null,
-   "info": "https://cinetecadibologna.it/programmazione/proiezione/fuksas-da-tutta-la-vita/?repeat=23712",
-   "image": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/11/1783433681365-e1795086820814.jpg",
-   "film": "https://cinetecadibologna.it/programmazione/proiezione/fuksas-da-tutta-la-vita"
-  },
-  {
-   "cinema": "lumiere",
-   "sala": "Sala Mastroianni",
-   "title": "Succederà questa notte",
-   "director": "Nanni Moretti",
-   "start": "2026-12-10T20:00+01:00",
-   "vos": false,
-   "tags": [
-    "Prima visione"
-   ],
-   "ita": true,
-   "buy": null,
-   "info": "https://cinetecadibologna.it/programmazione/proiezione/succedera-questa-notte/?repeat=24000",
-   "image": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/11/SuccederA020notte20film.webp",
-   "film": "https://cinetecadibologna.it/programmazione/proiezione/succedera-questa-notte"
-  },
-  {
-   "cinema": "modernissimo",
-   "sala": null,
-   "title": "Visages Villages",
-   "director": "Agnès Varda e JR",
-   "start": "2026-12-10T20:00+01:00",
-   "vos": true,
-   "tags": [
-    "Viva Varda! La vita è un raccolto"
-   ],
-   "ita": false,
-   "buy": null,
-   "info": "https://cinetecadibologna.it/programmazione/proiezione/visages-villages/?repeat=23722",
-   "image": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2020/11/visages_villages.jpg",
-   "film": "https://cinetecadibologna.it/programmazione/proiezione/visages-villages"
-  },
-  {
-   "cinema": "bristol",
-   "sala": null,
-   "title": "Il mio nemico immaginario",
-   "director": "Antónia Lišková",
-   "start": "2026-12-10T21:00+01:00",
-   "vos": false,
-   "tags": [],
-   "buy": "https://bristol.popupcinema.18tickets.it/film/138914/95bd18bd-adaf-4a98-951d-92b3c948d2e8#theater-init",
-   "info": "https://bristol.popupcinema.18tickets.it/film/138914",
-   "image": "https://cdn.18tickets.net/ccb/uploads/film/playbill/138914/standard_5044a836-1a3c-473a-af17-48bae84887e0.jpg",
-   "film": "https://bristol.popupcinema.18tickets.it/film/138914"
-  },
-  {
-   "cinema": "galliera",
-   "sala": null,
-   "title": "Nella colonia penale",
-   "director": "Alberto Diana, Ferruccio Goia, Silvia Perra, Gaetano Crivaro",
-   "start": "2026-12-10T21:00+01:00",
-   "vos": false,
-   "tags": [
-    "Selezione doc + salaopen",
-    "Prima visione esclusiva"
-   ],
-   "buy": "https://linktr.ee/Galliera_Prenotazioni",
-   "info": "https://www.cinemateatrogalliera.it/nella-colonia-penale/",
-   "image": null,
-   "film": "https://www.cinemateatrogalliera.it/nella-colonia-penale"
-  },
-  {
-   "cinema": "arlecchino",
-   "sala": null,
-   "title": "Exit 8",
-   "director": "川村元気",
-   "start": "2026-12-10T21:30+01:00",
-   "vos": true,
-   "tags": [],
-   "buy": "https://arlecchino.popupcinema.18tickets.it/film/138913/a64d6327-ca3a-4a83-ab5c-3d4699eaa0d9#theater-init",
-   "info": "https://arlecchino.popupcinema.18tickets.it/film/138913",
-   "image": "https://cdn.18tickets.net/ccb/uploads/film/playbill/138913/standard_44db5609-2fd6-4826-b2aa-d10d49cf74f0.jpg",
-   "film": "https://arlecchino.popupcinema.18tickets.it/film/138913"
-  },
-  {
-   "cinema": "jolly",
-   "sala": null,
-   "title": "La notte delle fragole",
-   "director": "Alessandro Genovesi",
-   "start": "2026-12-10T21:30+01:00",
-   "vos": false,
-   "tags": [],
-   "buy": "https://jolly.popupcinema.18tickets.it/film/133434/a9c5a093-fa9f-40ba-87ef-7d97cc999b3f#theater-init",
-   "info": "https://jolly.popupcinema.18tickets.it/film/133434",
-   "image": "https://cdn.18tickets.net/ccb/uploads/film/playbill/133434/standard_f7b23267-33b3-4512-bc36-319e7b28d69b.jpg",
-   "film": "https://jolly.popupcinema.18tickets.it/film/133434"
-  },
-  {
-   "cinema": "lumiere",
-   "sala": "Sala Scorsese",
-   "title": "Dune",
-   "director": "Denis Villeneuve",
-   "start": "2026-12-10T21:30+01:00",
-   "vos": true,
-   "tags": [
-    "Evento speciale",
-    "Dune: la trilogia"
-   ],
-   "ita": false,
-   "buy": "https://lumiere.cinetecabologna.18tickets.it/film/8124/488425c0-29e9-4351-906a-f5dcbf7eae14#theater-init",
-   "info": "https://cinetecadibologna.it/programmazione/proiezione/dune-2/?repeat=23717",
-   "image": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2021/09/Dune-e1631619542974.jpg",
-   "film": "https://cinetecadibologna.it/programmazione/proiezione/dune-2"
-  },
-  {
-   "cinema": "medica",
-   "sala": null,
-   "title": "Club kid",
-   "director": "Jordan Firstman",
-   "start": "2026-12-10T21:45+01:00",
-   "vos": true,
-   "tags": [
-    "V.m. 14"
-   ],
-   "buy": "https://medica.popupcinema.18tickets.it/film/134392/774fa55b-8ab5-4a26-ab2d-772d1995dbc5#theater-init",
-   "info": "https://medica.popupcinema.18tickets.it/film/134392",
-   "image": "https://cdn.18tickets.net/ccb/uploads/film/playbill/134392/standard_2b4daf6f-6cef-4ade-b5ea-41be3601711c.jpg",
-   "film": "https://medica.popupcinema.18tickets.it/film/134392"
-  },
-  {
-   "cinema": "modernissimo",
-   "sala": null,
-   "title": "Diario di un pornografo",
-   "director": "Shōhei Imamura",
-   "start": "2026-12-10T21:45+01:00",
-   "vos": true,
-   "tags": [
-    "Shōhei Imamura 100"
-   ],
-   "ita": false,
-   "buy": "https://modernissimo.cinetecabologna.18tickets.it/film/111392?ref_date=2026-12-10",
-   "info": "https://cinetecadibologna.it/programmazione/proiezione/diario-di-un-pornografo/?repeat=23723",
-   "image": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/06/202606430_1_ORG.jpg",
-   "film": "https://cinetecadibologna.it/programmazione/proiezione/diario-di-un-pornografo"
-  },
-  {
-   "cinema": "cervi",
-   "sala": null,
-   "title": "Storie parallele",
-   "director": "Asghar Farhadi",
-   "start": "2026-12-10T22:00+01:00",
-   "vos": true,
-   "tags": [
-    "Prima visione"
-   ],
-   "ita": false,
-   "buy": "https://cinetecabologna.18tickets.it/film/112940?ref_date=2026-12-03",
-   "info": "https://cinetecadibologna.it/programmazione/proiezione/storie-parallele/?repeat=24063",
-   "image": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/11/Storie-parallele.jpg",
-   "film": "https://cinetecadibologna.it/programmazione/proiezione/storie-parallele"
-  },
-  {
-   "cinema": "lumiere",
-   "sala": "Sala Mastroianni",
-   "title": "Wild Horse Nine",
-   "director": "Martin McDonagh",
-   "start": "2026-12-10T22:00+01:00",
-   "vos": true,
-   "tags": [
-    "Prima visione"
-   ],
-   "ita": false,
-   "buy": "https://lumiere.cinetecabologna.18tickets.it/film/100367",
-   "info": "https://cinetecadibologna.it/programmazione/proiezione/wild-horse-nine/?repeat=24021",
-   "image": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/10/Wild-Horse-Nine.jpg",
-   "film": "https://cinetecadibologna.it/programmazione/proiezione/wild-horse-nine"
-  },
-  {
-   "cinema": "medica",
-   "sala": null,
-   "title": "Tutto l’amore che serve (My everything)",
-   "director": "Anne Sophie Bailly",
-   "start": "2026-12-11T10:00+01:00",
-   "vos": false,
-   "tags": [],
-   "buy": "https://medica.popupcinema.18tickets.it/film/29616/9b08d268-d4ee-4a7c-a125-32f88113d95e#theater-init",
-   "info": "https://medica.popupcinema.18tickets.it/film/29616",
-   "image": "https://cdn.18tickets.net/ccb/uploads/film/playbill/29616/standard_b1a78d51-5f65-4317-a977-7c22abb691ac.jpg",
-   "film": "https://medica.popupcinema.18tickets.it/film/29616"
-  },
-  {
    "cinema": "modernissimo",
    "sala": null,
    "title": "Danton",
@@ -494,23 +138,10 @@
    "vos": true,
    "tags": [],
    "ita": false,
-   "buy": "https://modernissimo.cinetecabologna.18tickets.it/film/111394?ref_date=2026-12-11",
+   "buy": null,
    "info": "https://cinetecadibologna.it/programmazione/proiezione/danton/?repeat=23728",
    "image": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/11/DANTON_slideshow.png",
    "film": "https://cinetecadibologna.it/programmazione/proiezione/danton"
-  },
-  {
-   "cinema": "medica",
-   "sala": null,
-   "title": "Noi e loro (The quiet son)",
-   "director": "Delphine Coulin, Muriel Coulin",
-   "start": "2026-12-11T11:55+01:00",
-   "vos": false,
-   "tags": [],
-   "buy": "https://medica.popupcinema.18tickets.it/film/27786/513cc992-561d-4580-b84a-8c224f3b8830#theater-init",
-   "info": "https://medica.popupcinema.18tickets.it/film/27786",
-   "image": "https://cdn.18tickets.net/ccb/uploads/film/playbill/27786/standard_a87b6726-ce1f-4bbc-8de8-d8af8c35a81b.jpg",
-   "film": "https://medica.popupcinema.18tickets.it/film/27786"
   },
   {
    "cinema": "modernissimo",
@@ -3027,7 +2658,7 @@
    "tags": [],
    "buy": "https://roma.ccb.18tickets.it/film/il-caso-marie-claire-v-o-_2026-6a9286e0-9e89-4dae-9288-bc2596274f5a/877552#sala",
    "info": "https://www.circuitocinemabologna.it/film/il-caso-marie-claire-v-o-2/",
-   "image": "https://www.circuitocinemabologna.it/wp-content/uploads/xb7igapDDvX8Wbz8shOlLIC8nJF-e1796656027496.webp",
+   "image": "https://www.circuitocinemabologna.it/wp-content/uploads/LAffaire-Marie-Claire-4-Photo-Marie-Camille-Orlando-c-2026-QUAD-FAM-ADNP-GAUMONT-FRANCE-3-CINEMA.jpg",
    "film": "https://www.circuitocinemabologna.it/film/il-caso-marie-claire-v-o-2"
   },
   {
@@ -3766,7 +3397,7 @@
    "tags": [],
    "buy": "https://roma.ccb.18tickets.it/film/il-caso-marie-claire-v-o-_2026-6a9286e0-9e89-4dae-9288-bc2596274f5a/877553#sala",
    "info": "https://www.circuitocinemabologna.it/film/il-caso-marie-claire-v-o-2/",
-   "image": "https://www.circuitocinemabologna.it/wp-content/uploads/xb7igapDDvX8Wbz8shOlLIC8nJF-e1796656027496.webp",
+   "image": "https://www.circuitocinemabologna.it/wp-content/uploads/LAffaire-Marie-Claire-4-Photo-Marie-Camille-Orlando-c-2026-QUAD-FAM-ADNP-GAUMONT-FRANCE-3-CINEMA.jpg",
    "film": "https://www.circuitocinemabologna.it/film/il-caso-marie-claire-v-o-2"
   },
   {
@@ -4511,7 +4142,7 @@
    "tags": [],
    "buy": "https://roma.ccb.18tickets.it/film/il-caso-marie-claire-v-o-_2026-6a9286e0-9e89-4dae-9288-bc2596274f5a/877554#sala",
    "info": "https://www.circuitocinemabologna.it/film/il-caso-marie-claire-v-o-2/",
-   "image": "https://www.circuitocinemabologna.it/wp-content/uploads/xb7igapDDvX8Wbz8shOlLIC8nJF-e1796656027496.webp",
+   "image": "https://www.circuitocinemabologna.it/wp-content/uploads/LAffaire-Marie-Claire-4-Photo-Marie-Camille-Orlando-c-2026-QUAD-FAM-ADNP-GAUMONT-FRANCE-3-CINEMA.jpg",
    "film": "https://www.circuitocinemabologna.it/film/il-caso-marie-claire-v-o-2"
   },
   {
@@ -5347,7 +4978,7 @@
    "tags": [],
    "buy": "https://roma.ccb.18tickets.it/film/il-caso-marie-claire-v-o-_2026-6a9286e0-9e89-4dae-9288-bc2596274f5a/877555#sala",
    "info": "https://www.circuitocinemabologna.it/film/il-caso-marie-claire-v-o-2/",
-   "image": "https://www.circuitocinemabologna.it/wp-content/uploads/xb7igapDDvX8Wbz8shOlLIC8nJF-e1796656027496.webp",
+   "image": "https://www.circuitocinemabologna.it/wp-content/uploads/LAffaire-Marie-Claire-4-Photo-Marie-Camille-Orlando-c-2026-QUAD-FAM-ADNP-GAUMONT-FRANCE-3-CINEMA.jpg",
    "film": "https://www.circuitocinemabologna.it/film/il-caso-marie-claire-v-o-2"
   },
   {
@@ -5945,8 +5576,24 @@
    ],
    "buy": "https://odeon.ccb.18tickets.it/film/il-caso-marie-claire_2026/877281#sala",
    "info": "https://www.circuitocinemabologna.it/film/il-caso-marie-claire/",
-   "image": "https://www.circuitocinemabologna.it/wp-content/uploads/Il-caso-Marie-Claire-e1795625819507.jpg",
+   "image": "https://www.circuitocinemabologna.it/wp-content/uploads/xb7igapDDvX8Wbz8shOlLIC8nJF-e1796656027496.webp",
    "film": "https://www.circuitocinemabologna.it/film/il-caso-marie-claire"
+  },
+  {
+   "cinema": "modernissimo",
+   "sala": null,
+   "title": "Intrigo internazionale",
+   "director": "Alfred Hitchcock",
+   "start": "2026-12-20T10:30+01:00",
+   "vos": true,
+   "tags": [
+    "Domenica Matinée | Best of Modernissimo"
+   ],
+   "ita": false,
+   "buy": "https://modernissimo.cinetecabologna.18tickets.it/film/11092",
+   "info": "https://cinetecadibologna.it/programmazione/proiezione/intrigo-internazionale/?repeat=23782",
+   "image": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2022/09/intrigo3.jpg",
+   "film": "https://cinetecadibologna.it/programmazione/proiezione/intrigo-internazionale"
   },
   {
    "cinema": "odeon",
@@ -5980,6 +5627,36 @@
    "film": "https://medica.popupcinema.18tickets.it/film/117165"
   },
   {
+   "cinema": "modernissimo",
+   "sala": null,
+   "title": "Le avventure di Bianca e Bernie",
+   "director": "John Lounsbery e Wolfgang Reitherman e Art Stevens",
+   "start": "2026-12-20T16:00+01:00",
+   "vos": false,
+   "tags": [
+    "Schermi e Lavagne"
+   ],
+   "ita": false,
+   "buy": "https://modernissimo.cinetecabologna.18tickets.it/film/111984",
+   "info": "https://cinetecadibologna.it/programmazione/proiezione/le-avventure-di-bianca-e-bernie/?repeat=23783",
+   "image": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/11/bianca-e-bernie.webp",
+   "film": "https://cinetecadibologna.it/programmazione/proiezione/le-avventure-di-bianca-e-bernie"
+  },
+  {
+   "cinema": "modernissimo",
+   "sala": null,
+   "title": "Nostalghia",
+   "director": "Andrej A. Tarkovskij",
+   "start": "2026-12-20T17:30+01:00",
+   "vos": true,
+   "tags": [],
+   "ita": false,
+   "buy": "https://modernissimo.cinetecabologna.18tickets.it/film/6043",
+   "info": "https://cinetecadibologna.it/programmazione/proiezione/nostalghia/?repeat=23784",
+   "image": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2021/09/NOSTALGHIA-BANNER.jpg",
+   "film": "https://cinetecadibologna.it/programmazione/proiezione/nostalghia"
+  },
+  {
    "cinema": "medica",
    "sala": null,
    "title": "Avengers: Doomsday",
@@ -5995,6 +5672,22 @@
    "film": "https://medica.popupcinema.18tickets.it/film/117198"
   },
   {
+   "cinema": "modernissimo",
+   "sala": null,
+   "title": "Aprile",
+   "director": "Nanni Moretti",
+   "start": "2026-12-20T20:00+01:00",
+   "vos": false,
+   "tags": [
+    "Omaggio a Nanni Moretti"
+   ],
+   "ita": true,
+   "buy": "https://modernissimo.cinetecabologna.18tickets.it/film/112148",
+   "info": "https://cinetecadibologna.it/programmazione/proiezione/aprile-il-grido-dangoscia-delluccello-predatore-20-tagli-di-aprile/?repeat=23785",
+   "image": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/11/aprile-nanni-moretti.webp",
+   "film": "https://cinetecadibologna.it/programmazione/proiezione/aprile-il-grido-dangoscia-delluccello-predatore-20-tagli-di-aprile"
+  },
+  {
    "cinema": "medica",
    "sala": null,
    "title": "Avengers: Doomsday",
@@ -6008,6 +5701,22 @@
    "info": "https://medica.popupcinema.18tickets.it/film/117198",
    "image": "https://cdn.18tickets.net/ccb/uploads/film/playbill/117198/standard_5329d09e-f352-4896-a4be-ff2d36a6ce71.jpg",
    "film": "https://medica.popupcinema.18tickets.it/film/117198"
+  },
+  {
+   "cinema": "modernissimo",
+   "sala": null,
+   "title": "L’impero dei sensi",
+   "director": "Nagisa Oshima",
+   "start": "2026-12-20T22:15+01:00",
+   "vos": true,
+   "tags": [
+    "Shōhei Imamura 100"
+   ],
+   "ita": false,
+   "buy": "https://modernissimo.cinetecabologna.18tickets.it/film/8575",
+   "info": "https://cinetecadibologna.it/programmazione/proiezione/ecco-limpero-dei-sensi/?repeat=23786",
+   "image": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2021/10/impero-min.jpg",
+   "film": "https://cinetecadibologna.it/programmazione/proiezione/ecco-limpero-dei-sensi"
   },
   {
    "cinema": "medica",
@@ -6147,7 +5856,7 @@
   {
    "cinema": "galliera",
    "sala": null,
-   "title": "Una artista straordinaria prima visione esclusiva gio 10/12 ore 19:00 mar 15/12 ore 21:00 >>>",
+   "title": "Nuova storia colpo di fulmine ven 11/12 ore 16:30 sab 12/12 ore 21:30 dom 13/12 ore 18:45 mer 16/12 ore 16:30 una poesia",
    "director": null,
    "start": "2026-12-31T21:30+01:00",
    "vos": true,
@@ -6237,126 +5946,21 @@
   }
  ],
  "films": {
-  "https://cinetecadibologna.it/programmazione/proiezione/fjord": {
-   "country": "Norvegia, Romania, Svezia, Finlandia, Danimarca, Francia",
-   "year": 2026,
-   "duration": 146,
-   "cast": "Renate Reinsve",
-   "plot": "“Famiglia evangelista dalla Romania alla Norvegia, causa lavoro. L’affidamento della prole (cinque bimbi, con un neonato) è tolto ai genitori (Stan e Reinsve), a causa di un livido sul volto della figlia adolescente: la loro educazione rigida (no a device e musica, sì a punizioni) non è adatta a un paese laico e progressista. Le destre protestano. Con il solito realismo lucido e sardonico Mungiu mette a paradossale processo una cultura subdola che, tramite la lingua della burocrazia, impone la propria verità” (Giorgio Sangiorgio). Palma d’Oro a Cannes 2026, seconda per il regista rumeno diciassette anni dopo 4 mesi, 3 settimane, 2 giorni .",
-   "trailer": "https://www.youtube.com/watch?v=frg59VOungA",
-   "still": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/10/coverlg-1200x630.jpg",
+  "https://cinetecadibologna.it/programmazione/proiezione/danton": {
+   "country": "Polonia, Francia",
+   "year": 1983,
+   "duration": 136,
+   "plot": "Gli ultimi giorni della vita di Danton (un sanguigno Gérard Depardieu), quando ormai la frattura con l’implacabile Robespierre è insanabile e la lama della ghigliottina incombe sulla sua testa. Tratto da L’affare Danton , opera teatrale degli anni Trenta che Wajda aveva già portato in scena nel 1975, questo sontuoso e movimentato film di produzione francese sceneggiato da Jean-Claude Carrière rilegge il regime del Terrore come uno scontro ideologico fra intransigenza rivoluzionaria e libertarismo fondato sul consenso popolare. L’attualità del film, nel 1983, non passò inosservata: suscitò accuse di eresia nella sinistra francese e venne salutato in Polonia come un atto di eroica resistenza dal movimento di Solidarność, durante la legge marziale.",
+   "still": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/11/DANTON_slideshow.png",
    "fetched_at": "2026-12-09T08:39+01:00"
   },
-  "https://cinetecadibologna.it/programmazione/proiezione/succedera-questa-notte": {
-   "country": "Italia, Francia, Spagna",
-   "year": 2026,
-   "duration": 103,
-   "cast": "Jasmine Trinca e Louis Garrel",
-   "plot": "Dopo il passaggio a Venezia 2026, arriva in sala il nuovo film del leone di Monteverde, protagonisti Louis Garrel e Jasmine Trinca. “Come spesso è capitato, un altro Moretti che non ci si aspettava. Un film d’amore caldo, travolgente, come di rado se ne sono visti in Italia. Le vicende parallele di un uomo e una donna lungo i decenni, il loro incrociarsi, sfiorarsi, l’impossibilità e il persistere dei legami. E su tutto lo scorrere del tempo, malinconico e struggente, i padri e i figli. Il film, di libertà e scioltezza assoluta, è tratto da alcuni racconti di Eshkol Nevo, ma ricorda la leggerezza fulminea dei Sillabari di Parise. [...] Il sentimento pervade ogni inquadratura e il sottotono si apre a momenti lirici, visionari” (Emiliano Morreale).",
-   "trailer": "https://www.youtube.com/watch?v=f4z6pq2tCjM",
-   "still": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/11/SuccederA020notte20film-1200x630.webp",
-   "fetched_at": "2026-12-07T17:55+01:00"
-  },
-  "https://cinetecadibologna.it/programmazione/proiezione/bronte-cronaca-di-un-massacro-che-i-libri-di-storia-non-hanno-raccontato": {
-   "country": "Italia, Jugoslavia",
-   "year": 1972,
-   "duration": 109,
-   "plot": "Per Leonardo Sciascia, uno degli sceneggiatori, Bronte andava a cercare il classico scheletro nell’armadio. La figura fino ad allora immacolata di Bixio veniva scaraventata giù dal piedistallo, portando con sé, nella caduta, una buona parte della Gloria nazionale. Il film spicca ancora per rigore filologico e alta consapevolezza stilistica. “Ho girato tutto Bronte senza quasi mai mettere la macchina da presa su un carrello, la macchina era sempre in mano, libera, sciolta, perché ritenevo giusto usarla così in questo tipo di racconto, conciso, concitato, violento. Volevo dare la sensazione del materiale rubato da una specie di cronista che si fosse trovato a Bronte nel 1860” (Florestano Vancini). (am) Copia proveniente da CSC – Cineteca Nazionale",
-   "still": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/11/coverlg-39-1200x630.jpg",
-   "fetched_at": "2026-12-08T21:21+01:00"
-  },
-  "https://cinetecadibologna.it/programmazione/proiezione/ricordando-abbas-kiarostami": {
-   "plot": "ABBAS KIAROSTAMI, IL SAPORE DELLA POESIA di A. Albertano (2026), omaggio dedicato al grande regista iraniano a dieci anni dalla sua scomparsa. Conosciuto soprattutto per lo sguardo sulla realtà, il cinema di Kiarostami si ispira principalmente alla poesia. Su immagini inedite relative ai suoi soggiorni a Bologna e Locarno, il cortometraggio alterna sue considerazioni sul cinema a sue composizioni poetiche. DANIEL SCHMID UN RACCONTO FUORI STAGIONE di A. Albertano (2020) è tratto da conversazioni col regista svizzero Daniel Schmid tenutesi a Bologna. Durante tale soggiorno, ha reso omaggio ad Abbas Kiarostami Incontro con Anna Albertano, Luca Baroncini e Luisa Ceretto In collaborazione con FONDO ACHIVIO M.C e S.N.C.C.I. gruppo Emilia-Romagna, col patrocinio del Comune di Bologna",
-   "still": "https://cinetecadibologna.it/programmazione/wp-content/uploads/sites/2/2026/11/kiarostami.jpg",
-   "fetched_at": "2026-12-08T21:21+01:00"
-  },
-  "https://www.cinemateatrogalliera.it/il-corsetto": {
-   "country": "Francia, Belgio",
-   "year": 2026,
-   "genre": "Animazione",
-   "duration": 90,
-   "cast": "Alexandre Astier, Rod Paradot, Brune Moulin, Dimitris Golas, Gary Clichy",
-   "plot": "Nella Francia rurale, Christophe, 10 anni, cerca di essere all’altezza del padre, rigido e distante, nella fattoria di famiglia. Ma il bambino inizia improvvisamente a piegarsi e a crollare su sè stesso senza preavviso — sul trattore, a scuola, a tavola… Un medico trova la soluzione: Christophe deve indossare un corsetto di ferro per restare dritto. Costretto a reinventare la propria vita lontano dalla fattoria, Christophe scopre una nuova passione per la musica, incontra una nuova amica e la segue nella sua prima marachella. Ma tutto questo basterà davvero a rimettere in equilibrio ciò che si è spezzato?",
-   "trailer": "https://www.youtube.com/watch?v=d5FuOrwA5-E",
-   "still": "https://www.cinemateatrogalliera.it/wp-content/uploads/2026/11/13.png",
-   "fetched_at": "2026-12-04T08:20+01:00"
-  },
-  "https://cinetecadibologna.it/programmazione/proiezione/la-messa-e-finita": {
-   "country": "Italia",
-   "year": 1985,
-   "duration": 95,
-   "plot": "Dopo una lunga assenza, Don Giulio torna a Roma, sua città natale. Ma tutto è cambiato. Specchio tagliente e incredibilmente lucido delle fratture dell’Italia di metà anni Ottanta, è il film più duro e il meno sarcastico di Moretti. La fede che Don Giulio cerca, inutilmente, è più negli uomini che in Dio, la fuga l’unica soluzione di fronte alla consapevolezza della propria incapacità di accettare il mondo e di essere accettati. Memorabile, e solo parzialmente consolatorio, il finale del ballo in chiesa sulle note di Ritornerai di Bruno Lauzi. Orso d’argento a Berlino. (gds)",
-   "still": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2020/09/messafinita-scaled.jpg",
-   "fetched_at": "2026-12-08T21:21+01:00"
-  },
-  "https://cinetecadibologna.it/programmazione/proiezione/mustang-2": {
-   "country": "Italia",
-   "year": 2026,
-   "duration": 105,
-   "plot": "Nel 2003 Kasia e Pietro, zaino in spalla e una piccola telecamera, partono per il Mustang, nel Nepal. Quel luogo sospeso nel tempo, dove non esiste neppure la strada, diventa parte di loro e lì si scambiano una promessa: tornare e fare qualcosa per proteggere quella cultura. Anni dopo, la figlia Sophie ritrova le immagini di quel viaggio e parte a sua volta per quei luoghi, raccogliendo il testimone dei genitori. L’incontro con Kunzom e la costruzione di una scuola per i bambini della regione diventano il compimento di quella promessa. Attraverso oltre vent’anni di riprese, tra memoria privata e storia collettiva, Kasia Smutniak dà forma a un racconto sul tempo, la perdita e ciò che resiste al cambiamento, cercando ciò che resta quando tutto si trasforma in quel flusso che in Mustang chiamano Samsara.",
-   "trailer": "https://www.youtube.com/watch?v=0wvgNljFkQg",
-   "still": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/10/1784013747285-1200x630.jpg",
-   "fetched_at": "2026-12-10T21:49+01:00"
-  },
-  "https://www.cinemateatrogalliera.it/ingeborg-bachmann": {
-   "country": "Germania, Austria",
-   "year": 2026,
-   "genre": "Documentario",
-   "duration": 98,
-   "cast": "Sandra Hüller selezione doc",
-   "plot": "La regista invita l’attrice Sandra Hüller a compiere insieme un viaggio a Roma, sulle tracce della grande scrittrice Ingeborg Bachmann, che visse nella capitale per quasi vent’anni. Immaginando una giornata qualunque degli ultimi giorni di Ingeborg, Sandra Hüller si immerge nelle parole della Bachmann, con una presenza fisica intensa e perturbante. Tra scene improvvisate, materiali d’archivio, frammenti di diari, lettere e testi, il film ripercorre la sua avventura poetica: i fantasmi della guerra, la consacrazione letteraria, il peso della fama, gli amori che l’hanno segnata e ferita, fino ai suoi ultimi giorni sola e ritirata. Il ritratto di una donna libera e insofferente alle categorizzazioni, che ha fatto della sua vita un’incessante lotta per trovare un suo modo di stare al mondo.",
-   "trailer": "https://www.youtube.com/watch?v=hEXWp43v_3w",
-   "still": "https://www.cinemateatrogalliera.it/wp-content/uploads/2026/11/REEL-NEW-26.11-5.png",
-   "fetched_at": "2026-12-10T21:49+01:00"
-  },
-  "https://cinetecadibologna.it/programmazione/proiezione/fuksas-da-tutta-la-vita": {
-   "country": "Italia",
-   "year": 2026,
-   "duration": 115,
-   "plot": "“Quanti anni sono che abbiamo iniziato a girare questo film?”, chiede la regista al protagonista. E lui: “Da tutta la vita”. Il racconto pubblico e privato di Massimiliano Fuksas, fatto di architettura, pittura, incontri straordinari, passione, ma anche perdite e ricordi incongruenti. Tra presente e passato, il rapporto tra protagonista e regista si specchia in quello tra padre e figlia che finalmente, grazie a questo film di una vita, riescono a conoscersi e, soprattutto, a inventarsi.",
-   "still": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/11/1783433681365-e1795086820814-1200x630.jpg",
-   "fetched_at": "2026-12-06T04:56+01:00"
-  },
-  "https://cinetecadibologna.it/programmazione/proiezione/visages-villages": {
+  "https://cinetecadibologna.it/programmazione/proiezione/agnes-de-ci-de-la-varda": {
    "country": "Francia",
-   "year": 2017,
-   "duration": 93,
-   "plot": "Agnès Varda e lo street artist JR. Ottantotto anni lei, trentatré lui. Scoprono la comune passione per le immagini e i dispositivi che permettono di crearle, condividerle, esporle. Viaggiano attraverso la Francia rurale a bordo di un bizzarro camion-macchina fotografica. Arrivano nei luoghi, stabiliscono contatti, parlano, ascoltano, fotografano, trasferiscono visi e figure su antiche mura, pareti fatiscenti, negozi e fienili. Un viaggio sentimentale e antropologico nel cuore del nostro tempo presente. Un road movie d’intensa giovinezza e saggezza.",
-   "still": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2020/11/visages_villages.jpg",
-   "fetched_at": "2026-12-08T21:21+01:00"
-  },
-  "https://bristol.popupcinema.18tickets.it/film/138914": {
-   "year": 2026,
-   "cast": "Fabio Volo, Giulia Bevilacqua, Loretta Goggi, Elena Sophia Senise, Pietro Serpi, Christian Roberto, Alessandro Piccolo, Luigi... Trama Emma, una bambina di nove anni curiosa e fantasiosa, adora gli unicorni, le astronavi e gli alberi di Natale. Vive con la sua stravagante famiglia: la madre Sara, appassionata di gastronomia molecolare, l’arguta nonna Loredana e il severo padre Leo, insegnante di scienze preoccupato per il mondo fantastico in cui vive Emma. L’amico immaginario di Emma, Mojito, la aiuta a sfuggire alla realtà, ma suoi genitori, sul punto di separarsi, faticano a capirla. Nel frattempo, ricompare Bob, l’amico immaginario dimenticato da Leo, che cerca di riallacciare i rapporti con lui prima di scomparire per sempre. La storia esplora il viaggio di Emma per trovare un equilibrio tra i suoi sogni, la realtà e le dinamiche della sua famiglia. Info 97 min",
-   "plot": "Emma, una bambina di nove anni curiosa e fantasiosa, adora gli unicorni, le astronavi e gli alberi di Natale. Vive con la sua stravagante famiglia: la madre Sara, appassionata di gastronomia molecolare, l’arguta nonna Loredana e il severo padre Leo, insegnante di scienze preoccupato per il mondo fantastico in cui vive Emma. L’amico immaginario di Emma, Mojito, la aiuta a sfuggire alla realtà, ma suoi genitori, sul punto di separarsi, faticano a capirla. Nel frattempo, ricompare Bob, l’amico immaginario dimenticato da Leo, che cerca di riallacciare i rapporti con lui prima di scomparire per sempre. La storia esplora il viaggio di Emma per trovare un equilibrio tra i suoi sogni, la realtà e le dinamiche della sua famiglia.",
-   "genre": "Commedia",
-   "duration": 97,
-   "trailer": "https://www.youtube.com/watch?v=jGh_vnmEx_o",
-   "poster": "https://cdn.18tickets.net/ccb/uploads/film/playbill/138914/standard_5044a836-1a3c-473a-af17-48bae84887e0.jpg",
-   "fetched_at": "2026-12-10T00:25+01:00",
-   "wd_checked": true
-  },
-  "https://www.cinemateatrogalliera.it/nella-colonia-penale": {
-   "country": "Italia",
-   "year": 2025,
-   "genre": "Documentario",
-   "duration": 85,
-   "plot": "In Sardegna, nascoste in luoghi quasi inaccessibili, esistono ancora oggi tre delle ultime colonie penali attive in Europa. In queste case di lavoro all’aperto, i detenuti scontano la pena dividendo il loro tempo tra le mura della cella e il lavoro: coltivano la terra, allevano animali da pascolo, svolgono compiti di manutenzione della stessa struttura in cui sono rinchiusi. A Isili, Mamone, e Is Arenas i detenuti sono perlopiù persone migranti. Ignoriamo la loro provenienza, il reato per cui sono stati rinchiusi, per quanto tempo ancora dovranno stare lontani dal mondo. Il lavoro scandisce il tempo fermo e dilatato della prigionia, in cui l’uomo e animale vivono a stretto contatto. Il dispositivo di sorveglianza e repressione sembra ripetersi immutato di fronte alla macchina da presa, di colonia in colonia. Cambiano i volti, le guardie e i condannati, ma il sistema di controllo rimane il medesimo. Nell’ex colonia penale dell’Asinara, quando il rapporto tra carceriere e carcerato viene meno, tra le rovine delle prigioni abbandonate emerge una nuova dialettica di sopraffazione, che vede a confronto l’animale in libertà di fronte all’essere umano. Nella colonia penale è un film che si immerge in uno spazio di eccezione: un regime carcerario retaggio del passato, sul punto di scomparire, lontano dalla nostra società, ma di cui è allo stesso tempo una diretta emanazione della stessa.",
-   "trailer": "https://www.youtube.com/watch?v=VT7dM5qCplw",
-   "still": "https://www.cinemateatrogalliera.it/wp-content/uploads/2026/12/6.-Nella-colonia-penale.jpg",
-   "fetched_at": "2026-12-10T21:49+01:00"
-  },
-  "https://arlecchino.popupcinema.18tickets.it/film/138913": {
-   "year": 2025,
-   "cast": "Kazunari Ninomiya, 河内大和, 浅沼成, 花瀬琴音, 小松菜奈, 大塚ヒロタ, 中島多羅, 曽田怜央, 上田実規朗, ヒカキン Trama Un uomo intrappolato in un infinito corridoio sterile della metropolitana si mette alla ricerca dell'uscita 8. Le regole della sua ricerca sono semplici: non trascurare nulla che sia fuori dall'ordinario. Se scopri un'anomalia, torna immediatamente indietro. Se non la trovi, prosegui. Poi esci dall'uscita 8. Ma anche una sola svista lo riporterà al punto di partenza. Riuscirà mai a raggiungere il suo obiettivo e a fuggire da questo corridoio infinito? Info 94 min",
-   "plot": "Un uomo intrappolato in un infinito corridoio sterile della metropolitana si mette alla ricerca dell'uscita 8. Le regole della sua ricerca sono semplici: non trascurare nulla che sia fuori dall'ordinario. Se scopri un'anomalia, torna immediatamente indietro. Se non la trovi, prosegui. Poi esci dall'uscita 8. Ma anche una sola svista lo riporterà al punto di partenza. Riuscirà mai a raggiungere il suo obiettivo e a fuggire da questo corridoio infinito?",
-   "genre": "Horror, Mistero",
-   "duration": 94,
-   "trailer": "https://www.youtube.com/watch?v=Jy1HIBaKivc",
-   "poster": "https://cdn.18tickets.net/ccb/uploads/film/playbill/138913/standard_44db5609-2fd6-4826-b2aa-d10d49cf74f0.jpg",
-   "fetched_at": "2026-12-10T00:25+01:00",
-   "wd_checked": true,
-   "country": "Giappone"
+   "year": 2011,
+   "duration": 90,
+   "plot": "(5 episodi da 45’) Curiosa del mondo fino alla fine, Varda parte da e ritorna a rue Daguerre carica di esperienze da condividere. Nasce così la miniserie in cinque episodi per Arte, sorta di spin-off di Les Plages d’Agnès. Dal 2008 al 2011, mentre accompagna i suoi film in giro per il mondo, riprende, con la leggerezza del digitale, città, volti, musei, artisti. Abile storyteller, al rientro a casa usa la sua cinécriture per montare una trama audiovisiva di cui è protagonista e al cui centro c’è sempre l’incontro. Con il suo entusiasmo, la sua ironia, la sua capacità di vedere con consapevolezza i guasti del mondo ma di conservare, grazie alla bellezza, uno sguardo utopico, Varda ci regala la possibilità della tenerezza e del sorriso nelle tenebre del nostro contemporaneo. (anm)",
+   "still": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/04/e4918d108b5398787f1d066058ed2d8a-1200x630.jpeg",
+   "fetched_at": "2026-12-09T08:39+01:00"
   },
   "https://jolly.popupcinema.18tickets.it/film/133434": {
    "year": 2026,
@@ -6370,94 +5974,6 @@
    "wd_checked": true,
    "country": "Italia"
   },
-  "https://cinetecadibologna.it/programmazione/proiezione/dune-2": {
-   "country": "USA",
-   "year": 2021,
-   "duration": 155,
-   "cast": "Oscar Isaac, Timothée Chalamet, Josh Brolin, Javier Bardem, Stellan Skarsgård e Charlotte Rampling",
-   "plot": "Denis Villeneuve porta sullo schermo la saga fantascientifica scritta da Frank Herbert, affidandosi a un cast di nuovi divi (guidato da Timothée Chalamet) e grandi nomi (tra gli altri Oscar Isaac, Javier Bardem, Charlotte Rampling) e alla sceneggiatura del veterano Eric Roth (Oscar per Forrest Gump ). Le vicende del giovane Paul e del pianeta Arrakis intrecciano temi cari al regista (la ricerca di sé, la connessione tra esseri umani, la critica al potere), inseguendo una verità e una concretezza che rifugge gli eccessi digitali di tanta fantascienza recente. Per i fan più impazienti, tutte le proiezioni di Dune e Dune – Parte Due saranno accompagnate da un video-saluto del cast e da un estratto in esclusiva del terzo capitolo della saga, che presenteremo integralmente in anteprima il 15 dicembre. Dal giorno successivo il film sarà in tenitura al Lumière e dal 24 verrà proiettato in 70mm.",
-   "trailer": "https://www.youtube.com/watch?v=8g18jFHCLXk",
-   "still": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2021/09/Dune-e1631619542974.jpg",
-   "fetched_at": "2026-12-07T17:55+01:00"
-  },
-  "https://medica.popupcinema.18tickets.it/film/134392": {
-   "year": 2026,
-   "cast": "Jordan Firstman, Reggie Absolom, Cara Delevingne, Diego Calva, Kirby Howell Baptiste, Colleen Camp, Vicki Pepperdine, Nigil W... Trama Diretto da Jordan Firstman Info 126 min",
-   "plot": "Diretto da Jordan Firstman",
-   "genre": "Commedia, Dramma",
-   "duration": 126,
-   "poster": "https://cdn.18tickets.net/ccb/uploads/film/playbill/134392/standard_2b4daf6f-6cef-4ade-b5ea-41be3601711c.jpg",
-   "fetched_at": "2026-12-10T21:49+01:00",
-   "wd_checked": true,
-   "country": "Stati Uniti d'America"
-  },
-  "https://cinetecadibologna.it/programmazione/proiezione/diario-di-un-pornografo": {
-   "country": "Giappone",
-   "year": 1966,
-   "duration": 128,
-   "plot": "“È un film esemplare della visione feroce di Imamura, con la sua ossessione per il sesso che può essere prigione o sovversione, e l’attenzione ai reietti psicologici e sociali. Un regista di film pornografici amatoriali vive in casa di una signora che è la sua amante, e il suo rapporto con la di lei figlia adolescente si va complicando. Un universo di impressionanti abiezioni, perversioni e meschinità è osservato con pietà esemplare, e se lo sguardo tra imperturbabile e sarcastico può ricordare il cinema coevo di Marco Ferreri, lo stile è però sontuoso, straniante e barocco” (Emiliano Morreale).",
-   "still": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/06/202606430_1_ORG-1200x630.jpg",
-   "fetched_at": "2026-12-08T21:21+01:00"
-  },
-  "https://cinetecadibologna.it/programmazione/proiezione/storie-parallele": {
-   "country": "Francia, Belgio, Italia",
-   "year": 2026,
-   "duration": 139,
-   "cast": "Vincent Cassel, Isabelle Huppert, Virginie Efira e Pierre Niney",
-   "plot": "Una solitaria romanziera parigina trova l’ispirazione spiando nell’appartamento di fronte. È l’innesco di una catena di eventi che riscrive vite e relazioni di tutti i personaggi coinvolti. È tratto dal Decalogo 6 di Krzysztof Kieślowski il nuovo film dell’iraniano Asghar Farhadi, il terzo girato in Europa, ma è anche un omaggio ad Alfred Hitchcock. Tra osservazione umana e tensione drammatica, il regista di Una separazione e Un eroe riflette sul processo creativo esplorando la permeabilità del confine tra realtà e finzione, immaginazione e falsificazione. Con un cast di star francesi guidato da Isabelle Huppert.",
-   "trailer": "https://www.youtube.com/watch?v=uOC5yhEYNCE",
-   "still": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/11/Storie-parallele-1200x630.jpg",
-   "fetched_at": "2026-12-10T21:49+01:00"
-  },
-  "https://cinetecadibologna.it/programmazione/proiezione/wild-horse-nine": {
-   "country": "GB, USA",
-   "year": 2026,
-   "duration": 118,
-   "cast": "Sam Rockwell, John Malkovich e Steve Buscemi",
-   "plot": "Due agenti della CIA lasciano il Cile poco prima del golpe contro Allende per una gita sull’isola di Pasqua, ma il loro non è un viaggio di piacere. Dopo Tre manifesti a Ebbing, Missouri e Gli spiriti dell’isola , McDonagh si conferma “uno dei più ispirati cantori cinematografici della brutalità e dell’imprevedibilità dell’esistenza. […] Wild Horse Nine gioca, infatti, in maniera brillante col genere spionistico […] e nel frattempo si stratifica progressivamente e si trasforma in un apologo tragico e politico. […] Si muore dal ridere, mentre si assiste allo spettacolo di un confronto senza vincitori possibili, che riflette amaramente sugli abusi del potere” (Marianna Cappi). Coppa Volpi a Venezia 2026 per John Malkovich, irresistibile in coppia con Sam Rockwell.",
-   "trailer": "https://www.youtube.com/watch?v=kqxuamKxRTo",
-   "still": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/10/Wild-Horse-Nine-1200x630.jpg",
-   "fetched_at": "2026-12-07T00:18+01:00"
-  },
-  "https://medica.popupcinema.18tickets.it/film/29616": {
-   "year": 2024,
-   "cast": "Laure Calamy, Charles Peccia Galletto, Julie Froger, Geert Van Rampelberg, Rebecca Finet, Pasquale D'inca, Aissatou Diallo Sa... Trama È un rapporto quasi simbiotico quello tra Mona, combattiva madre single, e suo figlio Joel, un ragazzo con disabilità cognitiva altrettanto risoluto. Joel lavora in un centro specializzato ed è perdutamente innamorato della sua collega Oceane, anche lei una ragazza con disabilità. Quando Mona, che nulla sapeva della relazione tra i due, scopre che Oceane è incinta, le sue certezze e il suo mondo iniziano a vacillare. La donna dovrà mettere in discussione la propria vita, le proprie scelte e le proprie prospettive per riconnettersi col figlio e ritrovare la forza di amare, anche se stessa. Info 95 min",
-   "plot": "È un rapporto quasi simbiotico quello tra Mona, combattiva madre single, e suo figlio Joel, un ragazzo con disabilità cognitiva altrettanto risoluto. Joel lavora in un centro specializzato ed è perdutamente innamorato della sua collega Oceane, anche lei una ragazza con disabilità. Quando Mona, che nulla sapeva della relazione tra i due, scopre che Oceane è incinta, le sue certezze e il suo mondo iniziano a vacillare. La donna dovrà mettere in discussione la propria vita, le proprie scelte e le proprie prospettive per riconnettersi col figlio e ritrovare la forza di amare, anche se stessa.",
-   "genre": "Dramma",
-   "duration": 95,
-   "trailer": "https://www.youtube.com/watch?v=cPzbxlc9UrY",
-   "poster": "https://cdn.18tickets.net/ccb/uploads/film/playbill/29616/standard_b1a78d51-5f65-4317-a977-7c22abb691ac.jpg",
-   "fetched_at": "2026-12-10T00:25+01:00",
-   "wd_checked": true
-  },
-  "https://cinetecadibologna.it/programmazione/proiezione/danton": {
-   "country": "Polonia, Francia",
-   "year": 1983,
-   "duration": 136,
-   "plot": "Gli ultimi giorni della vita di Danton (un sanguigno Gérard Depardieu), quando ormai la frattura con l’implacabile Robespierre è insanabile e la lama della ghigliottina incombe sulla sua testa. Tratto da L’affare Danton , opera teatrale degli anni Trenta che Wajda aveva già portato in scena nel 1975, questo sontuoso e movimentato film di produzione francese sceneggiato da Jean-Claude Carrière rilegge il regime del Terrore come uno scontro ideologico fra intransigenza rivoluzionaria e libertarismo fondato sul consenso popolare. L’attualità del film, nel 1983, non passò inosservata: suscitò accuse di eresia nella sinistra francese e venne salutato in Polonia come un atto di eroica resistenza dal movimento di Solidarność, durante la legge marziale.",
-   "still": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/11/DANTON_slideshow.png",
-   "fetched_at": "2026-12-09T08:39+01:00"
-  },
-  "https://medica.popupcinema.18tickets.it/film/27786": {
-   "year": 2024,
-   "cast": "Vincent Lindon, Benjamin Voisin, Stefan Crepon, Maëlle Poesy Guichard, édouard Sulpice, Sophie Guillemin, Arnaud Rebotini, Bé... Trama Il cinquantenne Pierre cresce i suoi due figli da solo. I tre sono molto uniti. Louis, il più giovane, sta per lasciare casa per andare all’università a Parigi. Fus, un po’ più grande, sta diventando sempre più schivo. Affascinato dalla violenza, milita in gruppi estremisti di destra, l’esatto opposto dei valori del padre. Tra loro ci sono sia amore che odio, finché non giunge la tragedia. Info 118 min",
-   "plot": "Il cinquantenne Pierre cresce i suoi due figli da solo. I tre sono molto uniti. Louis, il più giovane, sta per lasciare casa per andare all’università a Parigi. Fus, un po’ più grande, sta diventando sempre più schivo. Affascinato dalla violenza, milita in gruppi estremisti di destra, l’esatto opposto dei valori del padre. Tra loro ci sono sia amore che odio, finché non giunge la tragedia.",
-   "genre": "Dramma",
-   "duration": 118,
-   "trailer": "https://www.youtube.com/watch?v=Ni3HtOGAY1U",
-   "poster": "https://cdn.18tickets.net/ccb/uploads/film/playbill/27786/standard_a87b6726-ce1f-4bbc-8de8-d8af8c35a81b.jpg",
-   "fetched_at": "2026-12-10T00:25+01:00",
-   "wd_checked": true,
-   "country": "Belgio, Francia"
-  },
-  "https://cinetecadibologna.it/programmazione/proiezione/agnes-de-ci-de-la-varda": {
-   "country": "Francia",
-   "year": 2011,
-   "duration": 90,
-   "plot": "(5 episodi da 45’) Curiosa del mondo fino alla fine, Varda parte da e ritorna a rue Daguerre carica di esperienze da condividere. Nasce così la miniserie in cinque episodi per Arte, sorta di spin-off di Les Plages d’Agnès. Dal 2008 al 2011, mentre accompagna i suoi film in giro per il mondo, riprende, con la leggerezza del digitale, città, volti, musei, artisti. Abile storyteller, al rientro a casa usa la sua cinécriture per montare una trama audiovisiva di cui è protagonista e al cui centro c’è sempre l’incontro. Con il suo entusiasmo, la sua ironia, la sua capacità di vedere con consapevolezza i guasti del mondo ma di conservare, grazie alla bellezza, uno sguardo utopico, Varda ci regala la possibilità della tenerezza e del sorriso nelle tenebre del nostro contemporaneo. (anm)",
-   "still": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/04/e4918d108b5398787f1d066058ed2d8a-1200x630.jpeg",
-   "fetched_at": "2026-12-09T08:39+01:00"
-  },
   "https://www.circuitocinemabologna.it/film/succedera-questa-notte-2": {
    "cast": "Louis Garrel, Jasmine Trinca, Angela Finocchiaro, Elena Lietti, Antonio De Matteo, Andrea Lattanzi, Hippolyte Girardot, Elisabetta Traversa, Nanni Moretti, Melina åkerman Kvie, Leonardo Callegaro, Pi",
    "country": "Italia",
@@ -6468,6 +5984,16 @@
    "still": "https://www.circuitocinemabologna.it/wp-content/uploads/23_SQN1_73116.jpg",
    "fetched_at": "2026-12-08T21:21+01:00",
    "poster": "https://www.circuitocinemabologna.it/wp-content/uploads/23_SQN1_73116.jpg"
+  },
+  "https://cinetecadibologna.it/programmazione/proiezione/succedera-questa-notte": {
+   "country": "Italia, Francia, Spagna",
+   "year": 2026,
+   "duration": 103,
+   "cast": "Jasmine Trinca e Louis Garrel",
+   "plot": "Dopo il passaggio a Venezia 2026, arriva in sala il nuovo film del leone di Monteverde, protagonisti Louis Garrel e Jasmine Trinca. “Come spesso è capitato, un altro Moretti che non ci si aspettava. Un film d’amore caldo, travolgente, come di rado se ne sono visti in Italia. Le vicende parallele di un uomo e una donna lungo i decenni, il loro incrociarsi, sfiorarsi, l’impossibilità e il persistere dei legami. E su tutto lo scorrere del tempo, malinconico e struggente, i padri e i figli. Il film, di libertà e scioltezza assoluta, è tratto da alcuni racconti di Eshkol Nevo, ma ricorda la leggerezza fulminea dei Sillabari di Parise. [...] Il sentimento pervade ogni inquadratura e il sottotono si apre a momenti lirici, visionari” (Emiliano Morreale).",
+   "trailer": "https://www.youtube.com/watch?v=f4z6pq2tCjM",
+   "still": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/11/SuccederA020notte20film-1200x630.webp",
+   "fetched_at": "2026-12-07T17:55+01:00"
   },
   "https://www.circuitocinemabologna.it/film/i-swear-e-piu-forte-di-me": {
    "cast": "Robert Aramayo, Maxine Peake, Peter Mullan, Shirley Henderson, Scott Ellis Watson, David Carlyle, Francesco Piacentini Smith, Somerled Campbell",
@@ -6535,6 +6061,16 @@
    "still": "https://www.circuitocinemabologna.it/wp-content/uploads/232609_ppl-e1795534439393.jpg",
    "fetched_at": "2026-12-09T08:39+01:00",
    "poster": "https://www.circuitocinemabologna.it/wp-content/uploads/232609_ppl-e1795534439393.jpg"
+  },
+  "https://cinetecadibologna.it/programmazione/proiezione/fjord": {
+   "country": "Norvegia, Romania, Svezia, Finlandia, Danimarca, Francia",
+   "year": 2026,
+   "duration": 146,
+   "cast": "Renate Reinsve",
+   "plot": "“Famiglia evangelista dalla Romania alla Norvegia, causa lavoro. L’affidamento della prole (cinque bimbi, con un neonato) è tolto ai genitori (Stan e Reinsve), a causa di un livido sul volto della figlia adolescente: la loro educazione rigida (no a device e musica, sì a punizioni) non è adatta a un paese laico e progressista. Le destre protestano. Con il solito realismo lucido e sardonico Mungiu mette a paradossale processo una cultura subdola che, tramite la lingua della burocrazia, impone la propria verità” (Giorgio Sangiorgio). Palma d’Oro a Cannes 2026, seconda per il regista rumeno diciassette anni dopo 4 mesi, 3 settimane, 2 giorni .",
+   "trailer": "https://www.youtube.com/watch?v=frg59VOungA",
+   "still": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/10/coverlg-1200x630.jpg",
+   "fetched_at": "2026-12-09T08:39+01:00"
   },
   "https://cinetecadibologna.it/programmazione/proiezione/dust": {
    "country": "Taiwan, Spagna",
@@ -6612,6 +6148,16 @@
    "wd_checked": true,
    "country": "Italia"
   },
+  "https://cinetecadibologna.it/programmazione/proiezione/storie-parallele": {
+   "country": "Francia, Belgio, Italia",
+   "year": 2026,
+   "duration": 139,
+   "cast": "Vincent Cassel, Isabelle Huppert, Virginie Efira e Pierre Niney",
+   "plot": "Una solitaria romanziera parigina trova l’ispirazione spiando nell’appartamento di fronte. È l’innesco di una catena di eventi che riscrive vite e relazioni di tutti i personaggi coinvolti. È tratto dal Decalogo 6 di Krzysztof Kieślowski il nuovo film dell’iraniano Asghar Farhadi, il terzo girato in Europa, ma è anche un omaggio ad Alfred Hitchcock. Tra osservazione umana e tensione drammatica, il regista di Una separazione e Un eroe riflette sul processo creativo esplorando la permeabilità del confine tra realtà e finzione, immaginazione e falsificazione. Con un cast di star francesi guidato da Isabelle Huppert.",
+   "trailer": "https://www.youtube.com/watch?v=uOC5yhEYNCE",
+   "still": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/11/Storie-parallele-1200x630.jpg",
+   "fetched_at": "2026-12-10T21:49+01:00"
+  },
   "https://cinetecadibologna.it/programmazione/proiezione/languilla": {
    "country": "Giappone",
    "year": 1997,
@@ -6630,6 +6176,16 @@
    "still": "https://www.circuitocinemabologna.it/wp-content/uploads/Il-fuoco-che-ti-porti-dentro-e1794491176252.jpg",
    "fetched_at": "2026-12-09T08:39+01:00",
    "poster": "https://www.circuitocinemabologna.it/wp-content/uploads/Il-fuoco-che-ti-porti-dentro-e1794491176252.jpg"
+  },
+  "https://cinetecadibologna.it/programmazione/proiezione/wild-horse-nine": {
+   "country": "GB, USA",
+   "year": 2026,
+   "duration": 118,
+   "cast": "Sam Rockwell, John Malkovich e Steve Buscemi",
+   "plot": "Due agenti della CIA lasciano il Cile poco prima del golpe contro Allende per una gita sull’isola di Pasqua, ma il loro non è un viaggio di piacere. Dopo Tre manifesti a Ebbing, Missouri e Gli spiriti dell’isola , McDonagh si conferma “uno dei più ispirati cantori cinematografici della brutalità e dell’imprevedibilità dell’esistenza. […] Wild Horse Nine gioca, infatti, in maniera brillante col genere spionistico […] e nel frattempo si stratifica progressivamente e si trasforma in un apologo tragico e politico. […] Si muore dal ridere, mentre si assiste allo spettacolo di un confronto senza vincitori possibili, che riflette amaramente sugli abusi del potere” (Marianna Cappi). Coppa Volpi a Venezia 2026 per John Malkovich, irresistibile in coppia con Sam Rockwell.",
+   "trailer": "https://www.youtube.com/watch?v=kqxuamKxRTo",
+   "still": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/10/Wild-Horse-Nine-1200x630.jpg",
+   "fetched_at": "2026-12-07T00:18+01:00"
   },
   "https://arlecchino.popupcinema.18tickets.it/film/131058": {
    "year": 2026,
@@ -6665,6 +6221,48 @@
    "fetched_at": "2026-12-07T00:18+01:00",
    "poster": "https://www.circuitocinemabologna.it/wp-content/uploads/EK_06735-scaled-1.webp"
   },
+  "https://bristol.popupcinema.18tickets.it/film/138914": {
+   "year": 2026,
+   "cast": "Fabio Volo, Giulia Bevilacqua, Loretta Goggi, Elena Sophia Senise, Pietro Serpi, Christian Roberto, Alessandro Piccolo, Luigi... Trama Emma, una bambina di nove anni curiosa e fantasiosa, adora gli unicorni, le astronavi e gli alberi di Natale. Vive con la sua stravagante famiglia: la madre Sara, appassionata di gastronomia molecolare, l’arguta nonna Loredana e il severo padre Leo, insegnante di scienze preoccupato per il mondo fantastico in cui vive Emma. L’amico immaginario di Emma, Mojito, la aiuta a sfuggire alla realtà, ma suoi genitori, sul punto di separarsi, faticano a capirla. Nel frattempo, ricompare Bob, l’amico immaginario dimenticato da Leo, che cerca di riallacciare i rapporti con lui prima di scomparire per sempre. La storia esplora il viaggio di Emma per trovare un equilibrio tra i suoi sogni, la realtà e le dinamiche della sua famiglia. Info 97 min",
+   "plot": "Emma, una bambina di nove anni curiosa e fantasiosa, adora gli unicorni, le astronavi e gli alberi di Natale. Vive con la sua stravagante famiglia: la madre Sara, appassionata di gastronomia molecolare, l’arguta nonna Loredana e il severo padre Leo, insegnante di scienze preoccupato per il mondo fantastico in cui vive Emma. L’amico immaginario di Emma, Mojito, la aiuta a sfuggire alla realtà, ma suoi genitori, sul punto di separarsi, faticano a capirla. Nel frattempo, ricompare Bob, l’amico immaginario dimenticato da Leo, che cerca di riallacciare i rapporti con lui prima di scomparire per sempre. La storia esplora il viaggio di Emma per trovare un equilibrio tra i suoi sogni, la realtà e le dinamiche della sua famiglia.",
+   "genre": "Commedia",
+   "duration": 97,
+   "trailer": "https://www.youtube.com/watch?v=jGh_vnmEx_o",
+   "poster": "https://cdn.18tickets.net/ccb/uploads/film/playbill/138914/standard_5044a836-1a3c-473a-af17-48bae84887e0.jpg",
+   "fetched_at": "2026-12-10T00:25+01:00",
+   "wd_checked": true
+  },
+  "https://www.cinemateatrogalliera.it/il-corsetto": {
+   "country": "Francia, Belgio",
+   "year": 2026,
+   "genre": "Animazione",
+   "duration": 90,
+   "cast": "Alexandre Astier, Rod Paradot, Brune Moulin, Dimitris Golas, Gary Clichy",
+   "plot": "Nella Francia rurale, Christophe, 10 anni, cerca di essere all’altezza del padre, rigido e distante, nella fattoria di famiglia. Ma il bambino inizia improvvisamente a piegarsi e a crollare su sè stesso senza preavviso — sul trattore, a scuola, a tavola… Un medico trova la soluzione: Christophe deve indossare un corsetto di ferro per restare dritto. Costretto a reinventare la propria vita lontano dalla fattoria, Christophe scopre una nuova passione per la musica, incontra una nuova amica e la segue nella sua prima marachella. Ma tutto questo basterà davvero a rimettere in equilibrio ciò che si è spezzato?",
+   "trailer": "https://www.youtube.com/watch?v=d5FuOrwA5-E",
+   "still": "https://www.cinemateatrogalliera.it/wp-content/uploads/2026/11/13.png",
+   "fetched_at": "2026-12-11T13:00+01:00"
+  },
+  "https://medica.popupcinema.18tickets.it/film/134392": {
+   "year": 2026,
+   "cast": "Jordan Firstman, Reggie Absolom, Cara Delevingne, Diego Calva, Kirby Howell Baptiste, Colleen Camp, Vicki Pepperdine, Nigil W... Trama Diretto da Jordan Firstman Info 126 min",
+   "plot": "Diretto da Jordan Firstman",
+   "genre": "Commedia, Dramma",
+   "duration": 126,
+   "poster": "https://cdn.18tickets.net/ccb/uploads/film/playbill/134392/standard_2b4daf6f-6cef-4ade-b5ea-41be3601711c.jpg",
+   "fetched_at": "2026-12-10T21:49+01:00",
+   "wd_checked": true,
+   "country": "Stati Uniti d'America"
+  },
+  "https://cinetecadibologna.it/programmazione/proiezione/mustang-2": {
+   "country": "Italia",
+   "year": 2026,
+   "duration": 105,
+   "plot": "Nel 2003 Kasia e Pietro, zaino in spalla e una piccola telecamera, partono per il Mustang, nel Nepal. Quel luogo sospeso nel tempo, dove non esiste neppure la strada, diventa parte di loro e lì si scambiano una promessa: tornare e fare qualcosa per proteggere quella cultura. Anni dopo, la figlia Sophie ritrova le immagini di quel viaggio e parte a sua volta per quei luoghi, raccogliendo il testimone dei genitori. L’incontro con Kunzom e la costruzione di una scuola per i bambini della regione diventano il compimento di quella promessa. Attraverso oltre vent’anni di riprese, tra memoria privata e storia collettiva, Kasia Smutniak dà forma a un racconto sul tempo, la perdita e ciò che resiste al cambiamento, cercando ciò che resta quando tutto si trasforma in quel flusso che in Mustang chiamano Samsara.",
+   "trailer": "https://www.youtube.com/watch?v=0wvgNljFkQg",
+   "still": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/10/1784013747285-1200x630.jpg",
+   "fetched_at": "2026-12-10T21:49+01:00"
+  },
   "https://cinetecadibologna.it/programmazione/proiezione/the-funeral-party": {
    "country": "USA, GB, Germania, Olanda",
    "year": 2007,
@@ -6695,6 +6293,28 @@
    "trailer": "https://www.youtube.com/watch?v=WzXOP2Ta848",
    "still": "https://www.cinemateatrogalliera.it/wp-content/uploads/2026/11/Facebook-banner_Lessere-amato_.jpg",
    "fetched_at": "2026-12-07T00:18+01:00"
+  },
+  "https://arlecchino.popupcinema.18tickets.it/film/138913": {
+   "year": 2025,
+   "cast": "Kazunari Ninomiya, 河内大和, 浅沼成, 花瀬琴音, 小松菜奈, 大塚ヒロタ, 中島多羅, 曽田怜央, 上田実規朗, ヒカキン Trama Un uomo intrappolato in un infinito corridoio sterile della metropolitana si mette alla ricerca dell'uscita 8. Le regole della sua ricerca sono semplici: non trascurare nulla che sia fuori dall'ordinario. Se scopri un'anomalia, torna immediatamente indietro. Se non la trovi, prosegui. Poi esci dall'uscita 8. Ma anche una sola svista lo riporterà al punto di partenza. Riuscirà mai a raggiungere il suo obiettivo e a fuggire da questo corridoio infinito? Info 94 min",
+   "plot": "Un uomo intrappolato in un infinito corridoio sterile della metropolitana si mette alla ricerca dell'uscita 8. Le regole della sua ricerca sono semplici: non trascurare nulla che sia fuori dall'ordinario. Se scopri un'anomalia, torna immediatamente indietro. Se non la trovi, prosegui. Poi esci dall'uscita 8. Ma anche una sola svista lo riporterà al punto di partenza. Riuscirà mai a raggiungere il suo obiettivo e a fuggire da questo corridoio infinito?",
+   "genre": "Horror, Mistero",
+   "duration": 94,
+   "trailer": "https://www.youtube.com/watch?v=Jy1HIBaKivc",
+   "poster": "https://cdn.18tickets.net/ccb/uploads/film/playbill/138913/standard_44db5609-2fd6-4826-b2aa-d10d49cf74f0.jpg",
+   "fetched_at": "2026-12-10T00:25+01:00",
+   "wd_checked": true,
+   "country": "Giappone"
+  },
+  "https://cinetecadibologna.it/programmazione/proiezione/dune-2": {
+   "country": "USA",
+   "year": 2021,
+   "duration": 155,
+   "cast": "Oscar Isaac, Timothée Chalamet, Josh Brolin, Javier Bardem, Stellan Skarsgård e Charlotte Rampling",
+   "plot": "Denis Villeneuve porta sullo schermo la saga fantascientifica scritta da Frank Herbert, affidandosi a un cast di nuovi divi (guidato da Timothée Chalamet) e grandi nomi (tra gli altri Oscar Isaac, Javier Bardem, Charlotte Rampling) e alla sceneggiatura del veterano Eric Roth (Oscar per Forrest Gump ). Le vicende del giovane Paul e del pianeta Arrakis intrecciano temi cari al regista (la ricerca di sé, la connessione tra esseri umani, la critica al potere), inseguendo una verità e una concretezza che rifugge gli eccessi digitali di tanta fantascienza recente. Per i fan più impazienti, tutte le proiezioni di Dune e Dune – Parte Due saranno accompagnate da un video-saluto del cast e da un estratto in esclusiva del terzo capitolo della saga, che presenteremo integralmente in anteprima il 15 dicembre. Dal giorno successivo il film sarà in tenitura al Lumière e dal 24 verrà proiettato in 70mm.",
+   "trailer": "https://www.youtube.com/watch?v=8g18jFHCLXk",
+   "still": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2021/09/Dune-e1631619542974.jpg",
+   "fetched_at": "2026-12-07T17:55+01:00"
   },
   "https://cinetecadibologna.it/programmazione/proiezione/essi-vivono": {
    "country": "USA",
@@ -6813,7 +6433,7 @@
    "duration": 89,
    "plot": "L’ultimo atto di Michele Apicella, dirigente Pci smemorato e pallanuotista che sbaglierà il rigore della vita, galleggia tra vasta riflessione sul presente e autoanalisi per via metaforica, con qualche hommage felliniano. Ma il colpo di puro genio è la citazione della sequenza finale del Dottor Zivago . “Il film non solo restituisce con forza il dramma del ‘popolo comunista’ alle prese con le disillusioni del 1989, ma ne amplia il valore rendendone universale il senso di pena e sconfitta umana al di là della parte politico- ideologica direttamente rappresentata” (Paolo D’Agostini). (pcris) Copia proveniente da CSC – Cineteca Nazionale",
    "still": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2020/09/PALOMBELLA-ROSSA-Nanni-bordo-piscina-e1699878580520-1200x630.jpg",
-   "fetched_at": "2026-12-04T08:20+01:00"
+   "fetched_at": "2026-12-11T13:00+01:00"
   },
   "https://www.circuitocinemabologna.it/film/kiki-consegne-a-domicilio": {
    "cast": "Minami Takayama, Rei Sakuma, Kappei Yamaguchi, Keiko Toda, Kōichi Yamadera, Kikuko Inoue, Tomomichi Nishimura, Akio ōtsuka",
@@ -6842,7 +6462,7 @@
    "duration": 72,
    "plot": "1811. Mary Anning porta avanti la passione del padre per la ricerca dei fossili, trovando il proprio posto nel mondo. Secondo film di Terra mon amour , rassegna in collaborazione con il Consiglio Nazionale delle Ricerche e costruita attorno al libro Il viaggio del carbonio. Dal Big Bang al futuro del nostro pianeta (CNR Edizioni), illustrato da Francesca Massai. A seguire le bambine e i bambini potranno incontrare alcune delle ricercatrici e dei ricercatori che hanno lavorato al libro. Animazione, Storico. Dagli 8 anni in su",
    "still": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2025/12/Mary-anning-2-1200x630.webp",
-   "fetched_at": "2026-12-04T08:20+01:00"
+   "fetched_at": "2026-12-11T13:00+01:00"
   },
   "https://jolly.popupcinema.18tickets.it/film/22450": {
    "year": 2024,
@@ -6861,7 +6481,7 @@
    "duration": 79,
    "plot": "La comica poesia delle rotaie. Un treno che si chiama The General lanciato a gran velocità nei maestosi paesaggi americani, e al comando (contromano) un macchinista che ama il suo treno quasi quanto la fidanzata Annabelle. Siamo negli anni della guerra di Secessione, i generali veri fumano sigari e pianificano gli scontri mortali; sulla locomotiva, intanto, Buster mette un perno, toglie un perno, e il mondo si allontana. Considerato tra i capolavori di Keaton e del cinema tutto, girato dal vero (nelle foreste dell’Oregon), tra incendi veri e simulati, ponti e dighe costruiti e distrutti, senza modellini, senza risparmio di denaro e di rischio. (pcris) Musiche eseguite dal vivo dall’ Ensemble Concordanze , diretto da Timothy Brock",
    "still": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2022/12/general-03.jpg",
-   "fetched_at": "2026-12-04T08:20+01:00"
+   "fetched_at": "2026-12-11T13:00+01:00"
   },
   "https://medica.popupcinema.18tickets.it/film/124326": {
    "year": 2026,
@@ -6879,7 +6499,7 @@
    "duration": 162,
    "plot": "Tarkovskij, nel suo ultimo film sovietico, sublima la fantascienza in un labirinto allucinato e allegorico. Lo ‘stalker’ è il ‘povero di spirito’ che accompagna due intellettuali (uno scrittore e uno scienziato) nel cuore della Zona, dove una forza misteriosa concede agli uomini di esaudire i desideri più intimi. Il viaggio diviene specchio di una contemporaneità in cui solo i più umili riescono a conservare il senso di attesa e di fiducia in miracoli ormai inaccettabili per il razionalismo scientifico e lo scetticismo decadente. Il sacro, come sempre, sbigottisce.",
    "still": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2021/09/stalker-stanza-1.jpg",
-   "fetched_at": "2026-12-04T08:20+01:00"
+   "fetched_at": "2026-12-11T13:00+01:00"
   },
   "https://www.circuitocinemabologna.it/film/i-swear-e-piu-forte-di-me-v-o": {
    "cast": "Robert Aramayo, Maxine Peake, Peter Mullan, Shirley Henderson, Scott Ellis Watson, David Carlyle, Francesco Piacentini Smith, Somerled Campbell",
@@ -7011,7 +6631,7 @@
    "plot": "A Newark, nel New Jersey, l’adolescente Temir cresce con il padre Azik, cuoco nel ristorante gestito dalla sorella Zalya, nella comunità degli immigrati circassici, regione caucasica della Russia. Temir è un promettente campione di lotta libera e assiste tra l’ammirazione e la vergogna alle intemperanze del genitore, che si comporta come un bambinone mai cresciuto e si accompagna sempre con l’amico fuori di testa Marat. Sperando di far ottenere al padre un nuovo lavoro più ambizioso, Temir scatenerà in buona fede una catena di eventi che porteranno a una inevitabile tragedia.",
    "trailer": "https://www.youtube.com/watch?v=hrqLSGVcSRI",
    "still": "https://www.cinemateatrogalliera.it/wp-content/uploads/2026/11/10.png",
-   "fetched_at": "2026-12-04T08:20+01:00"
+   "fetched_at": "2026-12-11T13:00+01:00"
   },
   "https://medica.popupcinema.18tickets.it/film/23296": {
    "year": 2023,
@@ -7079,6 +6699,17 @@
    "plot": "“Una lezione di giornalismo ci dà Nanni Moretti con i suoi sessanta minuti girati in alcune sezioni comuniste dopo la proposta di Occhetto sul cambiamento del nome o del partito, prima che consenso e dissenso si coagulassero in mozioni. […] La prima lezione sta nell’aver colto un momento che non si ripeterà, nascente, sorpreso, scosso, incerto. La seconda è l’aver guardato al corpo dell’esperimento e non ai medici che operavano. […] Moretti si è occupato dell’altro, il resto, le vite, volti e mani di chi è base, partito senza nomi”. (Rossana Rossanda)",
    "still": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2021/06/cosa-1200x630.jpg",
    "fetched_at": "2026-12-06T00:13+01:00"
+  },
+  "https://www.cinemateatrogalliera.it/ingeborg-bachmann": {
+   "country": "Germania, Austria",
+   "year": 2026,
+   "genre": "Documentario",
+   "duration": 98,
+   "cast": "Sandra Hüller selezione doc",
+   "plot": "La regista invita l’attrice Sandra Hüller a compiere insieme un viaggio a Roma, sulle tracce della grande scrittrice Ingeborg Bachmann, che visse nella capitale per quasi vent’anni. Immaginando una giornata qualunque degli ultimi giorni di Ingeborg, Sandra Hüller si immerge nelle parole della Bachmann, con una presenza fisica intensa e perturbante. Tra scene improvvisate, materiali d’archivio, frammenti di diari, lettere e testi, il film ripercorre la sua avventura poetica: i fantasmi della guerra, la consacrazione letteraria, il peso della fama, gli amori che l’hanno segnata e ferita, fino ai suoi ultimi giorni sola e ritirata. Il ritratto di una donna libera e insofferente alle categorizzazioni, che ha fatto della sua vita un’incessante lotta per trovare un suo modo di stare al mondo.",
+   "trailer": "https://www.youtube.com/watch?v=hEXWp43v_3w",
+   "still": "https://www.cinemateatrogalliera.it/wp-content/uploads/2026/11/REEL-NEW-26.11-5.png",
+   "fetched_at": "2026-12-10T21:49+01:00"
   },
   "https://jolly.popupcinema.18tickets.it/film/135680": {
    "year": 2026,
@@ -7302,6 +6933,14 @@
    "fetched_at": "2026-12-07T17:55+01:00",
    "poster": "https://www.circuitocinemabologna.it/wp-content/uploads/Il-caso-Marie-Claire-e1795625819507.jpg"
   },
+  "https://cinetecadibologna.it/programmazione/proiezione/intrigo-internazionale": {
+   "country": "USA",
+   "year": 1959,
+   "duration": 136,
+   "plot": "Più scintillanti i colori, più scontornate le figure sugli sfondi, più luminosa la luce e più rocciosa la roccia, e persino Cary Grant più Cary Grant: lasciamoci attrarre ancora una volta, in questo restauro digitale, nel Palazzo dell’ONU, sul Monte Rushmore, nella villa di Frank Lloyd Wright, tra le oniriche sequoie e nel malizioso wagon-lit , perché questa è tra le più squisite fette di torta che Hitchcock ci abbia servito. Bill Krohn: “Leggero come una piuma […] una vera storia d’amore e di un racconto che ben si presta all’interpretazione allegorica”. (pcris)",
+   "still": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2022/09/intrigo3.jpg",
+   "fetched_at": "2026-12-11T13:00+01:00"
+  },
   "https://www.circuitocinemabologna.it/film/wildwood-i-segreti-del-bosco-proibito": {
    "cast": "Peyton Elizabeth Lee, Jacob Tremblay, Carey Mulligan, Mahershala Ali, Arthur Knight, Angela Bassett, Awkwafina, Jake Johnson, Charlie Day, Amandla Stenberg, Tantoo Cardinal, Tom Waits",
    "country": "Stati Uniti",
@@ -7312,6 +6951,38 @@
    "still": "https://www.circuitocinemabologna.it/wp-content/uploads/78R00KAKlasWHJOUnKynItIQvuD.webp",
    "fetched_at": "2026-12-07T00:18+01:00",
    "poster": "https://www.circuitocinemabologna.it/wp-content/uploads/78R00KAKlasWHJOUnKynItIQvuD.webp"
+  },
+  "https://cinetecadibologna.it/programmazione/proiezione/le-avventure-di-bianca-e-bernie": {
+   "country": "USA",
+   "year": 1977,
+   "duration": 77,
+   "plot": "L’intrepida coppia di topini composta dalla vezzosa Bianca e dal timido Bernie, entrambi agenti del della Società di salvataggio che ha sede nei sotterranei dell’Onu, viene mandata in aiuto dell’orfanella Penny, prigioniera nella palude del Diavolo. Ventitreesimo lungometraggio Disney, ispirato ai libri di Margery Sharp, è un mix perfetto di avventura e comicità, con tanti bei comprimari (dalla cattiva Madame Medusa all’albatros Orville) e due protagonisti irresistibili, che torneranno in Bianca e Bernie nella terra dei canguri (1990). Animazione. Dai 6 anni in su",
+   "still": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/11/bianca-e-bernie-1200x630.webp",
+   "fetched_at": "2026-12-11T13:00+01:00"
+  },
+  "https://cinetecadibologna.it/programmazione/proiezione/nostalghia": {
+   "country": "Italia, URSS",
+   "year": 1983,
+   "duration": 125,
+   "plot": "“Come può un uomo normale vivere completamente staccato dalle proprie radici? Dal punto di vista russo, la nostalghia è una malattia, una malattia mortale”. Ci sono forti richiami autobiografici nella storia dello scrittore Andrej Gorcăkov, in viaggio in Italia per condurre ricerche su un musicista russo del XVIII secolo. Accompagnato dalla giovane interprete Eugenia, attraversa paesaggi e architetture senza riuscire a trovare un’autentica sintonia con il paese che lo ospita. Scritto a quattro mani con l’amico Tonino Guerra, è infatti il primo film girato da Tarkovskij dopo aver lasciato l’Unione Sovietica. L’attesa, il sacro, la follia: Nostalghia raccoglie suggestioni dei film precedenti e prepara la strada per l’ultimo Sacrificio . Miglior regia a Cannes ex æquo con L’Argent di Robert Bresson. Copia proveniente da CSC – Cineteca Nazionale",
+   "still": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2021/09/NOSTALGHIA-BANNER.jpg",
+   "fetched_at": "2026-12-11T13:00+01:00"
+  },
+  "https://cinetecadibologna.it/programmazione/proiezione/aprile-il-grido-dangoscia-delluccello-predatore-20-tagli-di-aprile": {
+   "country": "Italia",
+   "year": 1998,
+   "duration": 78,
+   "plot": "Altro volume del ‘caro diario’ morettiano, che va dalla vittoria di Berlusconi nel marzo 1994 all’agosto del 1997. In mezzo l’aprile del 1996, con la nascita del figlio Pietro. Incompreso da parte della critica, è fondamentale nella maturazione del personaggio Moretti e contiene in nuce molti elementi del suo cinema successivo: la presa di coscienza dei propri limiti, la tensione irrisolta tra la necessità di fare un film politico sull’Italia e l’impossibilità di riuscirci (o meglio, riuscendoci per altre vie), la libertà di lasciare andare “tutto quello che mi ha fatto arrabbiare”, di trovare la leggerezza per poter finalmente girare l’agognato musical sul pasticcere trotskista. Imperdibili anche gli episodi usciti dal montaggio finale e raccolti poi nel Grido d’angoscia dell’uccello predatore . (gds)",
+   "still": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/11/aprile-nanni-moretti-1200x630.webp",
+   "fetched_at": "2026-12-11T13:00+01:00"
+  },
+  "https://cinetecadibologna.it/programmazione/proiezione/ecco-limpero-dei-sensi": {
+   "country": "Giappone",
+   "year": 1976,
+   "duration": 109,
+   "plot": "Nel 1972 Oshima si trova in Francia per promuovere il film Sorellina d’estate . Incontra il produttore Anatole Dauman. L’incontro sfocia in una co-produzione con la Francia per realizzare un film ispirato a un fatto di cronaca avvenuto in Giappone nel 1936: la storia di Sada e Kichi. Affascinato dalla pornografia, Oshima realizza L’impero dei sensi filmandolo tutto in interni, in Giappone, spedendo la pellicola in Francia per lo sviluppo del negativo, evitando in questo modo la censura del suo paese. La storia è nota: amour fou . Passione e morte. Qui nella versione integrale. (Rinaldo Censi)",
+   "still": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2021/10/impero-min.jpg",
+   "fetched_at": "2026-12-11T13:00+01:00"
   },
   "https://www.circuitocinemabologna.it/film/hexe": {
    "cast": "Hailee Steinfeld, Rashida Jones, Tracey Ullman, Stephen Fry, Jodie Foster, Walton Goggins, Alan Tudyk, Emilie Claire Barlow",
