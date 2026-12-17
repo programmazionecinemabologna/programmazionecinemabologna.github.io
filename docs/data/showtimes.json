@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T00:25+01:00",
+ "generated_at": "2026-12-17T12:37+01:00",
  "sources": {
   "ccb": {
    "ok": true,
@@ -11,7 +11,7 @@
   },
   "popup": {
    "ok": true,
-   "count": 107
+   "count": 115
   },
   "galliera": {
    "ok": true,
@@ -218,6 +218,7 @@
    "vos": true,
    "tags": [
     "Prima visione",
+    "Proiezione in pellicola",
     "Proiezione in 70mm."
    ],
    "ita": false,
@@ -559,6 +560,7 @@
    "vos": true,
    "tags": [
     "Prima visione",
+    "Proiezione in pellicola",
     "Proiezione in 70mm."
    ],
    "ita": false,
@@ -881,6 +883,7 @@
    "vos": true,
    "tags": [
     "Prima visione",
+    "Proiezione in pellicola",
     "Proiezione in 70mm."
    ],
    "ita": false,
@@ -922,6 +925,19 @@
    "film": "https://cinetecadibologna.it/programmazione/proiezione/un-talento-per-il-crimine"
   },
   {
+   "cinema": "medica",
+   "sala": null,
+   "title": "Yannick - La rivincita dello spettatore",
+   "director": "Quentin Dupieux",
+   "start": "2026-12-18T10:00+01:00",
+   "vos": false,
+   "tags": [],
+   "buy": "https://medica.popupcinema.18tickets.it/film/22029/cc9be288-68d0-4713-af5d-7b5acd1ce4e9#theater-init",
+   "info": "https://medica.popupcinema.18tickets.it/film/22029",
+   "image": "https://cdn.18tickets.net/ccb/uploads/film/playbill/22029/standard_1c352e4c-9638-495e-8792-0b5cb9cb7789.jpg",
+   "film": "https://medica.popupcinema.18tickets.it/film/22029"
+  },
+  {
    "cinema": "modernissimo",
    "sala": null,
    "title": "Bellissima",
@@ -936,6 +952,19 @@
    "info": "https://cinetecadibologna.it/programmazione/proiezione/bellissima/?repeat=23762",
    "image": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2023/06/BELLISSIMA-di-Luchino-Visconti.jpg",
    "film": "https://cinetecadibologna.it/programmazione/proiezione/bellissima"
+  },
+  {
+   "cinema": "medica",
+   "sala": null,
+   "title": "Una spiegazione per tutto (Explanation for ever)",
+   "director": "Gábor Reisz",
+   "start": "2026-12-18T11:30+01:00",
+   "vos": false,
+   "tags": [],
+   "buy": "https://medica.popupcinema.18tickets.it/film/23296/81e52f97-50fc-4e90-bcf0-4bdc59996985#theater-init",
+   "info": "https://medica.popupcinema.18tickets.it/film/23296",
+   "image": "https://cdn.18tickets.net/ccb/uploads/film/playbill/23296/standard_b11f5a7d-3109-4fac-993a-4d6d7a8762bd.jpg",
+   "film": "https://medica.popupcinema.18tickets.it/film/23296"
   },
   {
    "cinema": "modernissimo",
@@ -1155,6 +1184,7 @@
    "vos": true,
    "tags": [
     "Prima visione",
+    "Proiezione in pellicola",
     "Proiezione in 70mm."
    ],
    "ita": false,
@@ -1719,6 +1749,7 @@
    "vos": true,
    "tags": [
     "Prima visione",
+    "Proiezione in pellicola",
     "Proiezione in 70mm."
    ],
    "ita": false,
@@ -1879,6 +1910,7 @@
    "vos": true,
    "tags": [
     "Prima visione",
+    "Proiezione in pellicola",
     "Proiezione in 70mm."
    ],
    "ita": false,
@@ -2232,6 +2264,7 @@
    "vos": true,
    "tags": [
     "Prima visione",
+    "Proiezione in pellicola",
     "Proiezione in 70mm."
    ],
    "ita": false,
@@ -2538,6 +2571,7 @@
    "vos": true,
    "tags": [
     "Prima visione",
+    "Proiezione in pellicola",
     "Proiezione in 70mm."
    ],
    "ita": false,
@@ -2630,7 +2664,8 @@
    "start": "2026-12-20T10:30+01:00",
    "vos": true,
    "tags": [
-    "Prima visione"
+    "Prima visione",
+    "Proiezione in pellicola"
    ],
    "ita": false,
    "buy": "https://lumiere.cinetecabologna.18tickets.it/film/111851",
@@ -2803,6 +2838,7 @@
    "vos": true,
    "tags": [
     "Prima visione",
+    "Proiezione in pellicola",
     "Proiezione in 70mm."
    ],
    "ita": false,
@@ -3186,6 +3222,7 @@
    "vos": true,
    "tags": [
     "Prima visione",
+    "Proiezione in pellicola",
     "Proiezione in 70mm."
    ],
    "ita": false,
@@ -3494,6 +3531,7 @@
    "vos": true,
    "tags": [
     "Prima visione",
+    "Proiezione in pellicola",
     "Proiezione in 70mm."
    ],
    "ita": false,
@@ -3652,6 +3690,7 @@
    "vos": true,
    "tags": [
     "Prima visione",
+    "Proiezione in pellicola",
     "Proiezione in 70mm."
    ],
    "ita": false,
@@ -3948,6 +3987,7 @@
    "vos": true,
    "tags": [
     "Prima visione",
+    "Proiezione in pellicola",
     "Proiezione in 70mm."
    ],
    "ita": false,
@@ -4213,6 +4253,7 @@
    "vos": true,
    "tags": [
     "Prima visione",
+    "Proiezione in pellicola",
     "Proiezione in 70mm."
    ],
    "ita": false,
@@ -4400,6 +4441,7 @@
    "vos": true,
    "tags": [
     "Prima visione",
+    "Proiezione in pellicola",
     "Proiezione in 70mm."
    ],
    "ita": false,
@@ -4692,6 +4734,7 @@
    "vos": true,
    "tags": [
     "Prima visione",
+    "Proiezione in pellicola",
     "Proiezione in 70mm."
    ],
    "ita": false,
@@ -4974,6 +5017,7 @@
    "vos": true,
    "tags": [
     "Prima visione",
+    "Proiezione in pellicola",
     "Proiezione in 70mm."
    ],
    "ita": false,
@@ -5129,6 +5173,7 @@
    "vos": true,
    "tags": [
     "Prima visione",
+    "Proiezione in pellicola",
     "Proiezione in 70mm."
    ],
    "ita": false,
@@ -5452,6 +5497,7 @@
    "vos": true,
    "tags": [
     "Prima visione",
+    "Proiezione in pellicola",
     "Proiezione in 70mm."
    ],
    "ita": false,
@@ -5741,6 +5787,7 @@
    "vos": true,
    "tags": [
     "Prima visione",
+    "Proiezione in pellicola",
     "Proiezione in 70mm."
    ],
    "ita": false,
@@ -5780,6 +5827,32 @@
    "info": "https://cinetecadibologna.it/programmazione/proiezione/un-talento-per-il-crimine/?repeat=24158",
    "image": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/12/Un-talento-per-il-crimine.jpg",
    "film": "https://cinetecadibologna.it/programmazione/proiezione/un-talento-per-il-crimine"
+  },
+  {
+   "cinema": "medica",
+   "sala": null,
+   "title": "Quasi nemici - L’importante e’ avere ragione (Le brio)",
+   "director": "Yvan Attal",
+   "start": "2026-12-24T10:00+01:00",
+   "vos": false,
+   "tags": [],
+   "buy": "https://medica.popupcinema.18tickets.it/film/6591/d4725b62-c0fd-47b5-9cb4-3db4d945acc9#theater-init",
+   "info": "https://medica.popupcinema.18tickets.it/film/6591",
+   "image": "https://cdn.18tickets.net/ccb/uploads/film/playbill/6591/standard_6549301e-c845-4f67-ab59-a0a133d5b6c9.jpg",
+   "film": "https://medica.popupcinema.18tickets.it/film/6591"
+  },
+  {
+   "cinema": "medica",
+   "sala": null,
+   "title": "Il mio amico robot (Robot dreams)",
+   "director": "Pablo Berger",
+   "start": "2026-12-24T11:55+01:00",
+   "vos": true,
+   "tags": [],
+   "buy": "https://medica.popupcinema.18tickets.it/film/23057/e279a10a-bfa4-4ca3-8b35-7c72f7c3620e#theater-init",
+   "info": "https://medica.popupcinema.18tickets.it/film/23057",
+   "image": "https://cdn.18tickets.net/ccb/uploads/film/playbill/23057/standard_df0e2be8-8324-4577-ad12-fbca2f6e7228.jpg",
+   "film": "https://medica.popupcinema.18tickets.it/film/23057"
   },
   {
    "cinema": "jolly",
@@ -5883,6 +5956,32 @@
    "film": "https://cinetecadibologna.it/programmazione/proiezione/the-blues-brothers-2"
   },
   {
+   "cinema": "medica",
+   "sala": null,
+   "title": "Il mio amico robot (Robot dreams)",
+   "director": "Pablo Berger",
+   "start": "2026-12-25T10:00+01:00",
+   "vos": true,
+   "tags": [],
+   "buy": "https://medica.popupcinema.18tickets.it/film/23057/c357bc7b-9e67-49f4-9c5e-ec50f68c010e#theater-init",
+   "info": "https://medica.popupcinema.18tickets.it/film/23057",
+   "image": "https://cdn.18tickets.net/ccb/uploads/film/playbill/23057/standard_df0e2be8-8324-4577-ad12-fbca2f6e7228.jpg",
+   "film": "https://medica.popupcinema.18tickets.it/film/23057"
+  },
+  {
+   "cinema": "medica",
+   "sala": null,
+   "title": "Quasi nemici - L’importante e’ avere ragione (Le brio)",
+   "director": "Yvan Attal",
+   "start": "2026-12-25T12:05+01:00",
+   "vos": false,
+   "tags": [],
+   "buy": "https://medica.popupcinema.18tickets.it/film/6591/4da89af2-9d70-4ff8-a662-499b4684b0a8#theater-init",
+   "info": "https://medica.popupcinema.18tickets.it/film/6591",
+   "image": "https://cdn.18tickets.net/ccb/uploads/film/playbill/6591/standard_6549301e-c845-4f67-ab59-a0a133d5b6c9.jpg",
+   "film": "https://medica.popupcinema.18tickets.it/film/6591"
+  },
+  {
    "cinema": "jolly",
    "sala": null,
    "title": "Dune – Parte tre",
@@ -5982,6 +6081,19 @@
    "info": "https://cinetecadibologna.it/programmazione/proiezione/il-grande-lebowski/?repeat=23806",
    "image": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2022/10/big-lebowski.png",
    "film": "https://cinetecadibologna.it/programmazione/proiezione/il-grande-lebowski"
+  },
+  {
+   "cinema": "medica",
+   "sala": null,
+   "title": "Linda e il pollo (Chicken for linda!)",
+   "director": "Chiara Malta, Sébastien Laudenbach",
+   "start": "2026-12-26T10:00+01:00",
+   "vos": false,
+   "tags": [],
+   "buy": "https://medica.popupcinema.18tickets.it/film/24918/357ff93d-43b9-4a64-a62d-449933467023#theater-init",
+   "info": "https://medica.popupcinema.18tickets.it/film/24918",
+   "image": "https://cdn.18tickets.net/ccb/uploads/film/playbill/24918/standard_35778e47-ac8d-4025-be43-9a80f75f268e.jpg",
+   "film": "https://medica.popupcinema.18tickets.it/film/24918"
   },
   {
    "cinema": "modernissimo",
@@ -6138,6 +6250,19 @@
    "info": "https://jolly.popupcinema.18tickets.it/film/138946",
    "image": "https://cdn.18tickets.net/ccb/uploads/film/playbill/138946/standard_1adec7c2-0121-4acf-accc-3db64f5201ad.jpg",
    "film": "https://jolly.popupcinema.18tickets.it/film/138946"
+  },
+  {
+   "cinema": "medica",
+   "sala": null,
+   "title": "Linda e il pollo (Chicken for linda!)",
+   "director": "Chiara Malta, Sébastien Laudenbach",
+   "start": "2026-12-28T11:50+01:00",
+   "vos": false,
+   "tags": [],
+   "buy": "https://medica.popupcinema.18tickets.it/film/24918/c1350f69-1067-422a-a6ea-575419faee9e#theater-init",
+   "info": "https://medica.popupcinema.18tickets.it/film/24918",
+   "image": "https://cdn.18tickets.net/ccb/uploads/film/playbill/24918/standard_35778e47-ac8d-4025-be43-9a80f75f268e.jpg",
+   "film": "https://medica.popupcinema.18tickets.it/film/24918"
   },
   {
    "cinema": "jolly",
@@ -6709,6 +6834,18 @@
    "fetched_at": "2026-12-15T09:36+01:00",
    "poster": "https://www.circuitocinemabologna.it/wp-content/uploads/22CUL-TALENT-FOR-MURDER-PIX-vcqk-videoSixteenByNine3000-v2.webp"
   },
+  "https://medica.popupcinema.18tickets.it/film/22029": {
+   "year": 2023,
+   "cast": "Raphaël Quenard, Pio Marmaï, Blanche Gardin, Sébastien Chassagne, Agnès Hurstel, Jean Paul Solal, Laurent Nicolas, Mustapha A... Trama In un teatrino di periferia, tre attori mettono in scena una maldestra tragicommedia degli equivoci. Finché Yannick si alza dalla sua poltrona e interrompe lo spettacolo. Non è disposto a subire ancora questa tortura, adesso le cose si faranno a modo suo. A costo di prendere in ostaggio l’intera platea… Dal folle genio di Quentin Dupieux (Due uomini e una mosca, Incredibile ma vero), una storia di quotidiana ribellione appassionante quanto divertente, un gioco delizioso capace di sorprendere e arrivare a profondità umane inaspettate. Info 70 min",
+   "plot": "In un teatrino di periferia, tre attori mettono in scena una maldestra tragicommedia degli equivoci. Finché Yannick si alza dalla sua poltrona e interrompe lo spettacolo. Non è disposto a subire ancora questa tortura, adesso le cose si faranno a modo suo. A costo di prendere in ostaggio l’intera platea… Dal folle genio di Quentin Dupieux (Due uomini e una mosca, Incredibile ma vero), una storia di quotidiana ribellione appassionante quanto divertente, un gioco delizioso capace di sorprendere e arrivare a profondità umane inaspettate.",
+   "genre": "Commedia, Dramma",
+   "duration": 70,
+   "trailer": "https://www.youtube.com/watch?v=vkYW135j1DM",
+   "poster": "https://cdn.18tickets.net/ccb/uploads/film/playbill/22029/standard_1c352e4c-9638-495e-8792-0b5cb9cb7789.jpg",
+   "fetched_at": "2026-12-17T12:38+01:00",
+   "wd_checked": true,
+   "country": "Francia"
+  },
   "https://cinetecadibologna.it/programmazione/proiezione/bellissima": {
    "country": "Italia",
    "year": 1951,
@@ -6717,6 +6854,17 @@
    "trailer": "https://www.youtube.com/watch?v=VfeID3md1tA",
    "still": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2023/06/BELLISSIMA-di-Luchino-Visconti.jpg",
    "fetched_at": "2026-12-16T16:56+01:00"
+  },
+  "https://medica.popupcinema.18tickets.it/film/23296": {
+   "year": 2023,
+   "cast": "A. Gaspar, I. Znamenak Trama Budapest, oggi. Abel prepara il suo esame di maturità schiacciato tra le aspettative della famiglia e l’amore non confessato per la sua amica Janka. Quando l’esame va storto, la bocciatura del ragazzo diventa la scintilla che incendia lo scontro tra suo padre, convinto conservatore, e il suo professore di storia, progressista. Finché l’accaduto non diventa scandalo mediatico e il conflitto si sposta su un piano ancora più ampio… Ambientato nell’Ungheria di Orbán e acclamato al Festival di Venezia, Una spiegazione per tutto racconta l’oggi con raffinata umanità e restituisce il ritratto di un Paese (e di un’Europa?) spaccato in due, dove nessuno sa o vuole comunicare apertamente con l’altro. Info 128 min",
+   "plot": "Budapest, oggi. Abel prepara il suo esame di maturità schiacciato tra le aspettative della famiglia e l’amore non confessato per la sua amica Janka. Quando l’esame va storto, la bocciatura del ragazzo diventa la scintilla che incendia lo scontro tra suo padre, convinto conservatore, e il suo professore di storia, progressista. Finché l’accaduto non diventa scandalo mediatico e il conflitto si sposta su un piano ancora più ampio… Ambientato nell’Ungheria di Orbán e acclamato al Festival di Venezia, Una spiegazione per tutto racconta l’oggi con raffinata umanità e restituisce il ritratto di un Paese (e di un’Europa?) spaccato in due, dove nessuno sa o vuole comunicare apertamente con l’altro.",
+   "genre": "Drammatico",
+   "duration": 128,
+   "poster": "https://cdn.18tickets.net/ccb/uploads/film/playbill/23296/standard_b11f5a7d-3109-4fac-993a-4d6d7a8762bd.jpg",
+   "fetched_at": "2026-12-17T12:38+01:00",
+   "wd_checked": true,
+   "country": "Ungheria, Slovacchia"
   },
   "https://cinetecadibologna.it/programmazione/proiezione/il-rullo-compressore-e-il-violino": {
    "country": "URSS",
@@ -7081,6 +7229,29 @@
    "still": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2021/09/Andrej-Rublev.jpg",
    "fetched_at": "2026-12-14T09:58+01:00"
   },
+  "https://medica.popupcinema.18tickets.it/film/6591": {
+   "year": 2017,
+   "cast": "Daniel Auteuil, Camélia Jordana, Yasin Houicha, Nozha Khouadra, Nicolas Vaude, Jean Baptiste Lafarge Trama Neïla Salah (Camélia Jordana, Premio César 2018 per la miglior nuova promessa femminile) è cresciuta a Créteil, nella multietnica banlieu parigina, e sogna di diventare avvocato. Iscrittasi alla prestigiosa università di Panthéon-Assas a Parigi, sin dal primo giorno si scontra con Pierre Mazard (Daniel Auteuil), professore celebre per i suoi modi bruschi, le sue provocazioni e il suo atteggiamento prevenuto. Ma proprio il professor Mazard, per evitare il licenziamento all’indomani di uno scandalo legato a questi suoi comportamenti, si troverà ad aiutare Neïla a prepararsi per l’imminente concorso di eloquenza. Cinico ed esigente, Pierre potrebbe rivelare di essere proprio il mentore di cui lei ha bisogno… tuttavia, entrambi dovranno prima riuscire a superare i propri pregiudizi. Info 95 min",
+   "plot": "Neïla Salah (Camélia Jordana, Premio César 2018 per la miglior nuova promessa femminile) è cresciuta a Créteil, nella multietnica banlieu parigina, e sogna di diventare avvocato. Iscrittasi alla prestigiosa università di Panthéon-Assas a Parigi, sin dal primo giorno si scontra con Pierre Mazard (Daniel Auteuil), professore celebre per i suoi modi bruschi, le sue provocazioni e il suo atteggiamento prevenuto. Ma proprio il professor Mazard, per evitare il licenziamento all’indomani di uno scandalo legato a questi suoi comportamenti, si troverà ad aiutare Neïla a prepararsi per l’imminente concorso di eloquenza. Cinico ed esigente, Pierre potrebbe rivelare di essere proprio il mentore di cui lei ha bisogno… tuttavia, entrambi dovranno prima riuscire a superare i propri pregiudizi.",
+   "genre": "Commedia, Dramma",
+   "duration": 95,
+   "trailer": "https://www.youtube.com/watch?v=YswqRsij7Ew",
+   "poster": "https://cdn.18tickets.net/ccb/uploads/film/playbill/6591/standard_6549301e-c845-4f67-ab59-a0a133d5b6c9.jpg",
+   "fetched_at": "2026-12-17T12:38+01:00",
+   "wd_checked": true
+  },
+  "https://medica.popupcinema.18tickets.it/film/23057": {
+   "year": 2024,
+   "cast": "Ivan Labanda, Tito Trifol, Rafa Calvo, José García Tos, José Luis Mediavilla, Graciela Molina, Esther Solans Trama New York, anni 80, settembre. Dog, cane antropomorfo, vive un'esistenza solitaria, fatta di televisione e cibi preconfezionati. Durante una serata malinconica, consulta dei modelli di robot da acquistare e ne ordina uno per corrispondenza. Quando Robot gli viene recapitato a domicilio, nasce un'intensa amicizia tra questi e Dog: i due girano Manhattan in lungo e in largo, condividendo esperienze inebrianti. Dopo una giornata trascorsa in spiaggia Robot si blocca e non riesce più a rialzarsi: Dog cerca una soluzione, ma al suo ritorno trova lo stabilimento chiuso fino alla stagione successiva. Costretti a rimanere separati l'uno dall'altro per molti mesi, Dog e Robot finiranno per trovare soluzioni alternative alla rispettiva solitudine. Info 92 min",
+   "plot": "New York, anni 80, settembre. Dog, cane antropomorfo, vive un'esistenza solitaria, fatta di televisione e cibi preconfezionati. Durante una serata malinconica, consulta dei modelli di robot da acquistare e ne ordina uno per corrispondenza. Quando Robot gli viene recapitato a domicilio, nasce un'intensa amicizia tra questi e Dog: i due girano Manhattan in lungo e in largo, condividendo esperienze inebrianti. Dopo una giornata trascorsa in spiaggia Robot si blocca e non riesce più a rialzarsi: Dog cerca una soluzione, ma al suo ritorno trova lo stabilimento chiuso fino alla stagione successiva. Costretti a rimanere separati l'uno dall'altro per molti mesi, Dog e Robot finiranno per trovare soluzioni alternative alla rispettiva solitudine.",
+   "genre": "Animazione, Commedia, Famiglia, Dramma",
+   "duration": 92,
+   "trailer": "https://www.youtube.com/watch?v=BgYL7ufsMZ0",
+   "poster": "https://cdn.18tickets.net/ccb/uploads/film/playbill/23057/standard_df0e2be8-8324-4577-ad12-fbca2f6e7228.jpg",
+   "fetched_at": "2026-12-17T12:38+01:00",
+   "wd_checked": true,
+   "country": "Spagna, Francia"
+  },
   "https://cinetecadibologna.it/programmazione/proiezione/le-stagioni-del-nostro-amore": {
    "country": "Italia",
    "year": 1966,
@@ -7137,6 +7308,18 @@
    "plot": "Il grande Jeffrey ‘Dude’ Lebowski, un reduce di giuste battaglie. Un eroe dei nostri (altri) tempi. Un’icona di stile, con le sue camicie hawaiane, i bermuda, i sandali, e quella stazza debordante e filosofica, la malinconica coscienza di trovarsi sempre altrove rispetto al senso delle cose (che comunque non esiste). Lebowski è un Marlowe post-hippy, cinico quanto basta a salvarsi la vita, fedele ai propri principi etici ed estetici, incline a certi sogni lisergici. (pcris)",
    "still": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2022/10/big-lebowski.png",
    "fetched_at": "2026-12-16T06:00+01:00"
+  },
+  "https://medica.popupcinema.18tickets.it/film/24918": {
+   "year": 2023,
+   "cast": "Mélinée Leclerc, Clotilde Hesme, Laetitia Dosch, Estéban, Patrick Pineau, Claudine Acs, Jean Marie Fonbonne, Milan Cerisier Trama Paulette si rende conto di aver punito ingiustamente sua figlia Linda. Per rimediare, promette di cucinarle un pollo con i peperoni, anche se non sa cucinare affatto. Ma dove trovare un pollo in un giorno di sciopero, quando tutti i negozi sono chiusi? Info 73 min",
+   "plot": "Paulette si rende conto di aver punito ingiustamente sua figlia Linda. Per rimediare, promette di cucinarle un pollo con i peperoni, anche se non sa cucinare affatto. Ma dove trovare un pollo in un giorno di sciopero, quando tutti i negozi sono chiusi?",
+   "genre": "Animazione, Commedia, Famiglia",
+   "duration": 73,
+   "trailer": "https://www.youtube.com/watch?v=xcQdO5371R4",
+   "poster": "https://cdn.18tickets.net/ccb/uploads/film/playbill/24918/standard_35778e47-ac8d-4025-be43-9a80f75f268e.jpg",
+   "fetched_at": "2026-12-17T12:38+01:00",
+   "wd_checked": true,
+   "country": "Italia, Francia"
   },
   "https://cinetecadibologna.it/programmazione/proiezione/a-qualcuno-piace-caldo": {
    "country": "USA",
