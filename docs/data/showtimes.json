@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-18T00:36+01:00",
+ "generated_at": "2026-12-18T12:13+01:00",
  "sources": {
   "ccb": {
    "ok": true,
-   "count": 162
+   "count": 165
   },
   "cineteca": {
    "ok": true,
@@ -130,19 +130,6 @@
  ],
  "shows": [
   {
-   "cinema": "medica",
-   "sala": null,
-   "title": "Yannick - La rivincita dello spettatore",
-   "director": "Quentin Dupieux",
-   "start": "2026-12-18T10:00+01:00",
-   "vos": false,
-   "tags": [],
-   "buy": "https://medica.popupcinema.18tickets.it/film/22029/cc9be288-68d0-4713-af5d-7b5acd1ce4e9#theater-init",
-   "info": "https://medica.popupcinema.18tickets.it/film/22029",
-   "image": "https://cdn.18tickets.net/ccb/uploads/film/playbill/22029/standard_1c352e4c-9638-495e-8792-0b5cb9cb7789.jpg",
-   "film": "https://medica.popupcinema.18tickets.it/film/22029"
-  },
-  {
    "cinema": "modernissimo",
    "sala": null,
    "title": "Bellissima",
@@ -153,7 +140,7 @@
     "Il Cinema Ritrovato al cinema"
    ],
    "ita": true,
-   "buy": "https://modernissimo.cinetecabologna.18tickets.it/film/16502/2081abc1-4bf5-4ad2-b594-20126464fd5d#theater-init",
+   "buy": null,
    "info": "https://cinetecadibologna.it/programmazione/proiezione/bellissima/?repeat=23762",
    "image": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2023/06/BELLISSIMA-di-Luchino-Visconti.jpg",
    "film": "https://cinetecadibologna.it/programmazione/proiezione/bellissima"
@@ -199,6 +186,19 @@
    "info": "https://medica.popupcinema.18tickets.it/film/117165",
    "image": "https://cdn.18tickets.net/ccb/uploads/film/playbill/117165/standard_42fcade6-7ec7-4729-9584-5284df4bbd7f.jpg",
    "film": "https://medica.popupcinema.18tickets.it/film/117165"
+  },
+  {
+   "cinema": "arlecchino",
+   "sala": null,
+   "title": "Hexe - Il regno delle streghe",
+   "director": "F. Veerasunthorn, J. Hand",
+   "start": "2026-12-18T15:00+01:00",
+   "vos": false,
+   "tags": [],
+   "buy": "https://arlecchino.popupcinema.18tickets.it/film/133665/98944c99-346c-4f23-86b0-98b770614fe9#theater-init",
+   "info": "https://arlecchino.popupcinema.18tickets.it/film/133665",
+   "image": "https://cdn.18tickets.net/ccb/uploads/film/playbill/133665/standard_5c98baee-0d7a-4ea3-9025-6071aa0e71de.jpg",
+   "film": "https://arlecchino.popupcinema.18tickets.it/film/133665"
   },
   {
    "cinema": "jolly",
@@ -697,11 +697,11 @@
    "title": "Blow-Up di Blow-Up",
    "director": "Valentina Agostinis",
    "start": "2026-12-18T20:30+01:00",
-   "vos": false,
+   "vos": true,
    "tags": [
     "60° anniversario"
    ],
-   "ita": true,
+   "ita": false,
    "buy": "https://modernissimo.cinetecabologna.18tickets.it/film/111923?ref_date=2026-12-18",
    "info": "https://cinetecadibologna.it/programmazione/proiezione/blow-up-di-blow-up/?repeat=23775",
    "image": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/11/40.jpg",
@@ -6035,6 +6035,51 @@
    "film": "https://www.cinemateatrogalliera.it/agenda-spettacoli-2026"
   },
   {
+   "cinema": "odeon",
+   "sala": "Sala C",
+   "title": "La Bola Negra",
+   "director": "Javier Ambrossi, Javier Calvo",
+   "start": "2026-12-31T20:45+01:00",
+   "vos": true,
+   "tags": [
+    "Anteprima"
+   ],
+   "buy": "https://odeon.ccb.18tickets.it/film/la-bola-negra_2026/884641#sala",
+   "info": "https://www.circuitocinemabologna.it/film/la-bola-negra/",
+   "image": "https://www.circuitocinemabologna.it/wp-content/uploads/bDsmYvrzto7xrEwqDpLC3SPhn9A.jpg",
+   "film": "https://www.circuitocinemabologna.it/film/la-bola-negra"
+  },
+  {
+   "cinema": "odeon",
+   "sala": "Sala A",
+   "title": "Cambiare l'acqua ai fiori",
+   "director": "Jean Pierre Jeunet",
+   "start": "2026-12-31T21:00+01:00",
+   "vos": true,
+   "tags": [
+    "Anteprima"
+   ],
+   "buy": "https://odeon.ccb.18tickets.it/film/cambiare-l-acqua-ai-fiori_2026/884607#sala",
+   "info": "https://www.circuitocinemabologna.it/film/cambiare-lacqua-ai-fiori/",
+   "image": "https://www.circuitocinemabologna.it/wp-content/uploads/oRUgzet7d766zTfYZBSjrI3Op59.jpg",
+   "film": "https://www.circuitocinemabologna.it/film/cambiare-lacqua-ai-fiori"
+  },
+  {
+   "cinema": "odeon",
+   "sala": "Sala B",
+   "title": "Elsinore",
+   "director": "Simon Stone",
+   "start": "2026-12-31T21:15+01:00",
+   "vos": true,
+   "tags": [
+    "Anteprima"
+   ],
+   "buy": "https://odeon.ccb.18tickets.it/film/elsinore_2026/884640#sala",
+   "info": "https://www.circuitocinemabologna.it/film/elsinore/",
+   "image": "https://www.circuitocinemabologna.it/wp-content/uploads/bkvRvgFJaryNHwOQi1oslILh57w-e1796981663930.jpg",
+   "film": "https://www.circuitocinemabologna.it/film/elsinore"
+  },
+  {
    "cinema": "galliera",
    "sala": null,
    "title": "Un film nel film | un padre un figlia prima visione ven 18/12 ore 16:30 sab 19/12 ore 21:00 dom 20/12 ore 18:30 ultima p",
@@ -6127,18 +6172,6 @@
   }
  ],
  "films": {
-  "https://medica.popupcinema.18tickets.it/film/22029": {
-   "year": 2023,
-   "cast": "Raphaël Quenard, Pio Marmaï, Blanche Gardin, Sébastien Chassagne, Agnès Hurstel, Jean Paul Solal, Laurent Nicolas, Mustapha A... Trama In un teatrino di periferia, tre attori mettono in scena una maldestra tragicommedia degli equivoci. Finché Yannick si alza dalla sua poltrona e interrompe lo spettacolo. Non è disposto a subire ancora questa tortura, adesso le cose si faranno a modo suo. A costo di prendere in ostaggio l’intera platea… Dal folle genio di Quentin Dupieux (Due uomini e una mosca, Incredibile ma vero), una storia di quotidiana ribellione appassionante quanto divertente, un gioco delizioso capace di sorprendere e arrivare a profondità umane inaspettate. Info 70 min",
-   "plot": "In un teatrino di periferia, tre attori mettono in scena una maldestra tragicommedia degli equivoci. Finché Yannick si alza dalla sua poltrona e interrompe lo spettacolo. Non è disposto a subire ancora questa tortura, adesso le cose si faranno a modo suo. A costo di prendere in ostaggio l’intera platea… Dal folle genio di Quentin Dupieux (Due uomini e una mosca, Incredibile ma vero), una storia di quotidiana ribellione appassionante quanto divertente, un gioco delizioso capace di sorprendere e arrivare a profondità umane inaspettate.",
-   "genre": "Commedia, Dramma",
-   "duration": 70,
-   "trailer": "https://www.youtube.com/watch?v=vkYW135j1DM",
-   "poster": "https://cdn.18tickets.net/ccb/uploads/film/playbill/22029/standard_1c352e4c-9638-495e-8792-0b5cb9cb7789.jpg",
-   "fetched_at": "2026-12-17T12:38+01:00",
-   "wd_checked": true,
-   "country": "Francia"
-  },
   "https://cinetecadibologna.it/programmazione/proiezione/bellissima": {
    "country": "Italia",
    "year": 1951,
@@ -6177,6 +6210,18 @@
    "poster": "https://cdn.18tickets.net/ccb/uploads/film/playbill/117165/standard_42fcade6-7ec7-4729-9584-5284df4bbd7f.jpg",
    "fetched_at": "2026-12-14T09:58+01:00",
    "wd_checked": true
+  },
+  "https://arlecchino.popupcinema.18tickets.it/film/133665": {
+   "year": 2026,
+   "cast": "Hailee Steinfeld, Rashida Jones, Jodie Foster, Walton Goggins, Tracey Ullman, Stephen Fry, Henry Winkler, Dan Stevens, Brett ... Trama Billie Doe, un'adolescente impulsiva e non convenzionale, scopre di avere abilità magiche che la portano dalla periferia a Hexe, un regno di streghe. Con la cauta madre Alice indaga sui segreti di famiglia legati al mondo delle streghe. Info 93 min",
+   "plot": "Billie Doe, un'adolescente impulsiva e non convenzionale, scopre di avere abilità magiche che la portano dalla periferia a Hexe, un regno di streghe. Con la cauta madre Alice indaga sui segreti di famiglia legati al mondo delle streghe.",
+   "genre": "Animazione, Avventura, Famiglia, Fantasy",
+   "duration": 93,
+   "trailer": "https://www.youtube.com/watch?v=3yTZi6aXTDo",
+   "poster": "https://cdn.18tickets.net/ccb/uploads/film/playbill/133665/standard_5c98baee-0d7a-4ea3-9025-6071aa0e71de.jpg",
+   "fetched_at": "2026-12-16T16:56+01:00",
+   "wd_checked": true,
+   "country": "Stati Uniti d'America"
   },
   "https://jolly.popupcinema.18tickets.it/film/138945": {
    "year": 2026,
@@ -6454,18 +6499,6 @@
    "plot": "All’anagrafe era Lucy Schwob, ebrea francese, ma volle diventare Claude Cahun, personaggio dall’identità fluida, per uscire da tutte le gabbie, anche quelle anagrafiche. Scrittrice, fotografa, performer, surrealista, antinazista, antirazzista, dichiarò guerra al secolo orribile in cui viveva, fuggendogli attraverso una serie interminabile di trasformazioni, travestimenti, cambi di identità, di corpo e di anima. Ancora oggi, sfugge al nostro desiderio di metterle etichette. Con il sostegno di Fondazione del Monte",
    "still": "https://cinetecadibologna.it/programmazione/wp-content/uploads/sites/2/2026/11/Claude-Cahun-1400x695-1-1200x630.jpg",
    "fetched_at": "2026-12-17T00:25+01:00"
-  },
-  "https://arlecchino.popupcinema.18tickets.it/film/133665": {
-   "year": 2026,
-   "cast": "Hailee Steinfeld, Rashida Jones, Jodie Foster, Walton Goggins, Tracey Ullman, Stephen Fry, Henry Winkler, Dan Stevens, Brett ... Trama Billie Doe, un'adolescente impulsiva e non convenzionale, scopre di avere abilità magiche che la portano dalla periferia a Hexe, un regno di streghe. Con la cauta madre Alice indaga sui segreti di famiglia legati al mondo delle streghe. Info 93 min",
-   "plot": "Billie Doe, un'adolescente impulsiva e non convenzionale, scopre di avere abilità magiche che la portano dalla periferia a Hexe, un regno di streghe. Con la cauta madre Alice indaga sui segreti di famiglia legati al mondo delle streghe.",
-   "genre": "Animazione, Avventura, Famiglia, Fantasy",
-   "duration": 93,
-   "trailer": "https://www.youtube.com/watch?v=3yTZi6aXTDo",
-   "poster": "https://cdn.18tickets.net/ccb/uploads/film/playbill/133665/standard_5c98baee-0d7a-4ea3-9025-6071aa0e71de.jpg",
-   "fetched_at": "2026-12-16T16:56+01:00",
-   "wd_checked": true,
-   "country": "Stati Uniti d'America"
   },
   "https://cinetecadibologna.it/programmazione/proiezione/wildwood-i-segreti-del-bosco-proibito": {
    "country": "USA, GB, Canada",
@@ -7055,6 +7088,37 @@
    "fetched_at": "2026-12-17T19:59+01:00",
    "wd_checked": true,
    "country": "Francia"
+  },
+  "https://www.circuitocinemabologna.it/film/la-bola-negra": {
+   "cast": "Guitarricadelafuente, Miguel Bernardeau, Carlos González, Milo Quifes, Lola Dueñas, Penélope Cruz, Glenn Close, Julio Torres, Yenesi, Lorenzo Zurzolo, Antonio De La Torre, María Morales",
+   "country": "Spagna",
+   "duration": 160,
+   "genre": "Drammatico",
+   "plot": "Tre uomini, tre epoche, tre vite diversamente legate al destino immaginario del seguito di un romanzo incompiuto di Federico García Lorca, fucilato nell'agosto del '36 al debutto della guerra di Spagna. Una storia di desiderio, amore, dolore e poesia che comincia da Sebastian (1937), giovane trombettista e simpatizzante fascista che scampa per un pelo a un bombardamento italiano sul suo villaggio cantabrico. Arruolato nelle milizie falangiste locali, stringe amicizia con un soldato repubblicano ferito in combattimento, Rafael Rodríguez Rapún. È lui a consegnargli il romanzo di Lorca, la cui trama si intreccia con la narrazione del film, raccontando la tragedia sociale di Carlos (1932), un giovane uomo della borghesia spagnola che vorrebbe diventare membro di un prestigioso casinò di Granada ma la sua domanda viene respinta a causa della sua omosessualità. Diversi anni dopo a Madrid, Alberto (2017), nipote di Sebastian e drammaturgo frustrato, eredita dal nonno una confessione d'amore e il prezioso manoscritto di Lorca. Il passato fa il suo giro e guarisce il presente.",
+   "still": "https://www.circuitocinemabologna.it/wp-content/uploads/bDsmYvrzto7xrEwqDpLC3SPhn9A.jpg",
+   "fetched_at": "2026-12-18T12:14+01:00",
+   "poster": "https://www.circuitocinemabologna.it/wp-content/uploads/bDsmYvrzto7xrEwqDpLC3SPhn9A.jpg"
+  },
+  "https://www.circuitocinemabologna.it/film/cambiare-lacqua-ai-fiori": {
+   "cast": "Leïla Bekhti, Matthias Schoenaerts, Anouk Grinberg, Melvil Poupaud, Alban Lenoir, Sergio Castellitto, Philippe Uchan, Dominique Pinon, Natacha Lindinger, Elodie Batard Gaultier, Philippe Rebbot, Clot",
+   "country": "Francia",
+   "duration": 137,
+   "genre": "Drammatico",
+   "plot": "Violette Toussaint è la custode di un piccolo cimitero della Borgogna. Nella sua casa, passanti e frequentatori abituali vengono a lasciare un segreto e portarsi via un po’ di calore. Insieme alla piccola squadra di addetti alle sepolture, forma una famiglia un po’ fuori dal comune. Ma quali eventi hanno portato Violette in questo mondo dove il tragico e il comico si intrecciano?",
+   "trailer": "https://www.youtube.com/watch?v=VXutwYjIAd0",
+   "still": "https://www.circuitocinemabologna.it/wp-content/uploads/oRUgzet7d766zTfYZBSjrI3Op59.jpg",
+   "fetched_at": "2026-12-18T12:14+01:00",
+   "poster": "https://www.circuitocinemabologna.it/wp-content/uploads/oRUgzet7d766zTfYZBSjrI3Op59.jpg"
+  },
+  "https://www.circuitocinemabologna.it/film/elsinore": {
+   "cast": "Andrew Scott, Olivia Colman, Billie Piper, Johnny Flynn, Luke Thompson, David Dawson, Matthew Beard, Joe Locke, Monica Dolan, Georgie Glen, Sadie Soverall, Adeel Akhtar",
+   "country": "Regno Unito",
+   "duration": 111,
+   "genre": "Drammatico",
+   "plot": "Storia vera, intensa e profondamente toccante di Ian Charleson, uno dei più grandi attori della sua generazione. Quando la vita lo mette di fronte a una grave malattia, Charleson si prepara ad affrontare una coraggiosa battaglia personale: interpretare Amleto al National Theatre di Londra, in quella che diventerà una delle sue interpretazioni più emozionanti. Sostenuto dalla famiglia e dagli amici più cari, trasforma la sua più grande sfida nel suo più grande trionfo, diventando fonte di ispirazione per chi gli sta accanto.",
+   "still": "https://www.circuitocinemabologna.it/wp-content/uploads/bkvRvgFJaryNHwOQi1oslILh57w-e1796981663930.jpg",
+   "fetched_at": "2026-12-18T12:14+01:00",
+   "poster": "https://www.circuitocinemabologna.it/wp-content/uploads/bkvRvgFJaryNHwOQi1oslILh57w-e1796981663930.jpg"
   },
   "https://www.circuitocinemabologna.it/film/hexe": {
    "cast": "Hailee Steinfeld, Rashida Jones, Tracey Ullman, Stephen Fry, Jodie Foster, Walton Goggins, Alan Tudyk, Emilie Claire Barlow",
