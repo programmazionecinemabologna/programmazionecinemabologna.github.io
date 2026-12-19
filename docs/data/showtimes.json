@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-19T16:52+01:00",
+ "generated_at": "2026-12-19T21:14+01:00",
  "sources": {
   "ccb": {
    "ok": true,
-   "count": 132
+   "count": 118
   },
   "cineteca": {
    "ok": true,
@@ -11,7 +11,7 @@
   },
   "popup": {
    "ok": true,
-   "count": 116
+   "count": 110
   },
   "galliera": {
    "ok": true,
@@ -189,7 +189,7 @@
     "Prima visione"
    ],
    "ita": true,
-   "buy": "https://lumiere.cinetecabologna.18tickets.it/film/111390",
+   "buy": null,
    "info": "https://cinetecadibologna.it/programmazione/proiezione/succedera-questa-notte/?repeat=24100",
    "image": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/11/SuccederA020notte20film.webp",
    "film": "https://cinetecadibologna.it/programmazione/proiezione/succedera-questa-notte"
@@ -205,23 +205,10 @@
     "Prima visione"
    ],
    "ita": false,
-   "buy": "https://lumiere.cinetecabologna.18tickets.it/film/117494",
+   "buy": null,
    "info": "https://cinetecadibologna.it/programmazione/proiezione/un-talento-per-il-crimine/?repeat=24141",
    "image": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/12/Un-talento-per-il-crimine.jpg",
    "film": "https://cinetecadibologna.it/programmazione/proiezione/un-talento-per-il-crimine"
-  },
-  {
-   "cinema": "bristol",
-   "sala": null,
-   "title": "Scrooge e gli spiriti del natale (Ebenezer)",
-   "director": "Ti West",
-   "start": "2026-12-19T16:30+01:00",
-   "vos": false,
-   "tags": [],
-   "buy": "https://bristol.popupcinema.18tickets.it/film/141024/cdb02b65-a899-4eb8-b3f4-245f0427253e#theater-init",
-   "info": "https://bristol.popupcinema.18tickets.it/film/141024",
-   "image": "https://cdn.18tickets.net/ccb/uploads/film/playbill/141024/standard_066783da-e2a0-4e7e-ab5c-05ef609c016f.jpg",
-   "film": "https://bristol.popupcinema.18tickets.it/film/141024"
   },
   {
    "cinema": "galliera",
@@ -239,47 +226,6 @@
    "film": "https://www.cinemateatrogalliera.it/il-corsetto"
   },
   {
-   "cinema": "arlecchino",
-   "sala": null,
-   "title": "Club kid",
-   "director": "Jordan Firstman",
-   "start": "2026-12-19T16:35+01:00",
-   "vos": true,
-   "tags": [
-    "V.m. 14"
-   ],
-   "buy": "https://arlecchino.popupcinema.18tickets.it/film/134392/adda13ee-d6e2-4481-a7e2-a5d6cb03e580#theater-init",
-   "info": "https://arlecchino.popupcinema.18tickets.it/film/134392",
-   "image": "https://cdn.18tickets.net/ccb/uploads/film/playbill/134392/standard_2b4daf6f-6cef-4ade-b5ea-41be3601711c.jpg",
-   "film": "https://arlecchino.popupcinema.18tickets.it/film/134392"
-  },
-  {
-   "cinema": "odeon",
-   "sala": "Sala C",
-   "title": "Un talento per il crimine",
-   "director": "Anton Corbijn",
-   "start": "2026-12-19T17:15+01:00",
-   "vos": false,
-   "tags": [],
-   "buy": "https://odeon.ccb.18tickets.it/film/un-talento-per-il-crimine-a-talent-for-murder-_2026/880842#sala",
-   "info": "https://www.circuitocinemabologna.it/film/un-talento-per-il-crimine-a-talent-for-murder/",
-   "image": "https://www.circuitocinemabologna.it/wp-content/uploads/10202026_1_173156.webp",
-   "film": "https://www.circuitocinemabologna.it/film/un-talento-per-il-crimine-a-talent-for-murder"
-  },
-  {
-   "cinema": "odeon",
-   "sala": "Sala A",
-   "title": "Succederà questa notte",
-   "director": "Nanni Moretti",
-   "start": "2026-12-19T17:20+01:00",
-   "vos": false,
-   "tags": [],
-   "buy": "https://odeon.ccb.18tickets.it/film/succedera-questa-notte_2026-98c0288a-c8ac-4ed3-bffe-f68a4bf0f444/880788#sala",
-   "info": "https://www.circuitocinemabologna.it/film/succedera-questa-notte-2/",
-   "image": "https://www.circuitocinemabologna.it/wp-content/uploads/8_SQN1_86531-e1796908100641.jpg",
-   "film": "https://www.circuitocinemabologna.it/film/succedera-questa-notte-2"
-  },
-  {
    "cinema": "cervi",
    "sala": null,
    "title": "Fjord",
@@ -290,23 +236,10 @@
     "Prima visione"
    ],
    "ita": false,
-   "buy": "https://cinetecabologna.18tickets.it/film/101656",
+   "buy": null,
    "info": "https://cinetecadibologna.it/programmazione/proiezione/fjord/?repeat=24123",
    "image": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/10/coverlg.jpg",
    "film": "https://cinetecadibologna.it/programmazione/proiezione/fjord"
-  },
-  {
-   "cinema": "jolly",
-   "sala": null,
-   "title": "Dune - Parte tre",
-   "director": "Denis Villeneuve",
-   "start": "2026-12-19T18:00+01:00",
-   "vos": true,
-   "tags": [],
-   "buy": "https://jolly.popupcinema.18tickets.it/film/138946/41706997-5c74-4c8e-8c34-abc70ee3dba1#theater-init",
-   "info": "https://jolly.popupcinema.18tickets.it/film/138946",
-   "image": "https://cdn.18tickets.net/ccb/uploads/film/playbill/138946/standard_1adec7c2-0121-4acf-accc-3db64f5201ad.jpg",
-   "film": "https://jolly.popupcinema.18tickets.it/film/138946"
   },
   {
    "cinema": "lumiere",
@@ -319,23 +252,10 @@
     "Prima visione"
    ],
    "ita": true,
-   "buy": "https://lumiere.cinetecabologna.18tickets.it/film/111390",
+   "buy": null,
    "info": "https://cinetecadibologna.it/programmazione/proiezione/succedera-questa-notte/?repeat=24101",
    "image": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/11/SuccederA020notte20film.webp",
    "film": "https://cinetecadibologna.it/programmazione/proiezione/succedera-questa-notte"
-  },
-  {
-   "cinema": "medica",
-   "sala": null,
-   "title": "Avengers: Doomsday",
-   "director": "Joe Russo, Anthony Russo",
-   "start": "2026-12-19T18:00+01:00",
-   "vos": false,
-   "tags": [],
-   "buy": "https://medica.popupcinema.18tickets.it/film/117165/e4bd9b5e-2d97-4225-9d46-29ae2db12bed#theater-init",
-   "info": "https://medica.popupcinema.18tickets.it/film/117165",
-   "image": "https://cdn.18tickets.net/ccb/uploads/film/playbill/117165/standard_42fcade6-7ec7-4729-9584-5284df4bbd7f.jpg",
-   "film": "https://medica.popupcinema.18tickets.it/film/117165"
   },
   {
    "cinema": "modernissimo",
@@ -348,7 +268,7 @@
     "Omaggio a Nanni Moretti"
    ],
    "ita": true,
-   "buy": "https://modernissimo.cinetecabologna.18tickets.it/film/6882",
+   "buy": null,
    "info": "https://cinetecadibologna.it/programmazione/proiezione/caro-diario-4/?repeat=23779",
    "image": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2021/11/caro-diario_1.jpg",
    "film": "https://cinetecadibologna.it/programmazione/proiezione/caro-diario-4"
@@ -364,36 +284,10 @@
     "Prima visione"
    ],
    "ita": false,
-   "buy": "https://lumiere.cinetecabologna.18tickets.it/film/117494",
+   "buy": null,
    "info": "https://cinetecadibologna.it/programmazione/proiezione/un-talento-per-il-crimine/?repeat=24142",
    "image": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/12/Un-talento-per-il-crimine.jpg",
    "film": "https://cinetecadibologna.it/programmazione/proiezione/un-talento-per-il-crimine"
-  },
-  {
-   "cinema": "odeon",
-   "sala": "Sala B",
-   "title": "Dune - Parte III",
-   "director": "Denis Villeneuve",
-   "start": "2026-12-19T18:15+01:00",
-   "vos": false,
-   "tags": [],
-   "buy": "https://odeon.ccb.18tickets.it/film/dune-parte-tre_2026-08f69b34-72c3-4c46-a5e8-89aa3bd0654f/880819#sala",
-   "info": "https://www.circuitocinemabologna.it/film/dune-parte-tre/",
-   "image": "https://www.circuitocinemabologna.it/wp-content/uploads/6b0e13cc027439000dbc6b42High_Res_JPEG-e1796987112968.jpeg",
-   "film": "https://www.circuitocinemabologna.it/film/dune-parte-tre"
-  },
-  {
-   "cinema": "europa",
-   "sala": null,
-   "title": "È andata così",
-   "director": "Gianni Zanasi",
-   "start": "2026-12-19T18:30+01:00",
-   "vos": false,
-   "tags": [],
-   "buy": "https://europa.ccb.18tickets.it/film/e-andata-cosi-_2026-4a14d884-9574-44b2-8bf4-f3f413dfb9dc/880734#sala",
-   "info": "https://www.circuitocinemabologna.it/film/e-andata-cosi-2/",
-   "image": "https://www.circuitocinemabologna.it/wp-content/uploads/232609_ppl-e1795534439393.jpg",
-   "film": "https://www.circuitocinemabologna.it/film/e-andata-cosi-2"
   },
   {
    "cinema": "galliera",
@@ -409,45 +303,6 @@
    "film": "https://www.cinemateatrogalliera.it/DIO-RIDE"
   },
   {
-   "cinema": "odeon",
-   "sala": "Sala D",
-   "title": "I Swear – È più forte di me",
-   "director": "Kirk Jones",
-   "start": "2026-12-19T18:30+01:00",
-   "vos": false,
-   "tags": [],
-   "buy": "https://odeon.ccb.18tickets.it/film/i-swear-e-piu-forte-di-me-v-o-_2026-51461277-b74e-4b25-b0db-4254700e4281/880868#sala",
-   "info": "https://www.circuitocinemabologna.it/film/i-swear-e-piu-forte-di-me/",
-   "image": "https://www.circuitocinemabologna.it/wp-content/uploads/IS_1078-e1796313221914.jpg",
-   "film": "https://www.circuitocinemabologna.it/film/i-swear-e-piu-forte-di-me"
-  },
-  {
-   "cinema": "rialto",
-   "sala": "Sala 1",
-   "title": "Nella gioia e nel dolore",
-   "director": "Ferzan özpetek",
-   "start": "2026-12-19T18:30+01:00",
-   "vos": false,
-   "tags": [],
-   "buy": "https://rialto.ccb.18tickets.it/film/nella-gioia-e-nel-dolore_2026/880687#sala",
-   "info": "https://www.circuitocinemabologna.it/film/nella-gioia-e-nel-dolore/",
-   "image": "https://www.circuitocinemabologna.it/wp-content/uploads/NELLA-GIOIA-E-NEL-DOLORE_D3_ph-Stefania-Casellato_95A3862-p2-2-2.jpg",
-   "film": "https://www.circuitocinemabologna.it/film/nella-gioia-e-nel-dolore"
-  },
-  {
-   "cinema": "rialto",
-   "sala": "Sala 2",
-   "title": "Wild Horse Nine",
-   "director": "Martin Mc Donagh",
-   "start": "2026-12-19T18:30+01:00",
-   "vos": false,
-   "tags": [],
-   "buy": "https://rialto.ccb.18tickets.it/film/wild-horse-nine_2026/880706#sala",
-   "info": "https://www.circuitocinemabologna.it/film/wild-horse-nine/",
-   "image": "https://www.circuitocinemabologna.it/wp-content/uploads/3ggXqsIXgDM7IMntjSfmK4lAvKY-e1791978060366.webp",
-   "film": "https://www.circuitocinemabologna.it/film/wild-horse-nine"
-  },
-  {
    "cinema": "lumiere",
    "sala": "Sala Mastroianni",
    "title": "Dune – Parte tre",
@@ -460,75 +315,10 @@
     "Proiezione in 70mm."
    ],
    "ita": false,
-   "buy": "https://lumiere.cinetecabologna.18tickets.it/film/111851",
+   "buy": null,
    "info": "https://cinetecadibologna.it/programmazione/proiezione/dune-parte-tre/?repeat=24079",
    "image": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/11/Dune-Parte-Tre.jpg",
    "film": "https://cinetecadibologna.it/programmazione/proiezione/dune-parte-tre"
-  },
-  {
-   "cinema": "roma",
-   "sala": null,
-   "title": "Il caso Marie-Claire",
-   "director": "Lauriane Escaffre, Yvonnick Muller",
-   "start": "2026-12-19T18:45+01:00",
-   "vos": false,
-   "tags": [],
-   "buy": "https://roma.ccb.18tickets.it/film/il-caso-marie-claire-v-o-_2026-6388479e-2998-4fc8-ac57-edabeea429fb/880755#sala",
-   "info": "https://www.circuitocinemabologna.it/film/il-caso-marie-claire-v-o/",
-   "image": "https://www.circuitocinemabologna.it/wp-content/uploads/GISELE_AU_NOM_DE_TOUTES_cMarie-Camille-Orlando-e1795685920446.jpeg",
-   "film": "https://www.circuitocinemabologna.it/film/il-caso-marie-claire-v-o"
-  },
-  {
-   "cinema": "arlecchino",
-   "sala": null,
-   "title": "Hunger games l’alba sulla mietitura",
-   "director": "Francis Lawrence",
-   "start": "2026-12-19T19:00+01:00",
-   "vos": true,
-   "tags": [],
-   "buy": "https://arlecchino.popupcinema.18tickets.it/film/131058/39c94dd8-b35a-4144-b402-bd29a7e7f8e9#theater-init",
-   "info": "https://arlecchino.popupcinema.18tickets.it/film/131058",
-   "image": "https://cdn.18tickets.net/ccb/uploads/film/playbill/131058/standard_e3f1f6d5-e7c8-469a-a3c2-308dcf456192.jpg",
-   "film": "https://arlecchino.popupcinema.18tickets.it/film/131058"
-  },
-  {
-   "cinema": "bristol",
-   "sala": null,
-   "title": "La notte delle fragole",
-   "director": "Alessandro Genovesi",
-   "start": "2026-12-19T19:00+01:00",
-   "vos": false,
-   "tags": [],
-   "buy": "https://bristol.popupcinema.18tickets.it/film/133434/7fddabc2-ccd0-4510-b0ed-67b3742d76f6#theater-init",
-   "info": "https://bristol.popupcinema.18tickets.it/film/133434",
-   "image": "https://cdn.18tickets.net/ccb/uploads/film/playbill/133434/standard_f7b23267-33b3-4512-bc36-319e7b28d69b.jpg",
-   "film": "https://bristol.popupcinema.18tickets.it/film/133434"
-  },
-  {
-   "cinema": "odeon",
-   "sala": "Sala C",
-   "title": "Un talento per il crimine",
-   "director": "Anton Corbijn",
-   "start": "2026-12-19T19:20+01:00",
-   "vos": false,
-   "tags": [],
-   "buy": "https://odeon.ccb.18tickets.it/film/un-talento-per-il-crimine-a-talent-for-murder-_2026/880840#sala",
-   "info": "https://www.circuitocinemabologna.it/film/un-talento-per-il-crimine-a-talent-for-murder/",
-   "image": "https://www.circuitocinemabologna.it/wp-content/uploads/10202026_1_173156.webp",
-   "film": "https://www.circuitocinemabologna.it/film/un-talento-per-il-crimine-a-talent-for-murder"
-  },
-  {
-   "cinema": "odeon",
-   "sala": "Sala A",
-   "title": "Succederà questa notte",
-   "director": "Nanni Moretti",
-   "start": "2026-12-19T19:25+01:00",
-   "vos": false,
-   "tags": [],
-   "buy": "https://odeon.ccb.18tickets.it/film/succedera-questa-notte_2026-98c0288a-c8ac-4ed3-bffe-f68a4bf0f444/880789#sala",
-   "info": "https://www.circuitocinemabologna.it/film/succedera-questa-notte-2/",
-   "image": "https://www.circuitocinemabologna.it/wp-content/uploads/8_SQN1_86531-e1796908100641.jpg",
-   "film": "https://www.circuitocinemabologna.it/film/succedera-questa-notte-2"
   },
   {
    "cinema": "lumiere",
@@ -541,7 +331,7 @@
     "Prima visione"
    ],
    "ita": true,
-   "buy": "https://lumiere.cinetecabologna.18tickets.it/film/111390",
+   "buy": null,
    "info": "https://cinetecadibologna.it/programmazione/proiezione/succedera-questa-notte/?repeat=24102",
    "image": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/11/SuccederA020notte20film.webp",
    "film": "https://cinetecadibologna.it/programmazione/proiezione/succedera-questa-notte"
@@ -557,7 +347,7 @@
     "Shōhei Imamura 100"
    ],
    "ita": false,
-   "buy": "https://modernissimo.cinetecabologna.18tickets.it/film/111983",
+   "buy": null,
    "info": "https://cinetecadibologna.it/programmazione/proiezione/la-ballata-di-narayama/?repeat=23780",
    "image": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/11/PREF-2-scaled.jpeg",
    "film": "https://cinetecadibologna.it/programmazione/proiezione/la-ballata-di-narayama"
@@ -595,19 +385,6 @@
    "film": "https://cinetecadibologna.it/programmazione/proiezione/fjord"
   },
   {
-   "cinema": "europa",
-   "sala": null,
-   "title": "È andata così",
-   "director": "Gianni Zanasi",
-   "start": "2026-12-19T21:00+01:00",
-   "vos": false,
-   "tags": [],
-   "buy": "https://europa.ccb.18tickets.it/film/e-andata-cosi-_2026-4a14d884-9574-44b2-8bf4-f3f413dfb9dc/880735#sala",
-   "info": "https://www.circuitocinemabologna.it/film/e-andata-cosi-2/",
-   "image": "https://www.circuitocinemabologna.it/wp-content/uploads/232609_ppl-e1795534439393.jpg",
-   "film": "https://www.circuitocinemabologna.it/film/e-andata-cosi-2"
-  },
-  {
    "cinema": "galliera",
    "sala": null,
    "title": "L’essere amato",
@@ -634,45 +411,6 @@
    "info": "https://jolly.popupcinema.18tickets.it/film/138945",
    "image": "https://cdn.18tickets.net/ccb/uploads/film/playbill/138945/standard_fd640acf-3eb3-4cdd-82fc-d14f1fa51995.jpg",
    "film": "https://jolly.popupcinema.18tickets.it/film/138945"
-  },
-  {
-   "cinema": "odeon",
-   "sala": "Sala D",
-   "title": "I Swear – È più forte di me",
-   "director": "Kirk Jones",
-   "start": "2026-12-19T21:00+01:00",
-   "vos": false,
-   "tags": [],
-   "buy": "https://odeon.ccb.18tickets.it/film/i-swear-e-piu-forte-di-me-v-o-_2026-51461277-b74e-4b25-b0db-4254700e4281/880866#sala",
-   "info": "https://www.circuitocinemabologna.it/film/i-swear-e-piu-forte-di-me/",
-   "image": "https://www.circuitocinemabologna.it/wp-content/uploads/IS_1078-e1796313221914.jpg",
-   "film": "https://www.circuitocinemabologna.it/film/i-swear-e-piu-forte-di-me"
-  },
-  {
-   "cinema": "rialto",
-   "sala": "Sala 2",
-   "title": "Wild Horse Nine",
-   "director": "Martin Mc Donagh",
-   "start": "2026-12-19T21:00+01:00",
-   "vos": false,
-   "tags": [],
-   "buy": "https://rialto.ccb.18tickets.it/film/wild-horse-nine_2026/880716#sala",
-   "info": "https://www.circuitocinemabologna.it/film/wild-horse-nine/",
-   "image": "https://www.circuitocinemabologna.it/wp-content/uploads/3ggXqsIXgDM7IMntjSfmK4lAvKY-e1791978060366.webp",
-   "film": "https://www.circuitocinemabologna.it/film/wild-horse-nine"
-  },
-  {
-   "cinema": "roma",
-   "sala": null,
-   "title": "Il caso Marie-Claire",
-   "director": "Lauriane Escaffre, Yvonnick Muller",
-   "start": "2026-12-19T21:00+01:00",
-   "vos": false,
-   "tags": [],
-   "buy": "https://roma.ccb.18tickets.it/film/il-caso-marie-claire-v-o-_2026-6388479e-2998-4fc8-ac57-edabeea429fb/880756#sala",
-   "info": "https://www.circuitocinemabologna.it/film/il-caso-marie-claire-v-o/",
-   "image": "https://www.circuitocinemabologna.it/wp-content/uploads/GISELE_AU_NOM_DE_TOUTES_cMarie-Camille-Orlando-e1795685920446.jpeg",
-   "film": "https://www.circuitocinemabologna.it/film/il-caso-marie-claire-v-o"
   },
   {
    "cinema": "bristol",
@@ -5317,17 +5055,6 @@
    "still": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/12/Un-talento-per-il-crimine-1200x630.jpg",
    "fetched_at": "2026-12-16T06:00+01:00"
   },
-  "https://bristol.popupcinema.18tickets.it/film/141024": {
-   "year": 2026,
-   "cast": "Johnny Depp, Rupert Grint, Daisy Ridley, Ian Mc Kellen, Andrea Riseborough, Sam Claflin, Tramell Tillman, Arthur Conti, Ellie... Trama Un anziano avaro intraprende un viaggio soprannaturale dopo che le visite del fantasma del suo ex socio in affari e degli Spiriti del Natale passato, presente e ancora da venire lo costringono a confrontarsi con il suo passato e a lottare per una seconda possibilità di felicità. Info 118 min",
-   "plot": "Un anziano avaro intraprende un viaggio soprannaturale dopo che le visite del fantasma del suo ex socio in affari e degli Spiriti del Natale passato, presente e ancora da venire lo costringono a confrontarsi con il suo passato e a lottare per una seconda possibilità di felicità.",
-   "genre": "Commedia, Fantasy",
-   "duration": 118,
-   "trailer": "https://www.youtube.com/watch?v=FATCofGu-6k",
-   "poster": "https://cdn.18tickets.net/ccb/uploads/film/playbill/141024/standard_066783da-e2a0-4e7e-ab5c-05ef609c016f.jpg",
-   "fetched_at": "2026-12-16T16:56+01:00",
-   "wd_checked": true
-  },
   "https://www.cinemateatrogalliera.it/il-corsetto": {
    "country": "Francia, Belgio",
    "year": 2026,
@@ -5339,39 +5066,6 @@
    "still": "https://www.cinemateatrogalliera.it/wp-content/uploads/2026/11/13.png",
    "fetched_at": "2026-12-18T17:46+01:00"
   },
-  "https://arlecchino.popupcinema.18tickets.it/film/134392": {
-   "year": 2026,
-   "cast": "Jordan Firstman, Reggie Absolom, Cara Delevingne, Diego Calva, Kirby Howell Baptiste, Colleen Camp, Vicki Pepperdine, Nigil W... Trama Diretto da Jordan Firstman Info 126 min",
-   "plot": "Diretto da Jordan Firstman",
-   "genre": "Commedia, Dramma",
-   "duration": 126,
-   "poster": "https://cdn.18tickets.net/ccb/uploads/film/playbill/134392/standard_2b4daf6f-6cef-4ade-b5ea-41be3601711c.jpg",
-   "fetched_at": "2026-12-17T00:25+01:00",
-   "wd_checked": true,
-   "country": "Stati Uniti d'America"
-  },
-  "https://www.circuitocinemabologna.it/film/un-talento-per-il-crimine-a-talent-for-murder": {
-   "cast": "Helen Mirren, Alden Ehrenreich, Olivia Cooke, Juliet Stevenson, James Faulkner, Brid Brennan, Maddalena Vallecchi Williams, Nikolai Selikovsky, Luca Ferrini, Norbert Ortner, Alma Leiberg, Enrico Mutti",
-   "country": "Stati Uniti",
-   "duration": 106,
-   "genre": "Thriller",
-   "plot": "Un misterioso giovane collaboratore di una casa editrice newyorkese viene mandato in Svizzera per convincere la celebre scrittrice Patricia Highsmith a scrivere un ultimo capitolo della saga di Mr. Ripley.",
-   "trailer": "https://www.youtube.com/watch?v=6ESrTTwDrHM",
-   "still": "https://www.circuitocinemabologna.it/wp-content/uploads/10202026_1_173156.webp",
-   "fetched_at": "2026-12-15T09:36+01:00",
-   "poster": "https://www.circuitocinemabologna.it/wp-content/uploads/10202026_1_173156.webp"
-  },
-  "https://www.circuitocinemabologna.it/film/succedera-questa-notte-2": {
-   "cast": "Louis Garrel, Jasmine Trinca, Angela Finocchiaro, Elena Lietti, Antonio De Matteo, Andrea Lattanzi, Hippolyte Girardot, Elisabetta Traversa, Nanni Moretti, Melina åkerman Kvie, Leonardo Callegaro, Pi",
-   "country": "Italia",
-   "duration": 103,
-   "genre": "Commedia",
-   "plot": "Leggendo i racconti di Eshkol Nevo quello che mi ha colpito subito è stata la precisione con cui sono descritte le relazioni e la profondità dei sentimenti. Sono storie che parlano di amori, incontri e abbandoni, ma anche di genitori e figli adulti e di tutti quei legami che ci accompagnano, in modo più o meno silenzioso, per tutta la vita. L’unità di temi e la carica emotiva che da lettore avevo percepito nei racconti mi hanno spinto a immaginare che se ne potesse trarre un film, costruire una trama unitaria. Con le sceneggiatrici Federica Pontremoli e Valia Santella abbiamo iniziato a selezionare i racconti che ci avevano maggiormente colpito. Da alcuni abbiamo preso una relazione, da altri dei personaggi, ma in qualche caso abbiamo tenuto solo un’immagine. Oltre all’intensità dei sentimenti, nei racconti è molto forte il senso del tempo e delle occasioni. Da questo è nata la voglia di raccontare una storia d’amore, ma una storia d’amore in cui una donna e un uomo si incontrano sempre nel momento sbagliato. A guidare i personaggi c’è il desiderio di una nuova occasione, c’è la volontà di credere nel fatto che la vita ci offra sempre un’altra possibilità, che ci sia sempre un tempo in cui le cose possano ancora accadere. Che arrivi sempre il momento in cui succederà.",
-   "trailer": "https://www.youtube.com/watch?v=f4z6pq2tCjM",
-   "still": "https://www.circuitocinemabologna.it/wp-content/uploads/8_SQN1_86531-e1796908100641.jpg",
-   "fetched_at": "2026-12-16T06:00+01:00",
-   "poster": "https://www.circuitocinemabologna.it/wp-content/uploads/8_SQN1_86531-e1796908100641.jpg"
-  },
   "https://cinetecadibologna.it/programmazione/proiezione/fjord": {
    "country": "Norvegia, Romania, Svezia, Finlandia, Danimarca, Francia",
    "year": 2026,
@@ -5382,29 +5076,6 @@
    "still": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/10/coverlg-1200x630.jpg",
    "fetched_at": "2026-12-16T16:56+01:00"
   },
-  "https://jolly.popupcinema.18tickets.it/film/138946": {
-   "year": 2026,
-   "cast": "Timothée Chalamet, Zendaya, Jason Momoa, Florence Pugh, Rebecca Ferguson, Isaach De Bankolé, Charlotte Rampling, Anya Taylor ... Trama Paul Atreides è diventato Imperatore dell’universo. Ma il suo dominio è minacciato dai numerosi nemici e pur avendo previsto questo futuro, Paul lo considera il meno distruttivo possibile per l’umanità. Sposato con la principessa Irulan ma innamorato di Chani, Paul non riesce ad avere figli a causa di un complotto delle Bene Gesserit. Intanto queste, insieme alla Gilda Spaziale e ai Tleilaxu, tramano per eliminarlo. Info 140 min",
-   "plot": "Paul Atreides è diventato Imperatore dell’universo. Ma il suo dominio è minacciato dai numerosi nemici e pur avendo previsto questo futuro, Paul lo considera il meno distruttivo possibile per l’umanità. Sposato con la principessa Irulan ma innamorato di Chani, Paul non riesce ad avere figli a causa di un complotto delle Bene Gesserit. Intanto queste, insieme alla Gilda Spaziale e ai Tleilaxu, tramano per eliminarlo.",
-   "genre": "Avventura, Fantascienza",
-   "duration": 140,
-   "trailer": "https://www.youtube.com/watch?v=hqO8w77vMpE",
-   "poster": "https://cdn.18tickets.net/ccb/uploads/film/playbill/138946/standard_1adec7c2-0121-4acf-accc-3db64f5201ad.jpg",
-   "fetched_at": "2026-12-18T00:36+01:00",
-   "wd_checked": true,
-   "country": "Canada, Ungheria, Stati Uniti d'America"
-  },
-  "https://medica.popupcinema.18tickets.it/film/117165": {
-   "year": 2026,
-   "cast": "Robert Downey Jr., Chris Evans, Chris Hemsworth, Pedro Pascal, Paul Rudd, Anthony Mackie, Florence Pugh, Vanessa Kirby, Ebon ... Trama Gli universi si scontrano e la Saga del Multiverso inizia il suo capitolo finale. Gli amati eroi di tre universi distinti si troveranno su una rotta di collisione mortale e dovranno affrontare una minaccia esistenziale diversa da qualsiasi altra abbiano mai incontrato. Info 165 min",
-   "plot": "Gli universi si scontrano e la Saga del Multiverso inizia il suo capitolo finale. Gli amati eroi di tre universi distinti si troveranno su una rotta di collisione mortale e dovranno affrontare una minaccia esistenziale diversa da qualsiasi altra abbiano mai incontrato.",
-   "genre": "Avventura, Fantascienza, Azione",
-   "duration": 165,
-   "trailer": "https://www.youtube.com/watch?v=v5jz9Nmp7U0",
-   "poster": "https://cdn.18tickets.net/ccb/uploads/film/playbill/117165/standard_42fcade6-7ec7-4729-9584-5284df4bbd7f.jpg",
-   "fetched_at": "2026-12-14T09:58+01:00",
-   "wd_checked": true
-  },
   "https://cinetecadibologna.it/programmazione/proiezione/caro-diario-4": {
    "country": "Italia, Francia",
    "year": 1993,
@@ -5412,28 +5083,6 @@
    "plot": "Sorprendente oggetto estraneo di un autore unico del nostro cinema. Per Nanni Moretti, “splendido quarantenne”, è un punto di svolta: dopo la crisi ideologica di Palombella rossa , abbandona il suo alter ego Michele Apicella e porta sullo schermo se stesso, senza filtri, dalle gite in vespa nella Roma agostana deserta fino alla sua, reale, malattia. Un’autobiografia profondamente collettiva, dove le ossessioni personali del regista – il passato, le case, il ballo, i (cattivi) critici... – si fondono con quelle di un paese intero. Premio per la regia a Cannes. (gds)",
    "still": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2021/11/caro-diario_1.jpg",
    "fetched_at": "2026-12-17T00:25+01:00"
-  },
-  "https://www.circuitocinemabologna.it/film/dune-parte-tre": {
-   "cast": "Timothée Chalamet, Zendaya, Jason Momoa, Florence Pugh, Rebecca Ferguson, Isaach De Bankolé, Charlotte Rampling, Anya Taylor Joy, Robert Pattinson, Javier Bardem, Nakoa Wolf Momoa, Josh Brolin",
-   "country": "Stati Uniti",
-   "duration": 150,
-   "genre": "Fantascienza",
-   "plot": "Quasi due decenni dopo che ha preso il controllo dell’Impero, Paul Atreides ora un Imperatore spietato che deve affrontare le conseguenze del suo regno mentre vecchi alleati fanno ritorno, terrificanti nuove minacce emergono e il tradimento si annida in ogni ombra. Tormentato dalle visioni del crollo dell’Impero e dalla ricomparsa del suo amore perduto da tempo, Paul viene trascinato in una vasta cospirazione, al cui centro si trova Chani e il mistero che la circonda. Mentre la ribellione prende forma e i nemici si avvicinano, Paul dovrà confrontarsi con il vero prezzo del potere e con il destino delle persone che ama di più.",
-   "trailer": "https://www.youtube.com/watch?v=hqO8w77vMpE",
-   "still": "https://www.circuitocinemabologna.it/wp-content/uploads/6b0e13cc027439000dbc6b42High_Res_JPEG-e1796987112968.jpeg",
-   "fetched_at": "2026-12-15T09:36+01:00",
-   "poster": "https://www.circuitocinemabologna.it/wp-content/uploads/6b0e13cc027439000dbc6b42High_Res_JPEG-e1796987112968.jpeg"
-  },
-  "https://www.circuitocinemabologna.it/film/e-andata-cosi-2": {
-   "cast": "Michele Riondino, Valerio Mastandrea, Valentina Lodovini, Leonardo Lidi, Alma Giardina, Pier Luigi Pasino, Michelangelo Dalisi, Andréa Furet, Marco Fiore, Emanuele Maria Di Stefano",
-   "country": "Italia",
-   "duration": 120,
-   "genre": "Commedia",
-   "plot": "Cecilia si trova costretta suo malgrado a convivere in un casolare sperduto in campagna con i tre uomini più importanti della sua vita. Tra assistenti sociali, gatti scappati, uno strozzino che l’aspetta sotto casa e ‘spettri’ che si aggirano, inspiegabilmente Cecilia ritrova tutto quello che le sembrava perduto. La leggerezza di poter dire ‘È andata così’.",
-   "trailer": "https://www.youtube.com/watch?v=d7DgZoV4HKw",
-   "still": "https://www.circuitocinemabologna.it/wp-content/uploads/232609_ppl-e1795534439393.jpg",
-   "fetched_at": "2026-12-16T16:56+01:00",
-   "poster": "https://www.circuitocinemabologna.it/wp-content/uploads/232609_ppl-e1795534439393.jpg"
   },
   "https://www.cinemateatrogalliera.it/DIO-RIDE": {
    "country": "Italia",
@@ -5445,73 +5094,6 @@
    "trailer": "https://www.youtube.com/watch?v=GyQz-5xlIsc",
    "still": "https://www.cinemateatrogalliera.it/wp-content/uploads/2026/09/REEL-NEW-6.png",
    "fetched_at": "2026-12-15T09:36+01:00"
-  },
-  "https://www.circuitocinemabologna.it/film/i-swear-e-piu-forte-di-me": {
-   "cast": "Robert Aramayo, Maxine Peake, Peter Mullan, Shirley Henderson, Scott Ellis Watson, David Carlyle, Francesco Piacentini Smith, Somerled Campbell",
-   "country": "Regno Unito",
-   "duration": 121,
-   "genre": "Biografico",
-   "plot": "Tratto dalla vita straordinaria del noto attivista per la sindrome di Tourette John Davidson, il suo percorso da adolescente incompreso, nella Gran Bretagna degli anni Ottanta fino a diventare oggi, un importante portavoce per la conoscenza e l’accettazione della sindrome di Tourette. Diagnosticato all’età di 15 anni, John affronta, contro ogni previsione, un’adolescenza difficile e il passaggio all’età adulta, trovando in sé stesso e nella gentilezza degli altri, l’ispirazione che lo porterà a scoprire il suo vero scopo nella vita.",
-   "trailer": "https://www.youtube.com/watch?v=-6FO0xApovs",
-   "still": "https://www.circuitocinemabologna.it/wp-content/uploads/IS_1078-e1796313221914.jpg",
-   "fetched_at": "2026-12-15T09:36+01:00",
-   "poster": "https://www.circuitocinemabologna.it/wp-content/uploads/IS_1078-e1796313221914.jpg"
-  },
-  "https://www.circuitocinemabologna.it/film/nella-gioia-e-nel-dolore": {
-   "cast": "Vanessa Scalera, Sabrina Ferilli, Luca Argentero, Miguel ángel Silvestre, Mara Venier, Geppi Cucciari, Liliana Bottone, Erik Tonelli, Carmine Recano, Alvise Rigo, Lorenzo Franzin, Marco Aceti, Amanda",
-   "country": "Italia",
-   "duration": 136,
-   "genre": "Drammatico",
-   "plot": "Adriana Parigi è una diva del cinema, celebrata e amata non solo nel pubblico ma anche nel privato. Ha un gruppo di amici con cui ha un rapporto profondo, un matrimonio che nel tempo si è trasformato e un amore nascosto, sfuggente ma passionale, che non ha mai vissuto davvero. Mentre la sua carriera è all’apice e la sua vita emotiva è sempre più intensa, Adriana inizia lentamente a sgretolarsi. Il tempo e la verità si confondono, costringendo sia lei che le persone che le sono accanto a fare i conti con sé stesse. “Nella gioia e nel dolore” è una promessa ma anche una rivoluzione, una corsa contro il tempo, per fermarlo e rendere eterno anche un solo attimo. Perché la vita può stravolgere tutto, ma non può cancellare quello che conta veramente: le persone, i legami, l’amore.",
-   "trailer": "https://www.youtube.com/watch?v=McvUAvR4bbg",
-   "still": "https://www.circuitocinemabologna.it/wp-content/uploads/NELLA-GIOIA-E-NEL-DOLORE_D3_ph-Stefania-Casellato_95A3862-p2-2-2.jpg",
-   "fetched_at": "2026-12-15T09:36+01:00",
-   "poster": "https://www.circuitocinemabologna.it/wp-content/uploads/NELLA-GIOIA-E-NEL-DOLORE_D3_ph-Stefania-Casellato_95A3862-p2-2-2.jpg"
-  },
-  "https://www.circuitocinemabologna.it/film/wild-horse-nine": {
-   "cast": "John Malkovich, Sam Rockwell, Steve Buscemi, Mariana Di Girolamo, Ailín Salas, Tom Waits, Parker Posey, Samuel Wayt",
-   "country": "Regno Unito",
-   "duration": 117,
-   "genre": "Commedia",
-   "plot": "Poco prima del golpe cileno del 1973, gli agenti della CIA Chris e Lee vengono inviati da Santiago all'Isola di Pasqua dal loro capo ufficio, MJ. Tra le iconiche statue dell'isola, mentre i due partner di lunga data fanno i conti con i propri torbidi trascorsi e con le cospirazioni in atto, il legame appena nato tra Chris e due studentesse ribelli minaccia di far precipitare la situazione per tutti in quel paradiso remoto.",
-   "trailer": "https://www.youtube.com/watch?v=5Zbl_AakI9c",
-   "still": "https://www.circuitocinemabologna.it/wp-content/uploads/3ggXqsIXgDM7IMntjSfmK4lAvKY-e1791978060366.webp",
-   "fetched_at": "2026-12-14T09:58+01:00",
-   "poster": "https://www.circuitocinemabologna.it/wp-content/uploads/3ggXqsIXgDM7IMntjSfmK4lAvKY-e1791978060366.webp"
-  },
-  "https://www.circuitocinemabologna.it/film/il-caso-marie-claire-v-o": {
-   "cast": "Charlotte Gainsbourg, Cécile De France, Grégory Gadebois, Saul Benchetrit",
-   "country": "Francia",
-   "duration": 102,
-   "genre": "Drammatico",
-   "plot": "Novembre 1972. Al tribunale di Bobigny, un processo fuori dal comune scuote l’intera Francia. Marie-Claire Chevalier, 16 anni, è accusata di aver abortito illegalmente. Al banco dei testimoni, sua madre e tutte le donne che l’hanno aiutata. La loro avvocatessa, Gisèle Halimi, fa una scommessa folle, assurda: chiede loro di non dichiararsi colpevoli. Gisèle farà ciò che non è mai stato fatto prima, accuserà e attaccherà la legge, a rischio di perdere tutto.",
-   "trailer": "https://www.youtube.com/watch?v=vAuHygZ9laE",
-   "still": "https://www.circuitocinemabologna.it/wp-content/uploads/GISELE_AU_NOM_DE_TOUTES_cMarie-Camille-Orlando-e1795685920446.jpeg",
-   "fetched_at": "2026-12-15T09:36+01:00",
-   "poster": "https://www.circuitocinemabologna.it/wp-content/uploads/GISELE_AU_NOM_DE_TOUTES_cMarie-Camille-Orlando-e1795685920446.jpeg"
-  },
-  "https://arlecchino.popupcinema.18tickets.it/film/131058": {
-   "year": 2026,
-   "cast": "Joseph Zada, Mckenna Grace, Ralph Fiennes, Jesse Plemons, Glenn Close, Whitney Peak, Elle Fanning, Kieran Culkin, Maya Hawke,... Trama Ventiquattro anni prima delle vicende di Katniss Everdeen, il giovane Haymitch Abernathy viene scelto come tributo del Distretto 12 per i cinquantesimi Hunger Games, la seconda Edizione della Memoria. Nell’arena dovrà lottare per sopravvivere contro avversari e un sistema spietato. Info 158 min",
-   "plot": "Ventiquattro anni prima delle vicende di Katniss Everdeen, il giovane Haymitch Abernathy viene scelto come tributo del Distretto 12 per i cinquantesimi Hunger Games, la seconda Edizione della Memoria. Nell’arena dovrà lottare per sopravvivere contro avversari e un sistema spietato.",
-   "genre": "Avventura, Fantascienza, Azione",
-   "duration": 158,
-   "trailer": "https://www.youtube.com/watch?v=Nr5M3PhPrEo",
-   "poster": "https://cdn.18tickets.net/ccb/uploads/film/playbill/131058/standard_e3f1f6d5-e7c8-469a-a3c2-308dcf456192.jpg",
-   "fetched_at": "2026-12-16T16:56+01:00",
-   "wd_checked": true
-  },
-  "https://bristol.popupcinema.18tickets.it/film/133434": {
-   "year": 2026,
-   "cast": "Salvatore Ficarra, Valentino Picone, Vittoria Puccini, Anna Foglietta, Giulia Fiume, Enzo Casertano, Pif, Rocco Loschiavo Trama Valentino (Valentino Picone) ha una vita perfettamente organizzata, accanto alla moglie Elena (Anna Foglietta) e a Carolina (Giovanna Rosace), la figlia adolescente di lei. Il suo equilibrio viene però stravolto dall’arrivo di Salvo (Salvo Ficarra), ex marito di Elena e padre di Carolina, un uomo impulsivo, disordinato e imprevedibile. Dopo una lite con la compagna Tania (Giulia Fiume), Salvo chiede ospitalità per una sola notte, ma finisce per stabilirsi in casa, scatenando una serie di equivoci, bugie e situazioni esilaranti. L’arrivo di Francesca (Vittoria Puccini), la sua nuova fiamma, complica ulteriormente la situazione, mettendo a dura prova i già fragili equilibri familiari. Tra convivenze impossibili, amori inattesi e seconde possibilità, i protagonisti scopriranno che la vita, soprattutto in amore, raramente segue i piani prestabiliti. Info 91 min",
-   "plot": "Valentino (Valentino Picone) ha una vita perfettamente organizzata, accanto alla moglie Elena (Anna Foglietta) e a Carolina (Giovanna Rosace), la figlia adolescente di lei. Il suo equilibrio viene però stravolto dall’arrivo di Salvo (Salvo Ficarra), ex marito di Elena e padre di Carolina, un uomo impulsivo, disordinato e imprevedibile. Dopo una lite con la compagna Tania (Giulia Fiume), Salvo chiede ospitalità per una sola notte, ma finisce per stabilirsi in casa, scatenando una serie di equivoci, bugie e situazioni esilaranti. L’arrivo di Francesca (Vittoria Puccini), la sua nuova fiamma, complica ulteriormente la situazione, mettendo a dura prova i già fragili equilibri familiari. Tra convivenze impossibili, amori inattesi e seconde possibilità, i protagonisti scopriranno che la vita, soprattutto in amore, raramente segue i piani prestabiliti.",
-   "genre": "Commedia",
-   "duration": 91,
-   "trailer": "https://www.youtube.com/watch?v=BaevOlsiAjI",
-   "poster": "https://cdn.18tickets.net/ccb/uploads/film/playbill/133434/standard_f7b23267-33b3-4512-bc36-319e7b28d69b.jpg",
-   "fetched_at": "2026-12-16T16:56+01:00",
-   "wd_checked": true,
-   "country": "Italia"
   },
   "https://cinetecadibologna.it/programmazione/proiezione/la-ballata-di-narayama": {
    "country": "Giappone",
@@ -5565,6 +5147,61 @@
    "poster": "https://cdn.18tickets.net/ccb/uploads/film/playbill/117198/standard_5329d09e-f352-4896-a4be-ff2d36a6ce71.jpg",
    "fetched_at": "2026-12-14T09:58+01:00",
    "wd_checked": true
+  },
+  "https://www.circuitocinemabologna.it/film/dune-parte-tre": {
+   "cast": "Timothée Chalamet, Zendaya, Jason Momoa, Florence Pugh, Rebecca Ferguson, Isaach De Bankolé, Charlotte Rampling, Anya Taylor Joy, Robert Pattinson, Javier Bardem, Nakoa Wolf Momoa, Josh Brolin",
+   "country": "Stati Uniti",
+   "duration": 150,
+   "genre": "Fantascienza",
+   "plot": "Quasi due decenni dopo che ha preso il controllo dell’Impero, Paul Atreides ora un Imperatore spietato che deve affrontare le conseguenze del suo regno mentre vecchi alleati fanno ritorno, terrificanti nuove minacce emergono e il tradimento si annida in ogni ombra. Tormentato dalle visioni del crollo dell’Impero e dalla ricomparsa del suo amore perduto da tempo, Paul viene trascinato in una vasta cospirazione, al cui centro si trova Chani e il mistero che la circonda. Mentre la ribellione prende forma e i nemici si avvicinano, Paul dovrà confrontarsi con il vero prezzo del potere e con il destino delle persone che ama di più.",
+   "trailer": "https://www.youtube.com/watch?v=hqO8w77vMpE",
+   "still": "https://www.circuitocinemabologna.it/wp-content/uploads/6b0e13cc027439000dbc6b42High_Res_JPEG-e1796987112968.jpeg",
+   "fetched_at": "2026-12-15T09:36+01:00",
+   "poster": "https://www.circuitocinemabologna.it/wp-content/uploads/6b0e13cc027439000dbc6b42High_Res_JPEG-e1796987112968.jpeg"
+  },
+  "https://www.circuitocinemabologna.it/film/nella-gioia-e-nel-dolore": {
+   "cast": "Vanessa Scalera, Sabrina Ferilli, Luca Argentero, Miguel ángel Silvestre, Mara Venier, Geppi Cucciari, Liliana Bottone, Erik Tonelli, Carmine Recano, Alvise Rigo, Lorenzo Franzin, Marco Aceti, Amanda",
+   "country": "Italia",
+   "duration": 136,
+   "genre": "Drammatico",
+   "plot": "Adriana Parigi è una diva del cinema, celebrata e amata non solo nel pubblico ma anche nel privato. Ha un gruppo di amici con cui ha un rapporto profondo, un matrimonio che nel tempo si è trasformato e un amore nascosto, sfuggente ma passionale, che non ha mai vissuto davvero. Mentre la sua carriera è all’apice e la sua vita emotiva è sempre più intensa, Adriana inizia lentamente a sgretolarsi. Il tempo e la verità si confondono, costringendo sia lei che le persone che le sono accanto a fare i conti con sé stesse. “Nella gioia e nel dolore” è una promessa ma anche una rivoluzione, una corsa contro il tempo, per fermarlo e rendere eterno anche un solo attimo. Perché la vita può stravolgere tutto, ma non può cancellare quello che conta veramente: le persone, i legami, l’amore.",
+   "trailer": "https://www.youtube.com/watch?v=McvUAvR4bbg",
+   "still": "https://www.circuitocinemabologna.it/wp-content/uploads/NELLA-GIOIA-E-NEL-DOLORE_D3_ph-Stefania-Casellato_95A3862-p2-2-2.jpg",
+   "fetched_at": "2026-12-15T09:36+01:00",
+   "poster": "https://www.circuitocinemabologna.it/wp-content/uploads/NELLA-GIOIA-E-NEL-DOLORE_D3_ph-Stefania-Casellato_95A3862-p2-2-2.jpg"
+  },
+  "https://www.circuitocinemabologna.it/film/un-talento-per-il-crimine-a-talent-for-murder": {
+   "cast": "Helen Mirren, Alden Ehrenreich, Olivia Cooke, Juliet Stevenson, James Faulkner, Brid Brennan, Maddalena Vallecchi Williams, Nikolai Selikovsky, Luca Ferrini, Norbert Ortner, Alma Leiberg, Enrico Mutti",
+   "country": "Stati Uniti",
+   "duration": 106,
+   "genre": "Thriller",
+   "plot": "Un misterioso giovane collaboratore di una casa editrice newyorkese viene mandato in Svizzera per convincere la celebre scrittrice Patricia Highsmith a scrivere un ultimo capitolo della saga di Mr. Ripley.",
+   "trailer": "https://www.youtube.com/watch?v=6ESrTTwDrHM",
+   "still": "https://www.circuitocinemabologna.it/wp-content/uploads/10202026_1_173156.webp",
+   "fetched_at": "2026-12-15T09:36+01:00",
+   "poster": "https://www.circuitocinemabologna.it/wp-content/uploads/10202026_1_173156.webp"
+  },
+  "https://www.circuitocinemabologna.it/film/succedera-questa-notte-2": {
+   "cast": "Louis Garrel, Jasmine Trinca, Angela Finocchiaro, Elena Lietti, Antonio De Matteo, Andrea Lattanzi, Hippolyte Girardot, Elisabetta Traversa, Nanni Moretti, Melina åkerman Kvie, Leonardo Callegaro, Pi",
+   "country": "Italia",
+   "duration": 103,
+   "genre": "Commedia",
+   "plot": "Leggendo i racconti di Eshkol Nevo quello che mi ha colpito subito è stata la precisione con cui sono descritte le relazioni e la profondità dei sentimenti. Sono storie che parlano di amori, incontri e abbandoni, ma anche di genitori e figli adulti e di tutti quei legami che ci accompagnano, in modo più o meno silenzioso, per tutta la vita. L’unità di temi e la carica emotiva che da lettore avevo percepito nei racconti mi hanno spinto a immaginare che se ne potesse trarre un film, costruire una trama unitaria. Con le sceneggiatrici Federica Pontremoli e Valia Santella abbiamo iniziato a selezionare i racconti che ci avevano maggiormente colpito. Da alcuni abbiamo preso una relazione, da altri dei personaggi, ma in qualche caso abbiamo tenuto solo un’immagine. Oltre all’intensità dei sentimenti, nei racconti è molto forte il senso del tempo e delle occasioni. Da questo è nata la voglia di raccontare una storia d’amore, ma una storia d’amore in cui una donna e un uomo si incontrano sempre nel momento sbagliato. A guidare i personaggi c’è il desiderio di una nuova occasione, c’è la volontà di credere nel fatto che la vita ci offra sempre un’altra possibilità, che ci sia sempre un tempo in cui le cose possano ancora accadere. Che arrivi sempre il momento in cui succederà.",
+   "trailer": "https://www.youtube.com/watch?v=f4z6pq2tCjM",
+   "still": "https://www.circuitocinemabologna.it/wp-content/uploads/8_SQN1_86531-e1796908100641.jpg",
+   "fetched_at": "2026-12-16T06:00+01:00",
+   "poster": "https://www.circuitocinemabologna.it/wp-content/uploads/8_SQN1_86531-e1796908100641.jpg"
+  },
+  "https://arlecchino.popupcinema.18tickets.it/film/134392": {
+   "year": 2026,
+   "cast": "Jordan Firstman, Reggie Absolom, Cara Delevingne, Diego Calva, Kirby Howell Baptiste, Colleen Camp, Vicki Pepperdine, Nigil W... Trama Diretto da Jordan Firstman Info 126 min",
+   "plot": "Diretto da Jordan Firstman",
+   "genre": "Commedia, Dramma",
+   "duration": 126,
+   "poster": "https://cdn.18tickets.net/ccb/uploads/film/playbill/134392/standard_2b4daf6f-6cef-4ade-b5ea-41be3601711c.jpg",
+   "fetched_at": "2026-12-17T00:25+01:00",
+   "wd_checked": true,
+   "country": "Stati Uniti d'America"
   },
   "https://cinetecadibologna.it/programmazione/proiezione/monty-python-il-senso-della-vita": {
    "country": "GB",
@@ -5626,6 +5263,39 @@
    "wd_checked": true,
    "country": "Stati Uniti d'America"
   },
+  "https://medica.popupcinema.18tickets.it/film/117165": {
+   "year": 2026,
+   "cast": "Robert Downey Jr., Chris Evans, Chris Hemsworth, Pedro Pascal, Paul Rudd, Anthony Mackie, Florence Pugh, Vanessa Kirby, Ebon ... Trama Gli universi si scontrano e la Saga del Multiverso inizia il suo capitolo finale. Gli amati eroi di tre universi distinti si troveranno su una rotta di collisione mortale e dovranno affrontare una minaccia esistenziale diversa da qualsiasi altra abbiano mai incontrato. Info 165 min",
+   "plot": "Gli universi si scontrano e la Saga del Multiverso inizia il suo capitolo finale. Gli amati eroi di tre universi distinti si troveranno su una rotta di collisione mortale e dovranno affrontare una minaccia esistenziale diversa da qualsiasi altra abbiano mai incontrato.",
+   "genre": "Avventura, Fantascienza, Azione",
+   "duration": 165,
+   "trailer": "https://www.youtube.com/watch?v=v5jz9Nmp7U0",
+   "poster": "https://cdn.18tickets.net/ccb/uploads/film/playbill/117165/standard_42fcade6-7ec7-4729-9584-5284df4bbd7f.jpg",
+   "fetched_at": "2026-12-14T09:58+01:00",
+   "wd_checked": true
+  },
+  "https://bristol.popupcinema.18tickets.it/film/141024": {
+   "year": 2026,
+   "cast": "Johnny Depp, Rupert Grint, Daisy Ridley, Ian Mc Kellen, Andrea Riseborough, Sam Claflin, Tramell Tillman, Arthur Conti, Ellie... Trama Un anziano avaro intraprende un viaggio soprannaturale dopo che le visite del fantasma del suo ex socio in affari e degli Spiriti del Natale passato, presente e ancora da venire lo costringono a confrontarsi con il suo passato e a lottare per una seconda possibilità di felicità. Info 118 min",
+   "plot": "Un anziano avaro intraprende un viaggio soprannaturale dopo che le visite del fantasma del suo ex socio in affari e degli Spiriti del Natale passato, presente e ancora da venire lo costringono a confrontarsi con il suo passato e a lottare per una seconda possibilità di felicità.",
+   "genre": "Commedia, Fantasy",
+   "duration": 118,
+   "trailer": "https://www.youtube.com/watch?v=FATCofGu-6k",
+   "poster": "https://cdn.18tickets.net/ccb/uploads/film/playbill/141024/standard_066783da-e2a0-4e7e-ab5c-05ef609c016f.jpg",
+   "fetched_at": "2026-12-16T16:56+01:00",
+   "wd_checked": true
+  },
+  "https://www.circuitocinemabologna.it/film/e-andata-cosi-2": {
+   "cast": "Michele Riondino, Valerio Mastandrea, Valentina Lodovini, Leonardo Lidi, Alma Giardina, Pier Luigi Pasino, Michelangelo Dalisi, Andréa Furet, Marco Fiore, Emanuele Maria Di Stefano",
+   "country": "Italia",
+   "duration": 120,
+   "genre": "Commedia",
+   "plot": "Cecilia si trova costretta suo malgrado a convivere in un casolare sperduto in campagna con i tre uomini più importanti della sua vita. Tra assistenti sociali, gatti scappati, uno strozzino che l’aspetta sotto casa e ‘spettri’ che si aggirano, inspiegabilmente Cecilia ritrova tutto quello che le sembrava perduto. La leggerezza di poter dire ‘È andata così’.",
+   "trailer": "https://www.youtube.com/watch?v=d7DgZoV4HKw",
+   "still": "https://www.circuitocinemabologna.it/wp-content/uploads/232609_ppl-e1795534439393.jpg",
+   "fetched_at": "2026-12-16T16:56+01:00",
+   "poster": "https://www.circuitocinemabologna.it/wp-content/uploads/232609_ppl-e1795534439393.jpg"
+  },
   "https://cinetecadibologna.it/programmazione/proiezione/le-avventure-di-bianca-e-bernie": {
    "country": "USA",
    "year": 1977,
@@ -5633,6 +5303,39 @@
    "plot": "L’intrepida coppia di topini composta dalla vezzosa Bianca e dal timido Bernie, entrambi agenti del della Società di salvataggio che ha sede nei sotterranei dell’Onu, viene mandata in aiuto dell’orfanella Penny, prigioniera nella palude del Diavolo. Ventitreesimo lungometraggio Disney, ispirato ai libri di Margery Sharp, è un mix perfetto di avventura e comicità, con tanti bei comprimari (dalla cattiva Madame Medusa all’albatros Orville) e due protagonisti irresistibili, che torneranno in Bianca e Bernie nella terra dei canguri (1990). Animazione. Dai 6 anni in su",
    "still": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/11/bianca-e-bernie-1200x630.webp",
    "fetched_at": "2026-12-18T17:46+01:00"
+  },
+  "https://www.circuitocinemabologna.it/film/i-swear-e-piu-forte-di-me": {
+   "cast": "Robert Aramayo, Maxine Peake, Peter Mullan, Shirley Henderson, Scott Ellis Watson, David Carlyle, Francesco Piacentini Smith, Somerled Campbell",
+   "country": "Regno Unito",
+   "duration": 121,
+   "genre": "Biografico",
+   "plot": "Tratto dalla vita straordinaria del noto attivista per la sindrome di Tourette John Davidson, il suo percorso da adolescente incompreso, nella Gran Bretagna degli anni Ottanta fino a diventare oggi, un importante portavoce per la conoscenza e l’accettazione della sindrome di Tourette. Diagnosticato all’età di 15 anni, John affronta, contro ogni previsione, un’adolescenza difficile e il passaggio all’età adulta, trovando in sé stesso e nella gentilezza degli altri, l’ispirazione che lo porterà a scoprire il suo vero scopo nella vita.",
+   "trailer": "https://www.youtube.com/watch?v=-6FO0xApovs",
+   "still": "https://www.circuitocinemabologna.it/wp-content/uploads/IS_1078-e1796313221914.jpg",
+   "fetched_at": "2026-12-15T09:36+01:00",
+   "poster": "https://www.circuitocinemabologna.it/wp-content/uploads/IS_1078-e1796313221914.jpg"
+  },
+  "https://www.circuitocinemabologna.it/film/wild-horse-nine": {
+   "cast": "John Malkovich, Sam Rockwell, Steve Buscemi, Mariana Di Girolamo, Ailín Salas, Tom Waits, Parker Posey, Samuel Wayt",
+   "country": "Regno Unito",
+   "duration": 117,
+   "genre": "Commedia",
+   "plot": "Poco prima del golpe cileno del 1973, gli agenti della CIA Chris e Lee vengono inviati da Santiago all'Isola di Pasqua dal loro capo ufficio, MJ. Tra le iconiche statue dell'isola, mentre i due partner di lunga data fanno i conti con i propri torbidi trascorsi e con le cospirazioni in atto, il legame appena nato tra Chris e due studentesse ribelli minaccia di far precipitare la situazione per tutti in quel paradiso remoto.",
+   "trailer": "https://www.youtube.com/watch?v=5Zbl_AakI9c",
+   "still": "https://www.circuitocinemabologna.it/wp-content/uploads/3ggXqsIXgDM7IMntjSfmK4lAvKY-e1791978060366.webp",
+   "fetched_at": "2026-12-14T09:58+01:00",
+   "poster": "https://www.circuitocinemabologna.it/wp-content/uploads/3ggXqsIXgDM7IMntjSfmK4lAvKY-e1791978060366.webp"
+  },
+  "https://www.circuitocinemabologna.it/film/il-caso-marie-claire-v-o": {
+   "cast": "Charlotte Gainsbourg, Cécile De France, Grégory Gadebois, Saul Benchetrit",
+   "country": "Francia",
+   "duration": 102,
+   "genre": "Drammatico",
+   "plot": "Novembre 1972. Al tribunale di Bobigny, un processo fuori dal comune scuote l’intera Francia. Marie-Claire Chevalier, 16 anni, è accusata di aver abortito illegalmente. Al banco dei testimoni, sua madre e tutte le donne che l’hanno aiutata. La loro avvocatessa, Gisèle Halimi, fa una scommessa folle, assurda: chiede loro di non dichiararsi colpevoli. Gisèle farà ciò che non è mai stato fatto prima, accuserà e attaccherà la legge, a rischio di perdere tutto.",
+   "trailer": "https://www.youtube.com/watch?v=vAuHygZ9laE",
+   "still": "https://www.circuitocinemabologna.it/wp-content/uploads/GISELE_AU_NOM_DE_TOUTES_cMarie-Camille-Orlando-e1795685920446.jpeg",
+   "fetched_at": "2026-12-15T09:36+01:00",
+   "poster": "https://www.circuitocinemabologna.it/wp-content/uploads/GISELE_AU_NOM_DE_TOUTES_cMarie-Camille-Orlando-e1795685920446.jpeg"
   },
   "https://cinetecadibologna.it/programmazione/proiezione/nostalghia": {
    "country": "Italia, URSS",
@@ -5654,6 +5357,18 @@
    "wd_checked": true,
    "country": "Stati Uniti d'America, Regno Unito"
   },
+  "https://bristol.popupcinema.18tickets.it/film/133434": {
+   "year": 2026,
+   "cast": "Salvatore Ficarra, Valentino Picone, Vittoria Puccini, Anna Foglietta, Giulia Fiume, Enzo Casertano, Pif, Rocco Loschiavo Trama Valentino (Valentino Picone) ha una vita perfettamente organizzata, accanto alla moglie Elena (Anna Foglietta) e a Carolina (Giovanna Rosace), la figlia adolescente di lei. Il suo equilibrio viene però stravolto dall’arrivo di Salvo (Salvo Ficarra), ex marito di Elena e padre di Carolina, un uomo impulsivo, disordinato e imprevedibile. Dopo una lite con la compagna Tania (Giulia Fiume), Salvo chiede ospitalità per una sola notte, ma finisce per stabilirsi in casa, scatenando una serie di equivoci, bugie e situazioni esilaranti. L’arrivo di Francesca (Vittoria Puccini), la sua nuova fiamma, complica ulteriormente la situazione, mettendo a dura prova i già fragili equilibri familiari. Tra convivenze impossibili, amori inattesi e seconde possibilità, i protagonisti scopriranno che la vita, soprattutto in amore, raramente segue i piani prestabiliti. Info 91 min",
+   "plot": "Valentino (Valentino Picone) ha una vita perfettamente organizzata, accanto alla moglie Elena (Anna Foglietta) e a Carolina (Giovanna Rosace), la figlia adolescente di lei. Il suo equilibrio viene però stravolto dall’arrivo di Salvo (Salvo Ficarra), ex marito di Elena e padre di Carolina, un uomo impulsivo, disordinato e imprevedibile. Dopo una lite con la compagna Tania (Giulia Fiume), Salvo chiede ospitalità per una sola notte, ma finisce per stabilirsi in casa, scatenando una serie di equivoci, bugie e situazioni esilaranti. L’arrivo di Francesca (Vittoria Puccini), la sua nuova fiamma, complica ulteriormente la situazione, mettendo a dura prova i già fragili equilibri familiari. Tra convivenze impossibili, amori inattesi e seconde possibilità, i protagonisti scopriranno che la vita, soprattutto in amore, raramente segue i piani prestabiliti.",
+   "genre": "Commedia",
+   "duration": 91,
+   "trailer": "https://www.youtube.com/watch?v=BaevOlsiAjI",
+   "poster": "https://cdn.18tickets.net/ccb/uploads/film/playbill/133434/standard_f7b23267-33b3-4512-bc36-319e7b28d69b.jpg",
+   "fetched_at": "2026-12-16T16:56+01:00",
+   "wd_checked": true,
+   "country": "Italia"
+  },
   "https://cinetecadibologna.it/programmazione/proiezione/aprile-il-grido-dangoscia-delluccello-predatore-20-tagli-di-aprile": {
    "country": "Italia",
    "year": 1998,
@@ -5672,6 +5387,18 @@
    "trailer": "https://www.youtube.com/watch?v=JfIUk1GP5p8",
    "still": "https://www.cinemateatrogalliera.it/wp-content/uploads/2026/10/REEL-NEW-22.10-4.png",
    "fetched_at": "2026-12-16T16:56+01:00"
+  },
+  "https://jolly.popupcinema.18tickets.it/film/138946": {
+   "year": 2026,
+   "cast": "Timothée Chalamet, Zendaya, Jason Momoa, Florence Pugh, Rebecca Ferguson, Isaach De Bankolé, Charlotte Rampling, Anya Taylor ... Trama Paul Atreides è diventato Imperatore dell’universo. Ma il suo dominio è minacciato dai numerosi nemici e pur avendo previsto questo futuro, Paul lo considera il meno distruttivo possibile per l’umanità. Sposato con la principessa Irulan ma innamorato di Chani, Paul non riesce ad avere figli a causa di un complotto delle Bene Gesserit. Intanto queste, insieme alla Gilda Spaziale e ai Tleilaxu, tramano per eliminarlo. Info 140 min",
+   "plot": "Paul Atreides è diventato Imperatore dell’universo. Ma il suo dominio è minacciato dai numerosi nemici e pur avendo previsto questo futuro, Paul lo considera il meno distruttivo possibile per l’umanità. Sposato con la principessa Irulan ma innamorato di Chani, Paul non riesce ad avere figli a causa di un complotto delle Bene Gesserit. Intanto queste, insieme alla Gilda Spaziale e ai Tleilaxu, tramano per eliminarlo.",
+   "genre": "Avventura, Fantascienza",
+   "duration": 140,
+   "trailer": "https://www.youtube.com/watch?v=hqO8w77vMpE",
+   "poster": "https://cdn.18tickets.net/ccb/uploads/film/playbill/138946/standard_1adec7c2-0121-4acf-accc-3db64f5201ad.jpg",
+   "fetched_at": "2026-12-18T00:36+01:00",
+   "wd_checked": true,
+   "country": "Canada, Ungheria, Stati Uniti d'America"
   },
   "https://www.circuitocinemabologna.it/film/i-swear-e-piu-forte-di-me-v-o": {
    "cast": "Robert Aramayo, Maxine Peake, Peter Mullan, Shirley Henderson, Scott Ellis Watson, David Carlyle, Francesco Piacentini Smith, Somerled Campbell",
@@ -5878,6 +5605,17 @@
    "plot": "Opera seconda di Tarkovskij e capolavoro del cinema sovietico, dedicata alla vita del grande pittore di icone vissuto tra Trecento e Quattrocento. Attraverso un mosaico di episodi, il film segue il cammino dell’artista tra invasioni, violenze, carestie e conflitti religiosi, interrogandosi sul rapporto tra creazione e storia, fede e responsabilità. “Una visione dell’arte come dono inspiegabile e scommessa con il destino che contrasta con l’indole razionale dell’uomo e con la sua incapacità di accettarsi. Andrej Rublëv è l’artista della modernità, colui che traghetta la pittura dal formalismo bizantino a un’umanizzazione vicina a quella degli artisti rinascimentali” (Serafino Murri). La sceneggiatura è firmata dal regista con Andrej Končalovskij.",
    "still": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2021/09/Andrej-Rublev.jpg",
    "fetched_at": "2026-12-14T09:58+01:00"
+  },
+  "https://arlecchino.popupcinema.18tickets.it/film/131058": {
+   "year": 2026,
+   "cast": "Joseph Zada, Mckenna Grace, Ralph Fiennes, Jesse Plemons, Glenn Close, Whitney Peak, Elle Fanning, Kieran Culkin, Maya Hawke,... Trama Ventiquattro anni prima delle vicende di Katniss Everdeen, il giovane Haymitch Abernathy viene scelto come tributo del Distretto 12 per i cinquantesimi Hunger Games, la seconda Edizione della Memoria. Nell’arena dovrà lottare per sopravvivere contro avversari e un sistema spietato. Info 158 min",
+   "plot": "Ventiquattro anni prima delle vicende di Katniss Everdeen, il giovane Haymitch Abernathy viene scelto come tributo del Distretto 12 per i cinquantesimi Hunger Games, la seconda Edizione della Memoria. Nell’arena dovrà lottare per sopravvivere contro avversari e un sistema spietato.",
+   "genre": "Avventura, Fantascienza, Azione",
+   "duration": 158,
+   "trailer": "https://www.youtube.com/watch?v=Nr5M3PhPrEo",
+   "poster": "https://cdn.18tickets.net/ccb/uploads/film/playbill/131058/standard_e3f1f6d5-e7c8-469a-a3c2-308dcf456192.jpg",
+   "fetched_at": "2026-12-16T16:56+01:00",
+   "wd_checked": true
   },
   "https://medica.popupcinema.18tickets.it/film/6591": {
    "year": 2017,
