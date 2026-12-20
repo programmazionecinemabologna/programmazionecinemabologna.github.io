@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T00:01+01:00",
+ "generated_at": "2026-12-20T02:52+01:00",
  "sources": {
   "ccb": {
    "ok": true,
@@ -15,7 +15,7 @@
   },
   "galliera": {
    "ok": true,
-   "count": 11
+   "count": 10
   }
  },
  "cinemas": [
@@ -4590,22 +4590,6 @@
   {
    "cinema": "galliera",
    "sala": null,
-   "title": "Dio ci guarda colpo di fulmine sab 19/12 ore 18:30 dom 20/12 ore 16:00 ultima proiezione un film nel film | un padre un",
-   "director": null,
-   "start": "2026-12-31T21:30+01:00",
-   "vos": true,
-   "tags": [
-    "Prima visione",
-    "Ultima proiezione"
-   ],
-   "buy": "https://linktr.ee/Galliera_Prenotazioni",
-   "info": "https://www.cinemateatrogalliera.it/agenda-spettacoli-2026/",
-   "image": null,
-   "film": "https://www.cinemateatrogalliera.it/agenda-spettacoli-2026"
-  },
-  {
-   "cinema": "galliera",
-   "sala": null,
    "title": "Ho perso la testa per un cervello",
    "director": "Carl Reiner",
    "start": "2026-12-31T22:00+01:00",
@@ -4615,19 +4599,6 @@
    "info": "https://www.cinemateatrogalliera.it/ho-perso-la-testa/",
    "image": null,
    "film": "https://www.cinemateatrogalliera.it/ho-perso-la-testa"
-  },
-  {
-   "cinema": "galliera",
-   "sala": null,
-   "title": "apertura sala",
-   "director": null,
-   "start": "2026-12-31T22:00+01:00",
-   "vos": false,
-   "tags": [],
-   "buy": "https://linktr.ee/Galliera_Prenotazioni",
-   "info": "https://www.cinemateatrogalliera.it/agenda-spettacoli-2026/",
-   "image": null,
-   "film": "https://www.cinemateatrogalliera.it/agenda-spettacoli-2026"
   },
   {
    "cinema": "odeon",
@@ -4674,6 +4645,22 @@
    "film": "https://www.cinemateatrogalliera.it/mad-max-fury-road-black-chrome-edition"
   },
   {
+   "cinema": "galliera",
+   "sala": null,
+   "title": "filmino, brindisino & dolcino DIO CI GUARDA ULTIMA PROIEZIONE DOM 20/12 ORE 16:00 UN FILM NEL FILM",
+   "director": null,
+   "start": "2027-01-21T21:30+01:00",
+   "vos": true,
+   "tags": [
+    "Prima visione",
+    "Ultima proiezione"
+   ],
+   "buy": "https://linktr.ee/Galliera_Prenotazioni",
+   "info": "https://www.cinemateatrogalliera.it/agenda-spettacoli-2026/",
+   "image": null,
+   "film": "https://www.cinemateatrogalliera.it/agenda-spettacoli-2026"
+  },
+  {
    "cinema": "odeon",
    "sala": "Sala B",
    "title": "Taddeo l’esploratore e la lampada magica",
@@ -4707,8 +4694,8 @@
    "year": 2026,
    "duration": 150,
    "plot": "Conclusione mozzafiato dell’epica trilogia costruita da Denis Villeneuve intorno all’universo creato da Frank Herbert. Tratto dal secondo volume della saga, Dune – Parte Tre è ambientato quasi due decenni dopo che Paul Atreides ha preso il controllo dell’Impero. Mentre terrificanti nuove minacce emergono e il tradimento si annida in ogni ombra, Paul dovrà confrontarsi con il vero prezzo del potere e con i suoi effetti sul destino delle persone che ama. “Come artista, sento di essere riuscito a fare qualcosa che non ero riuscito a realizzare nei primi due film. C’è tensione, c’è un forte percorso emotivo di cui sono davvero soddisfatto. Da regista, sono contento di aver costruito questa progressione” (Denis Villeneuve).",
-   "still": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/11/DUN3-T1-0050rv320copy-1200x630.webp",
-   "fetched_at": "2026-12-13T01:00+01:00"
+   "still": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/11/Dune-Parte-Tre-1200x630.jpg",
+   "fetched_at": "2026-12-20T02:52+01:00"
   },
   "https://cinetecadibologna.it/programmazione/proiezione/intrigo-internazionale": {
    "country": "USA",
@@ -5151,7 +5138,7 @@
    "duration": 63,
    "plot": "Il documentario girato da Tarkovskij e Tonino Guerra durante i sopralluoghi per Nostalghia . “Viaggio come reperage di ambienti, fra luoghi del sud e del centro Italia, ma anche come ricerca interiore di entrambi gli artisti. Viaggio come ricerca per un film da fare, dunque, e ricerca di un sentimento forte, la nostalghia , ma nascosto in profondità. Tempo di viaggio sta tra l’esperienza di lavoro e il documentario lirico; fra l’approccio graduale a un progetto ancor vago e la sintesi raggiunta” (Tullio Masoni, Paolo Vecchi). Per gentile concessione di Rai Teche",
    "still": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2021/09/mediacritica_tempo_di_viaggio-650x250-1.jpg",
-   "fetched_at": "2026-12-13T01:00+01:00"
+   "fetched_at": "2026-12-20T02:52+01:00"
   },
   "https://cinetecadibologna.it/programmazione/proiezione/le-signorine-di-wilko": {
    "country": "Polonia",
@@ -5159,7 +5146,7 @@
    "duration": 118,
    "plot": "Nel film più cechoviano di Wajda, Wiktor, veterano ormai disilluso, torna nella casa di campagna dove trascorreva le vacanze da giovane, accanto all’abitazione di cinque sorelle che aveva corteggiato prima di partire per il fronte durante la Prima guerra mondiale. Ritrovandole, si confronta con il tempo trascorso e con i segni che ha lasciato sulle loro vite. “Una delle commedie più sagge e civili viste da molto tempo. [...] Lascia nello spettatore una sensazione di rinnovata vitalità, quasi di rinascita. Sono queste le meraviglie dell’arte” (Vincent Canby).",
    "still": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/11/PREF_Panny_z_wilka_11_gallery_1-1200x630.jpg",
-   "fetched_at": "2026-12-13T01:00+01:00"
+   "fetched_at": "2026-12-20T02:52+01:00"
   },
   "https://arlecchino.popupcinema.18tickets.it/film/117199": {
    "year": 2026,
@@ -5179,7 +5166,7 @@
    "duration": 127,
    "plot": "Vent’anni dopo aver raccontato la storia di una fuga dalla provincia nei Vitelloni , Fellini ritorna in quel piccolo mondo, ricostruendo gli ambienti della sua adolescenza a Cinecittà e a Ostia. Un piccolo borgo sul mare di Romagna negli anni Trenta, sotto la cappa del fascismo rievocato nella sua brutalità e soprattutto nei suoi riti ridicoli. Protagonista è un’umanità sanguigna che l’autore caratterizza con ironia affettuosa e caustica. La vitalità delle figure che popolano il film cela una sotterranea, profonda malinconia. Oscar per il miglior film straniero. Precede, presentazione del volume fotografico Gente del Santerno. Ritratti in valle (Dario Cimonelli Editore/Fondazione Cassa di Risparmio di Imola 2026). Con l’autore Francesco Guidicini , saranno presenti Giuseppe Savini e Michele Smargiassi . In collaborazione con Coop. Sociale IL SORRISO. Comunità terapeutica Residenziale per il recupero di soggetti affetti da patologie di dipendenza da sostanze stupefacenti e alcol.",
    "still": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2020/01/amarcord-sito-gradisca-1200x630.jpg",
-   "fetched_at": "2026-12-13T01:00+01:00"
+   "fetched_at": "2026-12-20T02:52+01:00"
   },
   "https://arlecchino.popupcinema.18tickets.it/film/140991": {
    "year": 2026,
@@ -5197,7 +5184,7 @@
    "duration": 119,
    "plot": "“Nasce il cinema moderno: in due ore Welles stravolge struttura narrativa, tempi del racconto, tecniche di ripresa e montaggio. Come un Dio bambino che su una slitta scivola sulla propria creazione: grande come il mondo, piccola come una sfera di cristallo. Un capolavoro di sprezzatura, opera di un genio del Rinascimento nato per errore nel Wisconsin. La cinepresa è il giocattolo supremo e il vero protagonista, demiurgo mosso da un’ambizione smisurata (e consapevole del proprio scacco): raccontare la vita di un uomo. Un uomo americano”. (Altiero Scicchitano)",
    "still": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2023/11/PREF_Quarto_potere_01-1200x630.jpg",
-   "fetched_at": "2026-12-13T01:00+01:00"
+   "fetched_at": "2026-12-20T02:52+01:00"
   },
   "https://cinetecadibologna.it/programmazione/proiezione/varda-by-agnes": {
    "country": "Francia",
