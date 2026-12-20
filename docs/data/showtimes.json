@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-20T02:52+01:00",
+ "generated_at": "2026-12-20T11:45+01:00",
  "sources": {
   "ccb": {
    "ok": true,
-   "count": 114
+   "count": 110
   },
   "cineteca": {
    "ok": true,
@@ -130,21 +130,6 @@
  ],
  "shows": [
   {
-   "cinema": "odeon",
-   "sala": "Sala A",
-   "title": "Il caso Marie-Claire",
-   "director": "Lauriane Escaffre, Yvonnick Muller",
-   "start": "2026-12-20T10:00+01:00",
-   "vos": true,
-   "tags": [
-    "Matinée"
-   ],
-   "buy": "https://odeon.ccb.18tickets.it/film/il-caso-marie-claire_2026/877281#sala",
-   "info": "https://www.circuitocinemabologna.it/film/il-caso-marie-claire/",
-   "image": "https://www.circuitocinemabologna.it/wp-content/uploads/xb7igapDDvX8Wbz8shOlLIC8nJF-e1796656027496.webp",
-   "film": "https://www.circuitocinemabologna.it/film/il-caso-marie-claire"
-  },
-  {
    "cinema": "lumiere",
    "sala": "Sala Mastroianni",
    "title": "Dune – Parte tre",
@@ -156,7 +141,7 @@
     "Proiezione in pellicola"
    ],
    "ita": false,
-   "buy": "https://lumiere.cinetecabologna.18tickets.it/film/111851",
+   "buy": null,
    "info": "https://cinetecadibologna.it/programmazione/proiezione/dune-parte-tre/?repeat=24081",
    "image": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/11/Dune-Parte-Tre.jpg",
    "film": "https://cinetecadibologna.it/programmazione/proiezione/dune-parte-tre"
@@ -172,26 +157,10 @@
     "Domenica Matinée | Best of Modernissimo"
    ],
    "ita": false,
-   "buy": "https://modernissimo.cinetecabologna.18tickets.it/film/11092",
+   "buy": null,
    "info": "https://cinetecadibologna.it/programmazione/proiezione/intrigo-internazionale/?repeat=23782",
    "image": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2022/09/intrigo3.jpg",
    "film": "https://cinetecadibologna.it/programmazione/proiezione/intrigo-internazionale"
-  },
-  {
-   "cinema": "odeon",
-   "sala": "Sala B",
-   "title": "Wildwood - I segreti del bosco proibito",
-   "director": "Travis Knight",
-   "start": "2026-12-20T10:30+01:00",
-   "vos": false,
-   "tags": [
-    "CCBimb*",
-    "Rassegna"
-   ],
-   "buy": "https://odeon.ccb.18tickets.it/film/wildwood-i-segreti-del-bosco-proibito_2026/828007#sala",
-   "info": "https://www.circuitocinemabologna.it/film/wildwood-i-segreti-del-bosco-proibito/",
-   "image": "https://www.circuitocinemabologna.it/wp-content/uploads/78R00KAKlasWHJOUnKynItIQvuD.webp",
-   "film": "https://www.circuitocinemabologna.it/film/wildwood-i-segreti-del-bosco-proibito"
   },
   {
    "cinema": "lumiere",
@@ -208,36 +177,6 @@
    "info": "https://cinetecadibologna.it/programmazione/proiezione/un-talento-per-il-crimine/?repeat=24145",
    "image": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/12/Un-talento-per-il-crimine.jpg",
    "film": "https://cinetecadibologna.it/programmazione/proiezione/un-talento-per-il-crimine"
-  },
-  {
-   "cinema": "odeon",
-   "sala": "Sala D",
-   "title": "Festa in casa Muppet",
-   "director": "Brian Henson",
-   "start": "2026-12-20T11:00+01:00",
-   "vos": true,
-   "tags": [
-    "Matinée"
-   ],
-   "buy": "https://odeon.ccb.18tickets.it/film/festa-in-casa-muppet-the-muppet-christmas-_1993/884776#sala",
-   "info": "https://www.circuitocinemabologna.it/film/__trashed-2/",
-   "image": "https://www.circuitocinemabologna.it/wp-content/uploads/2WWs8PqWcx34CsvqvVVQahdvUw8-e1796995878323.webp",
-   "film": "https://www.circuitocinemabologna.it/film/__trashed-2"
-  },
-  {
-   "cinema": "odeon",
-   "sala": "Sala C",
-   "title": "Festa in casa Muppet",
-   "director": "Brian Henson",
-   "start": "2026-12-20T11:00+01:00",
-   "vos": true,
-   "tags": [
-    "Matinée"
-   ],
-   "buy": "https://odeon.ccb.18tickets.it/film/festa-in-casa-muppet-the-muppet-christmas-_1993/880615#sala",
-   "info": "https://www.circuitocinemabologna.it/film/__trashed-2/",
-   "image": "https://www.circuitocinemabologna.it/wp-content/uploads/2WWs8PqWcx34CsvqvVVQahdvUw8-e1796995878323.webp",
-   "film": "https://www.circuitocinemabologna.it/film/__trashed-2"
   },
   {
    "cinema": "arlecchino",
@@ -4678,17 +4617,6 @@
   }
  ],
  "films": {
-  "https://www.circuitocinemabologna.it/film/il-caso-marie-claire": {
-   "cast": "Charlotte Gainsbourg, Cécile De France, Grégory Gadebois, Saul Benchetrit",
-   "country": "Francia",
-   "duration": 102,
-   "genre": "Drammatico",
-   "plot": "Novembre 1972. Al tribunale di Bobigny, un processo fuori dal comune scuote l’intera Francia. Marie-Claire Chevalier, 16 anni, è accusata di aver abortito illegalmente. Al banco dei testimoni, sua madre e tutte le donne che l’hanno aiutata. La loro avvocatessa, Gisèle Halimi, fa una scommessa folle, assurda: chiede loro di non dichiararsi colpevoli. Gisèle farà ciò che non è mai stato fatto prima, accuserà e attaccherà la legge, a rischio di perdere tutto.",
-   "trailer": "https://www.youtube.com/watch?v=vAuHygZ9laE",
-   "still": "https://www.circuitocinemabologna.it/wp-content/uploads/xb7igapDDvX8Wbz8shOlLIC8nJF-e1796656027496.webp",
-   "fetched_at": "2026-12-15T09:36+01:00",
-   "poster": "https://www.circuitocinemabologna.it/wp-content/uploads/xb7igapDDvX8Wbz8shOlLIC8nJF-e1796656027496.webp"
-  },
   "https://cinetecadibologna.it/programmazione/proiezione/dune-parte-tre": {
    "country": "USA, Canada",
    "year": 2026,
@@ -4705,17 +4633,6 @@
    "still": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2022/09/intrigo3.jpg",
    "fetched_at": "2026-12-18T17:46+01:00"
   },
-  "https://www.circuitocinemabologna.it/film/wildwood-i-segreti-del-bosco-proibito": {
-   "cast": "Peyton Elizabeth Lee, Jacob Tremblay, Carey Mulligan, Mahershala Ali, Arthur Knight, Angela Bassett, Awkwafina, Jake Johnson, Charlie Day, Amandla Stenberg, Tantoo Cardinal, Tom Waits",
-   "country": "Stati Uniti",
-   "duration": 132,
-   "genre": "Animazione",
-   "plot": "Prue è una ragazza di tredici anni, intelligente e determinata. La sua vita a Portland viene sconvolta quando una sinistra nube di corvi rapisce il fratellino Mac e lo trascina oltre i confini della città. Il piccolo è prigioniero nel cuore dell’Impenetrabile Bosco Proibito, un luogo misterioso e cupo da cui, secondo la leggenda, nessuno è mai tornato. Prue, però, non è disposta ad arrendersi e decide di affrontare l’ignoto per salvarlo. Insieme al compagno di classe Curtis, attraversa il confine segreto ed entra in un universo nascosto, ricco di magia. Qui incontra animali parlanti, banditi ed enigmatiche fazioni in lotta. Quella che inizia come una missione di salvataggio si trasforma presto in un viaggio di coraggio e scoperte inattese. A ogni passo, l’ombra degli alberi millenari metterà alla prova il loro legame e li costringerà ad affrontare paure profonde. Solo così potranno riportare a casa Mac e proteggere un mondo fragile sull’orlo del baratro.",
-   "trailer": "https://www.youtube.com/watch?v=w4co1EFBeQQ",
-   "still": "https://www.circuitocinemabologna.it/wp-content/uploads/78R00KAKlasWHJOUnKynItIQvuD.webp",
-   "fetched_at": "2026-12-14T09:58+01:00",
-   "poster": "https://www.circuitocinemabologna.it/wp-content/uploads/78R00KAKlasWHJOUnKynItIQvuD.webp"
-  },
   "https://cinetecadibologna.it/programmazione/proiezione/un-talento-per-il-crimine": {
    "country": "GB, Italia",
    "year": 2026,
@@ -4725,16 +4642,6 @@
    "trailer": "https://www.youtube.com/watch?v=ZNHny9QvydQ",
    "still": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/12/Un-talento-per-il-crimine-1200x630.jpg",
    "fetched_at": "2026-12-16T06:00+01:00"
-  },
-  "https://www.circuitocinemabologna.it/film/__trashed-2": {
-   "cast": "Michael Caine, Dave Goelz, Steve Whitmire, Jerry Nelson, Frank Oz, David Rudman, Don Austen, Jessica Fox, Robert Tygner, Steven Mackintosh, Meredith Braun, Robin Weaver",
-   "country": "Stati Uniti",
-   "duration": 97,
-   "genre": "Commedia",
-   "plot": "Ebenezer Scrooge è un vecchio avaro, attaccato morbosamente al denaro. Per lui si prepara un Natale diverso dal solito, infatti nella magica notte gli appaiono tre spiriti: quello del passato, del presente e del futuro. Lungo il suo cammino incontra il povero, semplice ed umile Bob Cratchit (Kermit La Rana) e la sua famiglia, incluso Tiny Tim che insegna a Scrooge il vero significato del Natale.",
-   "still": "https://www.circuitocinemabologna.it/wp-content/uploads/2WWs8PqWcx34CsvqvVVQahdvUw8-e1796995878323.webp",
-   "fetched_at": "2026-12-15T09:36+01:00",
-   "poster": "https://www.circuitocinemabologna.it/wp-content/uploads/2WWs8PqWcx34CsvqvVVQahdvUw8-e1796995878323.webp"
   },
   "https://arlecchino.popupcinema.18tickets.it/film/133665": {
    "year": 2026,
