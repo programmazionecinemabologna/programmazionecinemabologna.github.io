@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T02:59+01:00",
+ "generated_at": "2026-12-21T13:54+01:00",
  "sources": {
   "ccb": {
    "ok": true,
@@ -11,11 +11,11 @@
   },
   "popup": {
    "ok": true,
-   "count": 93
+   "count": 91
   },
   "galliera": {
    "ok": true,
-   "count": 7
+   "count": 11
   }
  },
  "cinemas": [
@@ -129,32 +129,6 @@
   }
  ],
  "shows": [
-  {
-   "cinema": "medica",
-   "sala": null,
-   "title": "Il suono di una caduta (Sound of falling)",
-   "director": "Mascha Schilinski",
-   "start": "2026-12-21T10:00+01:00",
-   "vos": false,
-   "tags": [],
-   "buy": "https://medica.popupcinema.18tickets.it/film/55686/c9da85f2-d680-4df5-80f1-251899f63f7a#theater-init",
-   "info": "https://medica.popupcinema.18tickets.it/film/55686",
-   "image": "https://cdn.18tickets.net/ccb/uploads/film/playbill/55686/standard_ba27c454-098a-476c-933c-6d6dfc323f4d.jpg",
-   "film": "https://medica.popupcinema.18tickets.it/film/55686"
-  },
-  {
-   "cinema": "medica",
-   "sala": null,
-   "title": "L’estate di cleo (Ama gloria)",
-   "director": "Marie Amachoukeli",
-   "start": "2026-12-21T12:50+01:00",
-   "vos": false,
-   "tags": [],
-   "buy": "https://medica.popupcinema.18tickets.it/film/22912/e9bb3478-bf17-48a3-95f5-cc7f28c94ac2#theater-init",
-   "info": "https://medica.popupcinema.18tickets.it/film/22912",
-   "image": "https://cdn.18tickets.net/ccb/uploads/film/playbill/22912/standard_5194e7b8-5fed-494e-becc-fcb6ab147d1f.jpg",
-   "film": "https://medica.popupcinema.18tickets.it/film/22912"
-  },
   {
    "cinema": "medica",
    "sala": null,
@@ -2664,9 +2638,9 @@
    "vos": false,
    "tags": [],
    "buy": "https://linktr.ee/Galliera_Prenotazioni",
-   "info": "https://www.cinemateatrogalliera.it/agenda-spettacoli-2026/",
+   "info": "https://www.cinemateatrogalliera.it/wild-horse-nine/",
    "image": null,
-   "film": "https://www.cinemateatrogalliera.it/agenda-spettacoli-2026"
+   "film": "https://www.cinemateatrogalliera.it/wild-horse-nine"
   },
   {
    "cinema": "modernissimo",
@@ -2714,14 +2688,14 @@
    "cinema": "galliera",
    "sala": null,
    "title": "E’ andata cosi’",
-   "director": "Gianni Zanasi >",
+   "director": "Gianni Zanasi ●",
    "start": "2026-12-25T21:30+01:00",
    "vos": false,
    "tags": [],
    "buy": "https://linktr.ee/Galliera_Prenotazioni",
-   "info": "https://www.cinemateatrogalliera.it/agenda-spettacoli-2026/",
+   "info": "https://www.cinemateatrogalliera.it/e-andata-cosi/",
    "image": null,
-   "film": "https://www.cinemateatrogalliera.it/agenda-spettacoli-2026"
+   "film": "https://www.cinemateatrogalliera.it/e-andata-cosi"
   },
   {
    "cinema": "arlecchino",
@@ -2793,6 +2767,21 @@
    "film": "https://medica.popupcinema.18tickets.it/film/117198"
   },
   {
+   "cinema": "galliera",
+   "sala": null,
+   "title": "Il corsetto",
+   "director": "Luis Clichy",
+   "start": "2026-12-26T15:00+01:00",
+   "vos": false,
+   "tags": [
+    "Prima visione"
+   ],
+   "buy": "https://linktr.ee/Galliera_Prenotazioni",
+   "info": "https://www.cinemateatrogalliera.it/il-corsetto/",
+   "image": null,
+   "film": "https://www.cinemateatrogalliera.it/il-corsetto"
+  },
+  {
    "cinema": "jolly",
    "sala": null,
    "title": "Dune – Parte tre",
@@ -2820,6 +2809,19 @@
    "info": "https://cinetecadibologna.it/programmazione/proiezione/gli-aristogatti/?repeat=23808",
    "image": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2023/11/aristogatti_disney.jpg",
    "film": "https://cinetecadibologna.it/programmazione/proiezione/gli-aristogatti"
+  },
+  {
+   "cinema": "galliera",
+   "sala": null,
+   "title": "Coyote vs. Acme",
+   "director": "Martin McDonagh",
+   "start": "2026-12-26T17:00+01:00",
+   "vos": false,
+   "tags": [],
+   "buy": "https://linktr.ee/Galliera_Prenotazioni",
+   "info": "https://www.cinemateatrogalliera.it/coyote-vs-acme/",
+   "image": null,
+   "film": "https://www.cinemateatrogalliera.it/coyote-vs-acme"
   },
   {
    "cinema": "modernissimo",
@@ -2864,6 +2866,19 @@
    "film": "https://medica.popupcinema.18tickets.it/film/117165"
   },
   {
+   "cinema": "galliera",
+   "sala": null,
+   "title": "E’ andata cosi’",
+   "director": "Gianni Zanasi",
+   "start": "2026-12-26T19:15+01:00",
+   "vos": false,
+   "tags": [],
+   "buy": "https://linktr.ee/Galliera_Prenotazioni",
+   "info": "https://www.cinemateatrogalliera.it/e-andata-cosi/",
+   "image": null,
+   "film": "https://www.cinemateatrogalliera.it/e-andata-cosi"
+  },
+  {
    "cinema": "modernissimo",
    "sala": null,
    "title": "Full Monty – Squattrinati organizzati",
@@ -2902,6 +2917,19 @@
    "info": "https://medica.popupcinema.18tickets.it/film/117198",
    "image": "https://cdn.18tickets.net/ccb/uploads/film/playbill/117198/standard_5329d09e-f352-4896-a4be-ff2d36a6ce71.jpg",
    "film": "https://medica.popupcinema.18tickets.it/film/117198"
+  },
+  {
+   "cinema": "galliera",
+   "sala": null,
+   "title": "Wild horse nine",
+   "director": "Martin McDonagh >",
+   "start": "2026-12-26T21:45+01:00",
+   "vos": false,
+   "tags": [],
+   "buy": "https://linktr.ee/Galliera_Prenotazioni",
+   "info": "https://www.cinemateatrogalliera.it/wild-horse-nine/",
+   "image": null,
+   "film": "https://www.cinemateatrogalliera.it/wild-horse-nine"
   },
   {
    "cinema": "modernissimo",
@@ -3749,13 +3777,11 @@
   {
    "cinema": "galliera",
    "sala": null,
-   "title": "filmino, brindisino & dolcino A NATALE UNA POESIA VISIVA VEN 25/12 ORE 17:00 SAB 26/12 ORE 15:00 IN ARRIVO IN ARRIVO A S",
+   "title": "filmino, brindisino & dolcino RASSEGNAti – il Filmclub della Bolognina per persone deluse dal cinema contemporaneo GIO 1",
    "director": null,
    "start": "2027-01-21T21:30+01:00",
    "vos": false,
-   "tags": [
-    "Prima visione"
-   ],
+   "tags": [],
    "buy": "https://linktr.ee/Galliera_Prenotazioni",
    "info": "https://www.cinemateatrogalliera.it/agenda-spettacoli-2026/",
    "image": null,
@@ -3779,29 +3805,6 @@
   }
  ],
  "films": {
-  "https://medica.popupcinema.18tickets.it/film/55686": {
-   "year": 2025,
-   "cast": "Luise Heyer, Lena Urzendowsky, Claudia Geisler Bading, Lea Drinda, Hanna Heckt, Laeni Geiseler, Florian Geißelmann, Andreas A... Trama La storia di quattro generazioni di donne di una fattoria nell'Altmark: Alma è una bambina silenziosa che cresce negli anni della grande guerra, testimone inconsapevole di un segreto legato all'amputazione di una gamba di un parente; durante il secondo dopoguerra, la sua discendente Erika è attratta da quella stessa persona; sua nipote Angelika negli anni '80 scopre la propria sessualità adolescenziale, ma è insidiata dallo zio orco: ai giorni nostri, la fattoria, diventata una casa vacanze, è testimone dell'amicizia della malinconica Lenka con una ragazza che ha perso la madre. Info 149 min",
-   "plot": "La storia di quattro generazioni di donne di una fattoria nell'Altmark: Alma è una bambina silenziosa che cresce negli anni della grande guerra, testimone inconsapevole di un segreto legato all'amputazione di una gamba di un parente; durante il secondo dopoguerra, la sua discendente Erika è attratta da quella stessa persona; sua nipote Angelika negli anni '80 scopre la propria sessualità adolescenziale, ma è insidiata dallo zio orco: ai giorni nostri, la fattoria, diventata una casa vacanze, è testimone dell'amicizia della malinconica Lenka con una ragazza che ha perso la madre.",
-   "genre": "Dramma",
-   "duration": 149,
-   "trailer": "https://www.youtube.com/watch?v=AuhvZTbJGwE",
-   "poster": "https://cdn.18tickets.net/ccb/uploads/film/playbill/55686/standard_ba27c454-098a-476c-933c-6d6dfc323f4d.jpg",
-   "fetched_at": "2026-12-16T16:56+01:00",
-   "wd_checked": true,
-   "country": "Germania"
-  },
-  "https://medica.popupcinema.18tickets.it/film/22912": {
-   "year": 2023,
-   "cast": "Ilça Moreno, Louise Mauroy Panzani, Fredy Gomes Tavares, Abnara Gomes Varela, Arnaud Rebotini, Domingos Borges Almeida Trama È un rapporto di affetto sincero e potente, quello tra Cléo, sei anni, e la sua tata Gloria, un legame del tutto simile a quello che lega madre e figlia. Così, quando Gloria deve tornare a Capo Verde per prendersi cura della sua famiglia, la separazione è dolorosa. Ma c’è ancora tempo, c’è ancora un momento per stare insieme: con il permesso del padre, Cléo viaggia fino al Paese natale della sua tata e passa con lei un’ultima estate carica di dolcezza e speranza. Un’esperienza indimenticabile per imparare a crescere e gettarsi con coraggio nell’incertezza del futuro. Info 84 min",
-   "plot": "È un rapporto di affetto sincero e potente, quello tra Cléo, sei anni, e la sua tata Gloria, un legame del tutto simile a quello che lega madre e figlia. Così, quando Gloria deve tornare a Capo Verde per prendersi cura della sua famiglia, la separazione è dolorosa. Ma c’è ancora tempo, c’è ancora un momento per stare insieme: con il permesso del padre, Cléo viaggia fino al Paese natale della sua tata e passa con lei un’ultima estate carica di dolcezza e speranza. Un’esperienza indimenticabile per imparare a crescere e gettarsi con coraggio nell’incertezza del futuro.",
-   "genre": "Dramma",
-   "duration": 84,
-   "trailer": "https://www.youtube.com/watch?v=HiEkJL9xkN4",
-   "poster": "https://cdn.18tickets.net/ccb/uploads/film/playbill/22912/standard_5194e7b8-5fed-494e-becc-fcb6ab147d1f.jpg",
-   "fetched_at": "2026-12-16T16:56+01:00",
-   "wd_checked": true
-  },
   "https://medica.popupcinema.18tickets.it/film/117198": {
    "year": 2026,
    "cast": "Robert Downey Jr., Chris Evans, Chris Hemsworth, Pedro Pascal, Paul Rudd, Anthony Mackie, Florence Pugh, Vanessa Kirby, Ebon ... Trama Gli universi si scontrano e la Saga del Multiverso inizia il suo capitolo finale. Gli amati eroi di tre universi distinti si troveranno su una rotta di collisione mortale e dovranno affrontare una minaccia esistenziale diversa da qualsiasi altra abbiano mai incontrato. Info 165 min",
@@ -3810,8 +3813,9 @@
    "duration": 165,
    "trailer": "https://www.youtube.com/watch?v=v5jz9Nmp7U0",
    "poster": "https://cdn.18tickets.net/ccb/uploads/film/playbill/117198/standard_5329d09e-f352-4896-a4be-ff2d36a6ce71.jpg",
-   "fetched_at": "2026-12-14T09:58+01:00",
-   "wd_checked": true
+   "fetched_at": "2026-12-21T13:54+01:00",
+   "wd_checked": true,
+   "country": "Stati Uniti d'America"
   },
   "https://jolly.popupcinema.18tickets.it/film/138945": {
    "year": 2026,
@@ -3914,7 +3918,7 @@
    "plot": "Poco prima del golpe cileno del 1973, gli agenti della CIA Chris e Lee vengono inviati da Santiago all'Isola di Pasqua dal loro capo ufficio, MJ. Tra le iconiche statue dell'isola, mentre i due partner di lunga data fanno i conti con i propri torbidi trascorsi e con le cospirazioni in atto, il legame appena nato tra Chris e due studentesse ribelli minaccia di far precipitare la situazione per tutti in quel paradiso remoto.",
    "trailer": "https://www.youtube.com/watch?v=5Zbl_AakI9c",
    "still": "https://www.circuitocinemabologna.it/wp-content/uploads/3ggXqsIXgDM7IMntjSfmK4lAvKY-e1791978060366.webp",
-   "fetched_at": "2026-12-14T09:58+01:00",
+   "fetched_at": "2026-12-21T13:54+01:00",
    "poster": "https://www.circuitocinemabologna.it/wp-content/uploads/3ggXqsIXgDM7IMntjSfmK4lAvKY-e1791978060366.webp"
   },
   "https://www.circuitocinemabologna.it/film/il-caso-marie-claire-v-o": {
@@ -3968,8 +3972,9 @@
    "duration": 165,
    "trailer": "https://www.youtube.com/watch?v=v5jz9Nmp7U0",
    "poster": "https://cdn.18tickets.net/ccb/uploads/film/playbill/117165/standard_42fcade6-7ec7-4729-9584-5284df4bbd7f.jpg",
-   "fetched_at": "2026-12-14T09:58+01:00",
-   "wd_checked": true
+   "fetched_at": "2026-12-21T13:54+01:00",
+   "wd_checked": true,
+   "country": "Stati Uniti d'America"
   },
   "https://cinetecadibologna.it/programmazione/proiezione/un-pesce-di-nome-wanda": {
    "country": "GB, USA",
@@ -4027,7 +4032,7 @@
    "plot": "Poco prima del golpe cileno del 1973, gli agenti della CIA Chris e Lee vengono inviati da Santiago all'Isola di Pasqua dal loro capo ufficio, MJ. Tra le iconiche statue dell'isola, mentre i due partner di lunga data fanno i conti con i propri torbidi trascorsi e con le cospirazioni in atto, il legame appena nato tra Chris e due studentesse ribelli minaccia di far precipitare la situazione per tutti in quel paradiso remoto.",
    "trailer": "https://www.youtube.com/watch?v=5Zbl_AakI9c",
    "still": "https://www.circuitocinemabologna.it/wp-content/uploads/h3XWY5mzUzOMXgt8UTMyCHPWa4l.webp",
-   "fetched_at": "2026-12-14T09:58+01:00",
+   "fetched_at": "2026-12-21T13:54+01:00",
    "poster": "https://www.circuitocinemabologna.it/wp-content/uploads/h3XWY5mzUzOMXgt8UTMyCHPWa4l.webp"
   },
   "https://www.circuitocinemabologna.it/film/il-caso-marie-claire-v-o-2": {
@@ -4070,6 +4075,29 @@
    "plot": "Quattro amici in automobile. Una serata in compagnia dopo la laurea. Discorrono del più, del meno e del futuro. La strada corre dritta, ma si addentra in una selva oscura. E la meta si allontana. Che il film sia metafora di uno sperdimento generazionale di fronte alle incognite del presente è già nelle intenzioni del suo autore. Ma con i pochi mezzi di una produzione indipendente, l’esordiente Ullom è bravo a costruire un horror esistenziale e minimale che trasforma il road movie nel suo contrario, trascinando personaggi (e spettatori) in un viaggio sempre più surreale e angosciante. (aa)",
    "still": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/11/MV5BZTFlYjUzMTktM2ZiOC00NmUyLWI2ZWUtN2Y4MmJmNDc5NmJjXkEyXkFqcGc@._V1_-1200x630.jpg",
    "fetched_at": "2026-12-19T11:43+01:00"
+  },
+  "https://medica.popupcinema.18tickets.it/film/22912": {
+   "year": 2023,
+   "cast": "Ilça Moreno, Louise Mauroy Panzani, Fredy Gomes Tavares, Abnara Gomes Varela, Arnaud Rebotini, Domingos Borges Almeida Trama È un rapporto di affetto sincero e potente, quello tra Cléo, sei anni, e la sua tata Gloria, un legame del tutto simile a quello che lega madre e figlia. Così, quando Gloria deve tornare a Capo Verde per prendersi cura della sua famiglia, la separazione è dolorosa. Ma c’è ancora tempo, c’è ancora un momento per stare insieme: con il permesso del padre, Cléo viaggia fino al Paese natale della sua tata e passa con lei un’ultima estate carica di dolcezza e speranza. Un’esperienza indimenticabile per imparare a crescere e gettarsi con coraggio nell’incertezza del futuro. Info 84 min",
+   "plot": "È un rapporto di affetto sincero e potente, quello tra Cléo, sei anni, e la sua tata Gloria, un legame del tutto simile a quello che lega madre e figlia. Così, quando Gloria deve tornare a Capo Verde per prendersi cura della sua famiglia, la separazione è dolorosa. Ma c’è ancora tempo, c’è ancora un momento per stare insieme: con il permesso del padre, Cléo viaggia fino al Paese natale della sua tata e passa con lei un’ultima estate carica di dolcezza e speranza. Un’esperienza indimenticabile per imparare a crescere e gettarsi con coraggio nell’incertezza del futuro.",
+   "genre": "Dramma",
+   "duration": 84,
+   "trailer": "https://www.youtube.com/watch?v=HiEkJL9xkN4",
+   "poster": "https://cdn.18tickets.net/ccb/uploads/film/playbill/22912/standard_5194e7b8-5fed-494e-becc-fcb6ab147d1f.jpg",
+   "fetched_at": "2026-12-16T16:56+01:00",
+   "wd_checked": true
+  },
+  "https://medica.popupcinema.18tickets.it/film/55686": {
+   "year": 2025,
+   "cast": "Luise Heyer, Lena Urzendowsky, Claudia Geisler Bading, Lea Drinda, Hanna Heckt, Laeni Geiseler, Florian Geißelmann, Andreas A... Trama La storia di quattro generazioni di donne di una fattoria nell'Altmark: Alma è una bambina silenziosa che cresce negli anni della grande guerra, testimone inconsapevole di un segreto legato all'amputazione di una gamba di un parente; durante il secondo dopoguerra, la sua discendente Erika è attratta da quella stessa persona; sua nipote Angelika negli anni '80 scopre la propria sessualità adolescenziale, ma è insidiata dallo zio orco: ai giorni nostri, la fattoria, diventata una casa vacanze, è testimone dell'amicizia della malinconica Lenka con una ragazza che ha perso la madre. Info 149 min",
+   "plot": "La storia di quattro generazioni di donne di una fattoria nell'Altmark: Alma è una bambina silenziosa che cresce negli anni della grande guerra, testimone inconsapevole di un segreto legato all'amputazione di una gamba di un parente; durante il secondo dopoguerra, la sua discendente Erika è attratta da quella stessa persona; sua nipote Angelika negli anni '80 scopre la propria sessualità adolescenziale, ma è insidiata dallo zio orco: ai giorni nostri, la fattoria, diventata una casa vacanze, è testimone dell'amicizia della malinconica Lenka con una ragazza che ha perso la madre.",
+   "genre": "Dramma",
+   "duration": 149,
+   "trailer": "https://www.youtube.com/watch?v=AuhvZTbJGwE",
+   "poster": "https://cdn.18tickets.net/ccb/uploads/film/playbill/55686/standard_ba27c454-098a-476c-933c-6d6dfc323f4d.jpg",
+   "fetched_at": "2026-12-16T16:56+01:00",
+   "wd_checked": true,
+   "country": "Germania"
   },
   "https://cinetecadibologna.it/programmazione/proiezione/tempo-di-viaggio": {
    "duration": 63,
@@ -4142,7 +4170,7 @@
    "plot": "“Nel 1994 ho pubblicato un libro intitolato Varda par Agnès . Venticinque anni dopo, lo stesso titolo viene dato al mio film [...]. Il progetto è lo stesso: fornire le chiavi della mia opera. Potremmo chiamarla ‘lezione magistrale’, ma non mi sento una maestra e non ho mai insegnato. [...] Così si svolge in un teatro pieno di gente, o in un giardino, e cerco di essere me stessa e di trasmettere l’energia o l’intenzione o il sentimento che voglio condividere. È quello che chiamo ‘cine-scrittura’, in cui le scelte partecipano a qualcosa che si chiama ‘stile’”. (Agnès Varda)",
    "trailer": "https://www.youtube.com/watch?v=6TtYGvRkcbo",
    "still": "https://cinetecadibologna.it/programmazione/wp-content/uploads/sites/2/2020/03/coverlg-1.jpg",
-   "fetched_at": "2026-12-14T09:58+01:00"
+   "fetched_at": "2026-12-21T13:54+01:00"
   },
   "https://cinetecadibologna.it/programmazione/proiezione/harry-ti-presento-sally": {
    "country": "USA",
@@ -4150,7 +4178,7 @@
    "duration": 91,
    "plot": "Comincia la seconda stagione aurea della commedia romantica, dopo l’olimpo dei Trenta e Quaranta. Comincia da Katz, un deli su Houston Street, dove Meg Ryan simula un orgasmo a beneficio di Billy Crystal, per spiegargli qualcosa sugli uomini e le donne. La distanza, l’attesa, la dilazione dell’incontro fisico sono di nuovo elevati a supremo schema romantico, con una nuova cornucopia di altri piaceri sensuali: il décor emotivo degli appartamenti, il foliage a Central Park, la winter wonderland , una Città che riverbera di luce fiabesca. Rob Reiner dirige in modo organico e levigato; è però Nora Ephron, scrittrice di animo gentile e ferreo talento, l’artefice della rinascita del genere (che durerà poco più d’una decina d’anni, da allora siamo in attesa). (pcris)",
    "still": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2024/12/452a70a2a0ce8b786a334e6507916916ca095165-1200x630.webp",
-   "fetched_at": "2026-12-14T09:58+01:00"
+   "fetched_at": "2026-12-21T13:54+01:00"
   },
   "https://bristol.popupcinema.18tickets.it/film/130962": {
    "year": 2025,
@@ -4181,7 +4209,7 @@
    "duration": 183,
    "plot": "Opera seconda di Tarkovskij e capolavoro del cinema sovietico, dedicata alla vita del grande pittore di icone vissuto tra Trecento e Quattrocento. Attraverso un mosaico di episodi, il film segue il cammino dell’artista tra invasioni, violenze, carestie e conflitti religiosi, interrogandosi sul rapporto tra creazione e storia, fede e responsabilità. “Una visione dell’arte come dono inspiegabile e scommessa con il destino che contrasta con l’indole razionale dell’uomo e con la sua incapacità di accettarsi. Andrej Rublëv è l’artista della modernità, colui che traghetta la pittura dal formalismo bizantino a un’umanizzazione vicina a quella degli artisti rinascimentali” (Serafino Murri). La sceneggiatura è firmata dal regista con Andrej Končalovskij.",
    "still": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2021/09/Andrej-Rublev.jpg",
-   "fetched_at": "2026-12-14T09:58+01:00"
+   "fetched_at": "2026-12-21T13:54+01:00"
   },
   "https://bristol.popupcinema.18tickets.it/film/133434": {
    "year": 2026,
@@ -4301,6 +4329,17 @@
    "still": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2025/06/image-w1280-20-1200x630.jpg",
    "fetched_at": "2026-12-16T06:00+01:00"
   },
+  "https://www.cinemateatrogalliera.it/wild-horse-nine": {
+   "country": "UK, Irlanda",
+   "year": 2026,
+   "genre": "Thriller, Commedia, Drammatico",
+   "duration": 118,
+   "cast": "Sam Rockwell, John Malkovich, Steve Buscemi, Parker Posey, Tom Waits, Mariana Di Girólamo, Ailín Salas",
+   "plot": "Poco prima del colpo di Stato cileno del 1973, gli agenti della CIA Chris (John Malkovich) e Lee (Sam Rockwell) vengono inviati da Santiago all’Isola di Pasqua dal loro capo di sezione, MJ (Steve Buscemi), per una missione che li porta nel cuore di uno dei luoghi più remoti e suggestivi del mondo. Tra le iconiche statue moai e i paesaggi incontaminati dell’isola, i due partner di lunga data si trovano a fare i conti con i propri oscuri passati e con le cospirazioni che si agitano sullo sfondo di un Cile ormai sull’orlo del cambiamento. Ma l’apparente tranquillità del luogo viene presto sconvolta quando Chris stringe un legame inatteso con due giovani studentesse ribelli (Mariana di Girolamo e Ailín Salas). Quella relazione, destinata a complicare una missione già delicata, rischia di mandare all’aria i piani di tutti e di trasformare il viaggio in quello che avrebbe dovuto essere un remoto paradiso in una situazione sempre più pericolosa e imprevedibile.",
+   "trailer": "https://www.youtube.com/watch?v=djscxQOf8bo",
+   "still": "https://www.cinemateatrogalliera.it/wp-content/uploads/2026/12/REEL-NATALE-OK-DATE-3.png",
+   "fetched_at": "2026-12-21T13:54+01:00"
+  },
   "https://cinetecadibologna.it/programmazione/proiezione/habemus-papam": {
    "country": "Italia",
    "year": 2011,
@@ -4308,6 +4347,15 @@
    "plot": "Un cardinale francese (Michel Piccoli) viene eletto al Santo Soglio. Ma al momento di affacciarsi è colto dai dubbi e il balcone resta vuoto. È l’immagine simbolo di questo film sul diritto a rifiutare l’impegno (il protagonista si chiama Melville, omaggio al “preferirei di no” del suo Bartleby lo scrivano). Dopo la rinuncia di Ratzinger si è parlato di premonizione, ma è solo capacità di leggere inquietudini e paure del presente. Moretti è lo psichiatra (“Lei è il più bravo” “Che condanna, me lo dicono sempre tutti”) chiamato ad analizzare il titubante pontefice. (gds)",
    "still": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/11/Habemus-Papam-1200x630.avif",
    "fetched_at": "2026-12-16T06:00+01:00"
+  },
+  "https://www.cinemateatrogalliera.it/e-andata-cosi": {
+   "genre": "Commedia, Drammatico",
+   "duration": 120,
+   "cast": "Michele Riondino, Valentina Lodovini, Valerio Mastandrea, Indri Shiroka, Leonardo Lidi",
+   "plot": "Cecilia (Valentina Lodovini) è madre single di due figli e donna determinata. La sua vita non è mai stata noiosa, specialmente dopo tre relazioni importanti finite male. Quando un’improvvisa crisi la mette con le spalle al muro, Cecilia decide di rivolgersi agli uomini della sua vita per trovare una soluzione. Christophe (Valerio Mastandrea), il suo primo grande amore e padre della figlia maggiore, è un regista teatrale in crisi che vive nel ricordo della sua carriera sfolgorante. Guido (Leonardo Lidi), padre del secondo figlio, è un ex manager rampante che ha scelto di reinventarsi come rider. E infine, Tony (Michele Riondino), sedicente manager musicale, è l’unico che l’ha sposata, per poi anche lasciarla. Per affrontare la situazione, i tre ex finiscono per convivere con lei come una strana famiglia allargata, dando vita a una situazione improbabile in cui ciascuno cerca di trarre vantaggio dall’altro. Tra tensioni, equivoci e momenti di umorismo, la storia esplora i legami familiari, l’amore e la capacità di reinventarsi quando la vita mette tutto in discussione.",
+   "trailer": "https://www.youtube.com/watch?v=d7DgZoV4HKw",
+   "still": "https://www.cinemateatrogalliera.it/wp-content/uploads/2026/12/41.png",
+   "fetched_at": "2026-12-21T13:54+01:00"
   },
   "https://arlecchino.popupcinema.18tickets.it/film/43279": {
    "year": 2025,
@@ -4357,6 +4405,17 @@
    "plot": "Nel cuore di Parigi, una gentile ed eccentrica milionaria decide di lasciare tutti i beni a Duchessa, la sua aristocratica gatta e ai suoi tre adorabili micetti. Risate e avventure si susseguono mentre l’avido e maldestro maggiordomo Edgar cerca di disfarsi di tutta la scomoda cucciolata. Toccherà al gattone scavezzacollo Romeo e alla sua band di jazzisti salvare i piccoli in pericolo. Un irresistibile classico Disney, tornato sullo schermo in una spettacolare edizione digitale. Animazione. Dai 5 anni in su",
    "still": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2023/11/aristogatti_disney-1200x630.jpg",
    "fetched_at": "2026-12-17T00:25+01:00"
+  },
+  "https://www.cinemateatrogalliera.it/coyote-vs-acme": {
+   "country": "USA",
+   "year": 2026,
+   "genre": "Animazione, Avventura, Commedia",
+   "duration": 103,
+   "cast": "John Cena, Lana Condor, Will Forte, P.J. Byrne, Nancy Linehan Charles",
+   "plot": "Willy il Coyote, come al solito, non se la passa bene: la sua infinita caccia al velocissimo e inafferrabile Beep Beep continua a risolversi in una serie di catastrofici fallimenti, spesso determinati dal malfunzionamento della strumentazione e degli esplosivi acquistati per posta dalla ACME. Quando vede alla Tv lo spot dell’avvocato Kevin Avery, pronto a fare causa proprio alla ACME per incidenti da cartone animato, Willy parte per Albuquerque e porta con sé tutta la montagna di prodotti difettosi comprati da ACME. A Kevin la causa sembra troppo grossa, ma l’astuzia del Coyote e la solerzia di una assistente dello studio legale lo portano ad accettarla. Kevin confida di risolvere tutto in un rapido patteggiamento, ma il Coyote dà fuoco alle carte e innesca così una guerra legale senza esclusione di colpi, che coinvolgerà molti dei più celebri personaggi dei Looney Tunes.",
+   "trailer": "https://www.youtube.com/watch?v=HROwYhJGgpw",
+   "still": "https://www.cinemateatrogalliera.it/wp-content/uploads/2026/11/51.png",
+   "fetched_at": "2026-12-21T13:54+01:00"
   },
   "https://cinetecadibologna.it/programmazione/proiezione/a-007-dalla-russia-con-amore": {
    "country": "GB",
