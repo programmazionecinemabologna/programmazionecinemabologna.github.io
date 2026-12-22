@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T04:53+01:00",
+ "generated_at": "2026-12-22T13:37+01:00",
  "sources": {
   "ccb": {
    "ok": true,
@@ -7,11 +7,11 @@
   },
   "cineteca": {
    "ok": true,
-   "count": 88
+   "count": 134
   },
   "popup": {
    "ok": true,
-   "count": 85
+   "count": 139
   },
   "galliera": {
    "ok": true,
@@ -129,32 +129,6 @@
   }
  ],
  "shows": [
-  {
-   "cinema": "medica",
-   "sala": null,
-   "title": "L’estate di cleo (Ama gloria)",
-   "director": "Marie Amachoukeli",
-   "start": "2026-12-22T10:00+01:00",
-   "vos": false,
-   "tags": [],
-   "buy": "https://medica.popupcinema.18tickets.it/film/22912/eafa3c24-bc18-456b-b4f9-55ba84b144e9#theater-init",
-   "info": "https://medica.popupcinema.18tickets.it/film/22912",
-   "image": "https://cdn.18tickets.net/ccb/uploads/film/playbill/22912/standard_5194e7b8-5fed-494e-becc-fcb6ab147d1f.jpg",
-   "film": "https://medica.popupcinema.18tickets.it/film/22912"
-  },
-  {
-   "cinema": "medica",
-   "sala": null,
-   "title": "Il suono di una caduta (Sound of falling)",
-   "director": "Mascha Schilinski",
-   "start": "2026-12-22T11:45+01:00",
-   "vos": false,
-   "tags": [],
-   "buy": "https://medica.popupcinema.18tickets.it/film/55686/4399450d-827c-42dc-a6f7-b9bb81e90293#theater-init",
-   "info": "https://medica.popupcinema.18tickets.it/film/55686",
-   "image": "https://cdn.18tickets.net/ccb/uploads/film/playbill/55686/standard_ba27c454-098a-476c-933c-6d6dfc323f4d.jpg",
-   "film": "https://medica.popupcinema.18tickets.it/film/55686"
-  },
   {
    "cinema": "modernissimo",
    "sala": null,
@@ -1678,6 +1652,21 @@
    "film": "https://medica.popupcinema.18tickets.it/film/23057"
   },
   {
+   "cinema": "arlecchino",
+   "sala": null,
+   "title": "Club kid",
+   "director": "Jordan Firstman",
+   "start": "2026-12-24T14:30+01:00",
+   "vos": true,
+   "tags": [
+    "V.m. 14"
+   ],
+   "buy": "https://arlecchino.popupcinema.18tickets.it/film/134392/25ec6b9f-e7da-4489-b6f3-4a51b9e14500#theater-init",
+   "info": "https://arlecchino.popupcinema.18tickets.it/film/134392",
+   "image": "https://cdn.18tickets.net/ccb/uploads/film/playbill/134392/standard_2b4daf6f-6cef-4ade-b5ea-41be3601711c.jpg",
+   "film": "https://arlecchino.popupcinema.18tickets.it/film/134392"
+  },
+  {
    "cinema": "medica",
    "sala": null,
    "title": "Avengers: Doomsday",
@@ -1790,6 +1779,22 @@
    "film": "https://www.circuitocinemabologna.it/film/nella-gioia-e-nel-dolore"
   },
   {
+   "cinema": "cervi",
+   "sala": null,
+   "title": "Fjord",
+   "director": "Cristian Mungiu",
+   "start": "2026-12-24T16:00+01:00",
+   "vos": true,
+   "tags": [
+    "Prima visione"
+   ],
+   "ita": false,
+   "buy": "https://cinetecabologna.18tickets.it/film/101656",
+   "info": "https://cinetecadibologna.it/programmazione/proiezione/fjord/?repeat=24343",
+   "image": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/10/coverlg.jpg",
+   "film": "https://cinetecadibologna.it/programmazione/proiezione/fjord"
+  },
+  {
    "cinema": "europa",
    "sala": null,
    "title": "È andata così",
@@ -1829,6 +1834,19 @@
    "film": "https://www.circuitocinemabologna.it/film/wild-horse-nine"
   },
   {
+   "cinema": "bristol",
+   "sala": null,
+   "title": "Scrooge e gli spiriti del natale (Ebenezer)",
+   "director": "Ti West",
+   "start": "2026-12-24T16:30+01:00",
+   "vos": false,
+   "tags": [],
+   "buy": "https://bristol.popupcinema.18tickets.it/film/141024/f85664b1-e525-4f63-b5ed-536b333caa20#theater-init",
+   "info": "https://bristol.popupcinema.18tickets.it/film/141024",
+   "image": "https://cdn.18tickets.net/ccb/uploads/film/playbill/141024/standard_066783da-e2a0-4e7e-ab5c-05ef609c016f.jpg",
+   "film": "https://bristol.popupcinema.18tickets.it/film/141024"
+  },
+  {
    "cinema": "roma",
    "sala": null,
    "title": "Il caso Marie-Claire",
@@ -1840,6 +1858,19 @@
    "info": "https://www.circuitocinemabologna.it/film/il-caso-marie-claire-v-o/",
    "image": "https://www.circuitocinemabologna.it/wp-content/uploads/GISELE_AU_NOM_DE_TOUTES_cMarie-Camille-Orlando-e1795685920446.jpeg",
    "film": "https://www.circuitocinemabologna.it/film/il-caso-marie-claire-v-o"
+  },
+  {
+   "cinema": "arlecchino",
+   "sala": null,
+   "title": "La ballata del re delle api",
+   "director": "Andrew Patterson",
+   "start": "2026-12-24T16:55+01:00",
+   "vos": false,
+   "tags": [],
+   "buy": "https://arlecchino.popupcinema.18tickets.it/film/130962/381b0d40-dbe5-4ea1-ad05-88f9e798b53f#theater-init",
+   "info": "https://arlecchino.popupcinema.18tickets.it/film/130962",
+   "image": "https://cdn.18tickets.net/ccb/uploads/film/playbill/130962/standard_82807609-f923-4e8a-a7dc-31b5827e6abc.jpg",
+   "film": "https://arlecchino.popupcinema.18tickets.it/film/130962"
   },
   {
    "cinema": "modernissimo",
@@ -1895,6 +1926,22 @@
    "info": "https://jolly.popupcinema.18tickets.it/film/138945",
    "image": "https://cdn.18tickets.net/ccb/uploads/film/playbill/138945/standard_fd640acf-3eb3-4cdd-82fc-d14f1fa51995.jpg",
    "film": "https://jolly.popupcinema.18tickets.it/film/138945"
+  },
+  {
+   "cinema": "lumiere",
+   "sala": "Sala Scorsese",
+   "title": "Un talento per il crimine",
+   "director": "Anton Corbijn",
+   "start": "2026-12-24T18:00+01:00",
+   "vos": true,
+   "tags": [
+    "Prima visione"
+   ],
+   "ita": false,
+   "buy": "https://lumiere.cinetecabologna.18tickets.it/film/117494",
+   "info": "https://cinetecadibologna.it/programmazione/proiezione/un-talento-per-il-crimine/?repeat=24333",
+   "image": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/12/Un-talento-per-il-crimine.jpg",
+   "film": "https://cinetecadibologna.it/programmazione/proiezione/un-talento-per-il-crimine"
   },
   {
    "cinema": "medica",
@@ -1975,6 +2022,22 @@
    "film": "https://www.circuitocinemabologna.it/film/wild-horse-nine"
   },
   {
+   "cinema": "cervi",
+   "sala": null,
+   "title": "Fjord",
+   "director": "Cristian Mungiu",
+   "start": "2026-12-24T18:45+01:00",
+   "vos": true,
+   "tags": [
+    "Prima visione"
+   ],
+   "ita": false,
+   "buy": "https://cinetecabologna.18tickets.it/film/101656",
+   "info": "https://cinetecadibologna.it/programmazione/proiezione/fjord/?repeat=24344",
+   "image": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/10/coverlg.jpg",
+   "film": "https://cinetecadibologna.it/programmazione/proiezione/fjord"
+  },
+  {
    "cinema": "lumiere",
    "sala": "Sala Mastroianni",
    "title": "Dune – Parte tre",
@@ -2006,17 +2069,17 @@
    "film": "https://www.circuitocinemabologna.it/film/il-caso-marie-claire-v-o"
   },
   {
-   "cinema": "arlecchino",
+   "cinema": "bristol",
    "sala": null,
-   "title": "Original version: The invite - Il piacere e’ tutto nostro",
-   "director": "Olivia Wilde",
-   "start": "2026-12-24T19:20+01:00",
-   "vos": true,
+   "title": "La notte delle fragole",
+   "director": "Alessandro Genovesi",
+   "start": "2026-12-24T19:00+01:00",
+   "vos": false,
    "tags": [],
-   "buy": "https://arlecchino.popupcinema.18tickets.it/film/104592/91b6b8c6-f1cc-461d-a944-3ec3ac78fd0d#theater-init",
-   "info": "https://arlecchino.popupcinema.18tickets.it/film/104592",
-   "image": "https://cdn.18tickets.net/ccb/uploads/film/playbill/104592/standard_e9fbef15-6cdb-43ab-9744-ede93b5c0c37.jpg",
-   "film": "https://arlecchino.popupcinema.18tickets.it/film/104592"
+   "buy": "https://bristol.popupcinema.18tickets.it/film/133434/bcbf91ea-7bc0-45bc-883d-8825cc163508#theater-init",
+   "info": "https://bristol.popupcinema.18tickets.it/film/133434",
+   "image": "https://cdn.18tickets.net/ccb/uploads/film/playbill/133434/standard_f7b23267-33b3-4512-bc36-319e7b28d69b.jpg",
+   "film": "https://bristol.popupcinema.18tickets.it/film/133434"
   },
   {
    "cinema": "odeon",
@@ -2045,6 +2108,19 @@
    "film": "https://www.circuitocinemabologna.it/film/succedera-questa-notte-2"
   },
   {
+   "cinema": "arlecchino",
+   "sala": null,
+   "title": "Original version: The invite - Il piacere e’ tutto nostro",
+   "director": "Olivia Wilde",
+   "start": "2026-12-24T19:30+01:00",
+   "vos": true,
+   "tags": [],
+   "buy": "https://arlecchino.popupcinema.18tickets.it/film/104592/91b6b8c6-f1cc-461d-a944-3ec3ac78fd0d#theater-init",
+   "info": "https://arlecchino.popupcinema.18tickets.it/film/104592",
+   "image": "https://cdn.18tickets.net/ccb/uploads/film/playbill/104592/standard_e9fbef15-6cdb-43ab-9744-ede93b5c0c37.jpg",
+   "film": "https://arlecchino.popupcinema.18tickets.it/film/104592"
+  },
+  {
    "cinema": "modernissimo",
    "sala": null,
    "title": "L’estranea",
@@ -2059,6 +2135,22 @@
    "info": "https://cinetecadibologna.it/programmazione/proiezione/lestranea/?repeat=23798",
    "image": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/11/coverlg-41.jpg",
    "film": "https://cinetecadibologna.it/programmazione/proiezione/lestranea"
+  },
+  {
+   "cinema": "lumiere",
+   "sala": "Sala Scorsese",
+   "title": "Succederà questa notte",
+   "director": "Nanni Moretti",
+   "start": "2026-12-24T20:00+01:00",
+   "vos": false,
+   "tags": [
+    "Prima visione"
+   ],
+   "ita": true,
+   "buy": "https://lumiere.cinetecabologna.18tickets.it/film/111390",
+   "info": "https://cinetecadibologna.it/programmazione/proiezione/succedera-questa-notte/?repeat=24318",
+   "image": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/11/SuccederA020notte20film.webp",
+   "film": "https://cinetecadibologna.it/programmazione/proiezione/succedera-questa-notte"
   },
   {
    "cinema": "europa",
@@ -2076,15 +2168,15 @@
   {
    "cinema": "jolly",
    "sala": null,
-   "title": "Dune – Parte tre",
+   "title": "Dune - Parte tre",
    "director": "Denis Villeneuve",
    "start": "2026-12-24T21:00+01:00",
-   "vos": false,
+   "vos": true,
    "tags": [],
-   "buy": "https://jolly.popupcinema.18tickets.it/film/138945/86959454-449f-4c61-b4f9-610f737d4d82#theater-init",
-   "info": "https://jolly.popupcinema.18tickets.it/film/138945",
-   "image": "https://cdn.18tickets.net/ccb/uploads/film/playbill/138945/standard_fd640acf-3eb3-4cdd-82fc-d14f1fa51995.jpg",
-   "film": "https://jolly.popupcinema.18tickets.it/film/138945"
+   "buy": "https://jolly.popupcinema.18tickets.it/film/138946/6a630311-97f6-4650-8bd6-238e41ff8726#theater-init",
+   "info": "https://jolly.popupcinema.18tickets.it/film/138946",
+   "image": "https://cdn.18tickets.net/ccb/uploads/film/playbill/138946/standard_1adec7c2-0121-4acf-accc-3db64f5201ad.jpg",
+   "film": "https://jolly.popupcinema.18tickets.it/film/138946"
   },
   {
    "cinema": "odeon",
@@ -2124,6 +2216,19 @@
    "info": "https://www.circuitocinemabologna.it/film/il-caso-marie-claire-v-o-2/",
    "image": "https://www.circuitocinemabologna.it/wp-content/uploads/LAffaire-Marie-Claire-4-Photo-Marie-Camille-Orlando-c-2026-QUAD-FAM-ADNP-GAUMONT-FRANCE-3-CINEMA-e1796992042937.jpg",
    "film": "https://www.circuitocinemabologna.it/film/il-caso-marie-claire-v-o-2"
+  },
+  {
+   "cinema": "bristol",
+   "sala": null,
+   "title": "La ballata del re delle api",
+   "director": "Andrew Patterson",
+   "start": "2026-12-24T21:15+01:00",
+   "vos": false,
+   "tags": [],
+   "buy": "https://bristol.popupcinema.18tickets.it/film/130962/72d84470-ca53-46a7-bbbf-f4140a9fdae2#theater-init",
+   "info": "https://bristol.popupcinema.18tickets.it/film/130962",
+   "image": "https://cdn.18tickets.net/ccb/uploads/film/playbill/130962/standard_82807609-f923-4e8a-a7dc-31b5827e6abc.jpg",
+   "film": "https://bristol.popupcinema.18tickets.it/film/130962"
   },
   {
    "cinema": "medica",
@@ -2178,6 +2283,22 @@
    "film": "https://www.circuitocinemabologna.it/film/un-talento-per-il-crimine-a-talent-for-murder-v-o"
   },
   {
+   "cinema": "cervi",
+   "sala": null,
+   "title": "Fjord",
+   "director": "Cristian Mungiu",
+   "start": "2026-12-24T21:30+01:00",
+   "vos": true,
+   "tags": [
+    "Prima visione"
+   ],
+   "ita": false,
+   "buy": "https://cinetecabologna.18tickets.it/film/101656",
+   "info": "https://cinetecadibologna.it/programmazione/proiezione/fjord/?repeat=24345",
+   "image": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/10/coverlg.jpg",
+   "film": "https://cinetecadibologna.it/programmazione/proiezione/fjord"
+  },
+  {
    "cinema": "odeon",
    "sala": "Sala A",
    "title": "Succederà questa notte",
@@ -2189,6 +2310,21 @@
    "info": "https://www.circuitocinemabologna.it/film/succedera-questa-notte-2/",
    "image": "https://www.circuitocinemabologna.it/wp-content/uploads/8_SQN1_86531-e1796908100641.jpg",
    "film": "https://www.circuitocinemabologna.it/film/succedera-questa-notte-2"
+  },
+  {
+   "cinema": "arlecchino",
+   "sala": null,
+   "title": "Club kid",
+   "director": "Jordan Firstman",
+   "start": "2026-12-24T21:45+01:00",
+   "vos": true,
+   "tags": [
+    "V.m. 14"
+   ],
+   "buy": "https://arlecchino.popupcinema.18tickets.it/film/134392/0c496b19-efb1-4b2c-9aed-e78f4cdb1cb0#theater-init",
+   "info": "https://arlecchino.popupcinema.18tickets.it/film/134392",
+   "image": "https://cdn.18tickets.net/ccb/uploads/film/playbill/134392/standard_2b4daf6f-6cef-4ade-b5ea-41be3601711c.jpg",
+   "film": "https://arlecchino.popupcinema.18tickets.it/film/134392"
   },
   {
    "cinema": "lumiere",
@@ -2223,30 +2359,33 @@
    "film": "https://cinetecadibologna.it/programmazione/proiezione/the-blues-brothers-2"
   },
   {
-   "cinema": "medica",
-   "sala": null,
-   "title": "Il mio amico robot (Robot dreams)",
-   "director": "Pablo Berger",
-   "start": "2026-12-25T10:00+01:00",
-   "vos": true,
-   "tags": [],
-   "buy": "https://medica.popupcinema.18tickets.it/film/23057/c357bc7b-9e67-49f4-9c5e-ec50f68c010e#theater-init",
-   "info": "https://medica.popupcinema.18tickets.it/film/23057",
-   "image": "https://cdn.18tickets.net/ccb/uploads/film/playbill/23057/standard_df0e2be8-8324-4577-ad12-fbca2f6e7228.jpg",
-   "film": "https://medica.popupcinema.18tickets.it/film/23057"
+   "cinema": "lumiere",
+   "sala": "Sala Scorsese",
+   "title": "Succederà questa notte",
+   "director": "Nanni Moretti",
+   "start": "2026-12-24T22:00+01:00",
+   "vos": false,
+   "tags": [
+    "Prima visione"
+   ],
+   "ita": true,
+   "buy": "https://lumiere.cinetecabologna.18tickets.it/film/111390",
+   "info": "https://cinetecadibologna.it/programmazione/proiezione/succedera-questa-notte/?repeat=24319",
+   "image": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/11/SuccederA020notte20film.webp",
+   "film": "https://cinetecadibologna.it/programmazione/proiezione/succedera-questa-notte"
   },
   {
-   "cinema": "medica",
+   "cinema": "arlecchino",
    "sala": null,
-   "title": "Quasi nemici - L’importante e’ avere ragione (Le brio)",
-   "director": "Yvan Attal",
-   "start": "2026-12-25T12:05+01:00",
+   "title": "Jumanji: Open world",
+   "director": "Jake Kasdan",
+   "start": "2026-12-25T14:30+01:00",
    "vos": false,
    "tags": [],
-   "buy": "https://medica.popupcinema.18tickets.it/film/6591/4da89af2-9d70-4ff8-a662-499b4684b0a8#theater-init",
-   "info": "https://medica.popupcinema.18tickets.it/film/6591",
-   "image": "https://cdn.18tickets.net/ccb/uploads/film/playbill/6591/standard_6549301e-c845-4f67-ab59-a0a133d5b6c9.jpg",
-   "film": "https://medica.popupcinema.18tickets.it/film/6591"
+   "buy": "https://arlecchino.popupcinema.18tickets.it/film/142543/ef90ab49-e57f-4a05-b32c-efb1e26207e0#theater-init",
+   "info": "https://arlecchino.popupcinema.18tickets.it/film/142543",
+   "image": "https://cdn.18tickets.net/ccb/uploads/film/playbill/142543/standard_cc5b7da8-104e-46a6-bea6-03ee9d230944.jpg",
+   "film": "https://arlecchino.popupcinema.18tickets.it/film/142543"
   },
   {
    "cinema": "medica",
@@ -2354,6 +2493,22 @@
   },
   {
    "cinema": "lumiere",
+   "sala": "Sala Scorsese",
+   "title": "Un talento per il crimine",
+   "director": "Anton Corbijn",
+   "start": "2026-12-25T15:30+01:00",
+   "vos": true,
+   "tags": [
+    "Prima visione"
+   ],
+   "ita": false,
+   "buy": "https://lumiere.cinetecabologna.18tickets.it/film/117494",
+   "info": "https://cinetecadibologna.it/programmazione/proiezione/un-talento-per-il-crimine/?repeat=24334",
+   "image": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/12/Un-talento-per-il-crimine.jpg",
+   "film": "https://cinetecadibologna.it/programmazione/proiezione/un-talento-per-il-crimine"
+  },
+  {
+   "cinema": "lumiere",
    "sala": "Sala Mastroianni",
    "title": "Dune – Parte tre",
    "director": "Denis Villeneuve",
@@ -2384,6 +2539,22 @@
    "film": "https://www.circuitocinemabologna.it/film/nella-gioia-e-nel-dolore"
   },
   {
+   "cinema": "cervi",
+   "sala": null,
+   "title": "Fjord",
+   "director": "Cristian Mungiu",
+   "start": "2026-12-25T16:00+01:00",
+   "vos": true,
+   "tags": [
+    "Prima visione"
+   ],
+   "ita": false,
+   "buy": "https://cinetecabologna.18tickets.it/film/101656",
+   "info": "https://cinetecadibologna.it/programmazione/proiezione/fjord/?repeat=24346",
+   "image": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/10/coverlg.jpg",
+   "film": "https://cinetecadibologna.it/programmazione/proiezione/fjord"
+  },
+  {
    "cinema": "modernissimo",
    "sala": null,
    "title": "Frozen – Il regno di ghiaccio",
@@ -2411,6 +2582,32 @@
    "info": "https://www.circuitocinemabologna.it/film/i-swear-e-piu-forte-di-me/",
    "image": "https://www.circuitocinemabologna.it/wp-content/uploads/IS_1078-e1796313221914.jpg",
    "film": "https://www.circuitocinemabologna.it/film/i-swear-e-piu-forte-di-me"
+  },
+  {
+   "cinema": "arlecchino",
+   "sala": null,
+   "title": "Jumanji: Open world",
+   "director": "Jake Kasdan",
+   "start": "2026-12-25T17:00+01:00",
+   "vos": false,
+   "tags": [],
+   "buy": "https://arlecchino.popupcinema.18tickets.it/film/142543/78cf0f3d-97ff-44a1-a070-2d02df70efa6#theater-init",
+   "info": "https://arlecchino.popupcinema.18tickets.it/film/142543",
+   "image": "https://cdn.18tickets.net/ccb/uploads/film/playbill/142543/standard_cc5b7da8-104e-46a6-bea6-03ee9d230944.jpg",
+   "film": "https://arlecchino.popupcinema.18tickets.it/film/142543"
+  },
+  {
+   "cinema": "bristol",
+   "sala": null,
+   "title": "Hexe - Il regno delle streghe",
+   "director": "F. Veerasunthorn, J. Hand",
+   "start": "2026-12-25T17:00+01:00",
+   "vos": false,
+   "tags": [],
+   "buy": "https://bristol.popupcinema.18tickets.it/film/133665/fdb1e9f7-99be-40ed-b8e4-b4bed7c5bd5e#theater-init",
+   "info": "https://bristol.popupcinema.18tickets.it/film/133665",
+   "image": "https://cdn.18tickets.net/ccb/uploads/film/playbill/133665/standard_5c98baee-0d7a-4ea3-9025-6071aa0e71de.jpg",
+   "film": "https://bristol.popupcinema.18tickets.it/film/133665"
   },
   {
    "cinema": "galliera",
@@ -2506,6 +2703,22 @@
    "film": "https://jolly.popupcinema.18tickets.it/film/138945"
   },
   {
+   "cinema": "lumiere",
+   "sala": "Sala Scorsese",
+   "title": "Succederà questa notte",
+   "director": "Nanni Moretti",
+   "start": "2026-12-25T18:00+01:00",
+   "vos": false,
+   "tags": [
+    "Prima visione"
+   ],
+   "ita": true,
+   "buy": "https://lumiere.cinetecabologna.18tickets.it/film/111390",
+   "info": "https://cinetecadibologna.it/programmazione/proiezione/succedera-questa-notte/?repeat=24320",
+   "image": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/11/SuccederA020notte20film.webp",
+   "film": "https://cinetecadibologna.it/programmazione/proiezione/succedera-questa-notte"
+  },
+  {
    "cinema": "medica",
    "sala": null,
    "title": "Avengers: Doomsday",
@@ -2574,6 +2787,22 @@
    "film": "https://www.circuitocinemabologna.it/film/i-swear-e-piu-forte-di-me"
   },
   {
+   "cinema": "cervi",
+   "sala": null,
+   "title": "Fjord",
+   "director": "Cristian Mungiu",
+   "start": "2026-12-25T18:45+01:00",
+   "vos": true,
+   "tags": [
+    "Prima visione"
+   ],
+   "ita": false,
+   "buy": "https://cinetecabologna.18tickets.it/film/101656",
+   "info": "https://cinetecadibologna.it/programmazione/proiezione/fjord/?repeat=24347",
+   "image": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/10/coverlg.jpg",
+   "film": "https://cinetecadibologna.it/programmazione/proiezione/fjord"
+  },
+  {
    "cinema": "lumiere",
    "sala": "Sala Mastroianni",
    "title": "Dune – Parte tre",
@@ -2603,6 +2832,19 @@
    "info": "https://www.cinemateatrogalliera.it/wild-horse-nine/",
    "image": null,
    "film": "https://www.cinemateatrogalliera.it/wild-horse-nine"
+  },
+  {
+   "cinema": "bristol",
+   "sala": null,
+   "title": "Salute!",
+   "director": "Riccardo Milani",
+   "start": "2026-12-25T19:15+01:00",
+   "vos": false,
+   "tags": [],
+   "buy": "https://bristol.popupcinema.18tickets.it/film/142476/e21f19f7-80fa-41fd-96ae-56432270bd26#theater-init",
+   "info": "https://bristol.popupcinema.18tickets.it/film/142476",
+   "image": "https://cdn.18tickets.net/ccb/uploads/film/playbill/142476/standard_3947b59c-32b6-438d-a29f-7d2f15138029.jpg",
+   "film": "https://bristol.popupcinema.18tickets.it/film/142476"
   },
   {
    "cinema": "odeon",
@@ -2644,6 +2886,21 @@
    "film": "https://www.circuitocinemabologna.it/film/succedera-questa-notte-2"
   },
   {
+   "cinema": "arlecchino",
+   "sala": null,
+   "title": "Club kid",
+   "director": "Jordan Firstman",
+   "start": "2026-12-25T19:30+01:00",
+   "vos": true,
+   "tags": [
+    "V.m. 14"
+   ],
+   "buy": "https://arlecchino.popupcinema.18tickets.it/film/134392/ece57b92-0b55-4f5f-b516-ee113459c88a#theater-init",
+   "info": "https://arlecchino.popupcinema.18tickets.it/film/134392",
+   "image": "https://cdn.18tickets.net/ccb/uploads/film/playbill/134392/standard_2b4daf6f-6cef-4ade-b5ea-41be3601711c.jpg",
+   "film": "https://arlecchino.popupcinema.18tickets.it/film/134392"
+  },
+  {
    "cinema": "europa",
    "sala": null,
    "title": "Salute!",
@@ -2668,6 +2925,22 @@
    "info": "https://www.circuitocinemabologna.it/film/il-caso-marie-claire-v-o/",
    "image": "https://www.circuitocinemabologna.it/wp-content/uploads/GISELE_AU_NOM_DE_TOUTES_cMarie-Camille-Orlando-e1795685920446.jpeg",
    "film": "https://www.circuitocinemabologna.it/film/il-caso-marie-claire-v-o"
+  },
+  {
+   "cinema": "lumiere",
+   "sala": "Sala Scorsese",
+   "title": "Un talento per il crimine",
+   "director": "Anton Corbijn",
+   "start": "2026-12-25T20:00+01:00",
+   "vos": true,
+   "tags": [
+    "Prima visione"
+   ],
+   "ita": false,
+   "buy": "https://lumiere.cinetecabologna.18tickets.it/film/117494",
+   "info": "https://cinetecadibologna.it/programmazione/proiezione/un-talento-per-il-crimine/?repeat=24335",
+   "image": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/12/Un-talento-per-il-crimine.jpg",
+   "film": "https://cinetecadibologna.it/programmazione/proiezione/un-talento-per-il-crimine"
   },
   {
    "cinema": "modernissimo",
@@ -2762,6 +3035,35 @@
    "info": "https://www.circuitocinemabologna.it/film/un-talento-per-il-crimine-a-talent-for-murder/",
    "image": "https://www.circuitocinemabologna.it/wp-content/uploads/10202026_1_173156.webp",
    "film": "https://www.circuitocinemabologna.it/film/un-talento-per-il-crimine-a-talent-for-murder"
+  },
+  {
+   "cinema": "bristol",
+   "sala": null,
+   "title": "Salute!",
+   "director": "Riccardo Milani",
+   "start": "2026-12-25T21:30+01:00",
+   "vos": false,
+   "tags": [],
+   "buy": "https://bristol.popupcinema.18tickets.it/film/142476/4c30ad91-1ae5-4188-9556-1894fbe296f9#theater-init",
+   "info": "https://bristol.popupcinema.18tickets.it/film/142476",
+   "image": "https://cdn.18tickets.net/ccb/uploads/film/playbill/142476/standard_3947b59c-32b6-438d-a29f-7d2f15138029.jpg",
+   "film": "https://bristol.popupcinema.18tickets.it/film/142476"
+  },
+  {
+   "cinema": "cervi",
+   "sala": null,
+   "title": "Fjord",
+   "director": "Cristian Mungiu",
+   "start": "2026-12-25T21:30+01:00",
+   "vos": true,
+   "tags": [
+    "Prima visione"
+   ],
+   "ita": false,
+   "buy": "https://cinetecabologna.18tickets.it/film/101656",
+   "info": "https://cinetecadibologna.it/programmazione/proiezione/fjord/?repeat=24348",
+   "image": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/10/coverlg.jpg",
+   "film": "https://cinetecadibologna.it/programmazione/proiezione/fjord"
   },
   {
    "cinema": "europa",
@@ -2860,6 +3162,22 @@
    "film": "https://arlecchino.popupcinema.18tickets.it/film/43279"
   },
   {
+   "cinema": "lumiere",
+   "sala": "Sala Scorsese",
+   "title": "Succederà questa notte",
+   "director": "Nanni Moretti",
+   "start": "2026-12-25T22:00+01:00",
+   "vos": false,
+   "tags": [
+    "Prima visione"
+   ],
+   "ita": true,
+   "buy": "https://lumiere.cinetecabologna.18tickets.it/film/111390",
+   "info": "https://cinetecadibologna.it/programmazione/proiezione/succedera-questa-notte/?repeat=24321",
+   "image": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/11/SuccederA020notte20film.webp",
+   "film": "https://cinetecadibologna.it/programmazione/proiezione/succedera-questa-notte"
+  },
+  {
    "cinema": "modernissimo",
    "sala": null,
    "title": "Il grande Lebowski",
@@ -2887,6 +3205,19 @@
    "film": "https://medica.popupcinema.18tickets.it/film/24918"
   },
   {
+   "cinema": "arlecchino",
+   "sala": null,
+   "title": "You can see everything",
+   "director": "Nathan Fielder, Lance Oppenheim",
+   "start": "2026-12-26T10:30+01:00",
+   "vos": true,
+   "tags": [],
+   "buy": "https://arlecchino.popupcinema.18tickets.it/film/124326/39dd74cb-d382-481f-ac10-3cff0110fce7#theater-init",
+   "info": "https://arlecchino.popupcinema.18tickets.it/film/124326",
+   "image": "https://cdn.18tickets.net/ccb/uploads/film/playbill/124326/standard_f364dca4-462a-480e-9acb-69fa41858838.jpg",
+   "film": "https://arlecchino.popupcinema.18tickets.it/film/124326"
+  },
+  {
    "cinema": "modernissimo",
    "sala": null,
    "title": "A qualcuno piace caldo",
@@ -2901,6 +3232,45 @@
    "info": "https://cinetecadibologna.it/programmazione/proiezione/a-qualcuno-piace-caldo/?repeat=23807",
    "image": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2021/12/A-qualcuno-piace-caldo.jpg",
    "film": "https://cinetecadibologna.it/programmazione/proiezione/a-qualcuno-piace-caldo"
+  },
+  {
+   "cinema": "medica",
+   "sala": null,
+   "title": "Arco - Un’amicizia per salvare il futuro",
+   "director": "Ugo Bienvenu",
+   "start": "2026-12-26T11:35+01:00",
+   "vos": false,
+   "tags": [],
+   "buy": "https://medica.popupcinema.18tickets.it/film/61329/9c11720f-b393-4a34-92a2-7ebe3c5bc344#theater-init",
+   "info": "https://medica.popupcinema.18tickets.it/film/61329",
+   "image": "https://cdn.18tickets.net/ccb/uploads/film/playbill/61329/standard_5a8c6dd5-693d-46de-a263-0af75e00199e.jpg",
+   "film": "https://medica.popupcinema.18tickets.it/film/61329"
+  },
+  {
+   "cinema": "arlecchino",
+   "sala": null,
+   "title": "Jumanji: Open world",
+   "director": "Jake Kasdan",
+   "start": "2026-12-26T14:30+01:00",
+   "vos": true,
+   "tags": [],
+   "buy": "https://arlecchino.popupcinema.18tickets.it/film/142575/28bd8396-b5b1-4f26-99a0-fb31de84c4ee#theater-init",
+   "info": "https://arlecchino.popupcinema.18tickets.it/film/142575",
+   "image": "https://cdn.18tickets.net/ccb/uploads/film/playbill/142575/standard_5ea1c697-6d8e-431e-b6b3-2b49981c13d1.jpg",
+   "film": "https://arlecchino.popupcinema.18tickets.it/film/142575"
+  },
+  {
+   "cinema": "bristol",
+   "sala": null,
+   "title": "Hexe - Il regno delle streghe",
+   "director": "F. Veerasunthorn, J. Hand",
+   "start": "2026-12-26T14:45+01:00",
+   "vos": false,
+   "tags": [],
+   "buy": "https://bristol.popupcinema.18tickets.it/film/133665/0b73abaa-a455-44a2-baeb-155d3146ac3b#theater-init",
+   "info": "https://bristol.popupcinema.18tickets.it/film/133665",
+   "image": "https://cdn.18tickets.net/ccb/uploads/film/playbill/133665/standard_5c98baee-0d7a-4ea3-9025-6071aa0e71de.jpg",
+   "film": "https://bristol.popupcinema.18tickets.it/film/133665"
   },
   {
    "cinema": "medica",
@@ -3023,6 +3393,22 @@
   },
   {
    "cinema": "lumiere",
+   "sala": "Sala Scorsese",
+   "title": "Succederà questa notte",
+   "director": "Nanni Moretti",
+   "start": "2026-12-26T15:30+01:00",
+   "vos": false,
+   "tags": [
+    "Prima visione"
+   ],
+   "ita": true,
+   "buy": "https://lumiere.cinetecabologna.18tickets.it/film/111390",
+   "info": "https://cinetecadibologna.it/programmazione/proiezione/succedera-questa-notte/?repeat=24322",
+   "image": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/11/SuccederA020notte20film.webp",
+   "film": "https://cinetecadibologna.it/programmazione/proiezione/succedera-questa-notte"
+  },
+  {
+   "cinema": "lumiere",
    "sala": "Sala Mastroianni",
    "title": "Dune – Parte tre",
    "director": "Denis Villeneuve",
@@ -3053,6 +3439,22 @@
    "film": "https://www.circuitocinemabologna.it/film/nella-gioia-e-nel-dolore"
   },
   {
+   "cinema": "cervi",
+   "sala": null,
+   "title": "Fjord",
+   "director": "Cristian Mungiu",
+   "start": "2026-12-26T16:00+01:00",
+   "vos": true,
+   "tags": [
+    "Prima visione"
+   ],
+   "ita": false,
+   "buy": "https://cinetecabologna.18tickets.it/film/101656",
+   "info": "https://cinetecadibologna.it/programmazione/proiezione/fjord/?repeat=24349",
+   "image": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/10/coverlg.jpg",
+   "film": "https://cinetecadibologna.it/programmazione/proiezione/fjord"
+  },
+  {
    "cinema": "modernissimo",
    "sala": null,
    "title": "Gli Aristogatti",
@@ -3080,6 +3482,32 @@
    "info": "https://www.circuitocinemabologna.it/film/i-swear-e-piu-forte-di-me/",
    "image": "https://www.circuitocinemabologna.it/wp-content/uploads/IS_1078-e1796313221914.jpg",
    "film": "https://www.circuitocinemabologna.it/film/i-swear-e-piu-forte-di-me"
+  },
+  {
+   "cinema": "arlecchino",
+   "sala": null,
+   "title": "Jumanji: Open world",
+   "director": "Jake Kasdan",
+   "start": "2026-12-26T17:00+01:00",
+   "vos": false,
+   "tags": [],
+   "buy": "https://arlecchino.popupcinema.18tickets.it/film/142543/1c485d92-a3be-4aee-b957-f12c809dbfb7#theater-init",
+   "info": "https://arlecchino.popupcinema.18tickets.it/film/142543",
+   "image": "https://cdn.18tickets.net/ccb/uploads/film/playbill/142543/standard_cc5b7da8-104e-46a6-bea6-03ee9d230944.jpg",
+   "film": "https://arlecchino.popupcinema.18tickets.it/film/142543"
+  },
+  {
+   "cinema": "bristol",
+   "sala": null,
+   "title": "Salute!",
+   "director": "Riccardo Milani",
+   "start": "2026-12-26T17:00+01:00",
+   "vos": false,
+   "tags": [],
+   "buy": "https://bristol.popupcinema.18tickets.it/film/142476/0b61a15c-eca0-46c0-bb65-5d3881ec415a#theater-init",
+   "info": "https://bristol.popupcinema.18tickets.it/film/142476",
+   "image": "https://cdn.18tickets.net/ccb/uploads/film/playbill/142476/standard_3947b59c-32b6-438d-a29f-7d2f15138029.jpg",
+   "film": "https://bristol.popupcinema.18tickets.it/film/142476"
   },
   {
    "cinema": "galliera",
@@ -3189,6 +3617,22 @@
    "film": "https://jolly.popupcinema.18tickets.it/film/138946"
   },
   {
+   "cinema": "lumiere",
+   "sala": "Sala Scorsese",
+   "title": "Un talento per il crimine",
+   "director": "Anton Corbijn",
+   "start": "2026-12-26T18:00+01:00",
+   "vos": true,
+   "tags": [
+    "Prima visione"
+   ],
+   "ita": false,
+   "buy": "https://lumiere.cinetecabologna.18tickets.it/film/117494",
+   "info": "https://cinetecadibologna.it/programmazione/proiezione/un-talento-per-il-crimine/?repeat=24336",
+   "image": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/12/Un-talento-per-il-crimine.jpg",
+   "film": "https://cinetecadibologna.it/programmazione/proiezione/un-talento-per-il-crimine"
+  },
+  {
    "cinema": "medica",
    "sala": null,
    "title": "Avengers: Doomsday",
@@ -3241,6 +3685,22 @@
    "film": "https://www.circuitocinemabologna.it/film/i-swear-e-piu-forte-di-me"
   },
   {
+   "cinema": "cervi",
+   "sala": null,
+   "title": "Fjord",
+   "director": "Cristian Mungiu",
+   "start": "2026-12-26T18:45+01:00",
+   "vos": true,
+   "tags": [
+    "Prima visione"
+   ],
+   "ita": false,
+   "buy": "https://cinetecabologna.18tickets.it/film/101656",
+   "info": "https://cinetecadibologna.it/programmazione/proiezione/fjord/?repeat=24350",
+   "image": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/10/coverlg.jpg",
+   "film": "https://cinetecadibologna.it/programmazione/proiezione/fjord"
+  },
+  {
    "cinema": "lumiere",
    "sala": "Sala Mastroianni",
    "title": "Dune – Parte tre",
@@ -3257,6 +3717,19 @@
    "info": "https://cinetecadibologna.it/programmazione/proiezione/dune-parte-tre/?repeat=24303",
    "image": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/11/Dune-Parte-Tre.jpg",
    "film": "https://cinetecadibologna.it/programmazione/proiezione/dune-parte-tre"
+  },
+  {
+   "cinema": "bristol",
+   "sala": null,
+   "title": "Salute!",
+   "director": "Riccardo Milani",
+   "start": "2026-12-26T19:15+01:00",
+   "vos": false,
+   "tags": [],
+   "buy": "https://bristol.popupcinema.18tickets.it/film/142476/91a62dad-624e-42ca-a8ec-40a219c7beee#theater-init",
+   "info": "https://bristol.popupcinema.18tickets.it/film/142476",
+   "image": "https://cdn.18tickets.net/ccb/uploads/film/playbill/142476/standard_3947b59c-32b6-438d-a29f-7d2f15138029.jpg",
+   "film": "https://bristol.popupcinema.18tickets.it/film/142476"
   },
   {
    "cinema": "galliera",
@@ -3311,6 +3784,21 @@
    "film": "https://www.circuitocinemabologna.it/film/succedera-questa-notte-2"
   },
   {
+   "cinema": "arlecchino",
+   "sala": null,
+   "title": "Club kid",
+   "director": "Jordan Firstman",
+   "start": "2026-12-26T19:30+01:00",
+   "vos": true,
+   "tags": [
+    "V.m. 14"
+   ],
+   "buy": "https://arlecchino.popupcinema.18tickets.it/film/134392/278f0041-c669-42eb-bb85-c6886f5e9aae#theater-init",
+   "info": "https://arlecchino.popupcinema.18tickets.it/film/134392",
+   "image": "https://cdn.18tickets.net/ccb/uploads/film/playbill/134392/standard_2b4daf6f-6cef-4ade-b5ea-41be3601711c.jpg",
+   "film": "https://arlecchino.popupcinema.18tickets.it/film/134392"
+  },
+  {
    "cinema": "europa",
    "sala": null,
    "title": "Salute!",
@@ -3335,6 +3823,22 @@
    "info": "https://www.circuitocinemabologna.it/film/il-caso-marie-claire-v-o/",
    "image": "https://www.circuitocinemabologna.it/wp-content/uploads/GISELE_AU_NOM_DE_TOUTES_cMarie-Camille-Orlando-e1795685920446.jpeg",
    "film": "https://www.circuitocinemabologna.it/film/il-caso-marie-claire-v-o"
+  },
+  {
+   "cinema": "lumiere",
+   "sala": "Sala Scorsese",
+   "title": "Succederà questa notte",
+   "director": "Nanni Moretti",
+   "start": "2026-12-26T20:00+01:00",
+   "vos": false,
+   "tags": [
+    "Prima visione"
+   ],
+   "ita": true,
+   "buy": "https://lumiere.cinetecabologna.18tickets.it/film/111390",
+   "info": "https://cinetecadibologna.it/programmazione/proiezione/succedera-questa-notte/?repeat=24323",
+   "image": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/11/SuccederA020notte20film.webp",
+   "film": "https://cinetecadibologna.it/programmazione/proiezione/succedera-questa-notte"
   },
   {
    "cinema": "modernissimo",
@@ -3427,6 +3931,35 @@
    "info": "https://www.circuitocinemabologna.it/film/un-talento-per-il-crimine-a-talent-for-murder/",
    "image": "https://www.circuitocinemabologna.it/wp-content/uploads/10202026_1_173156.webp",
    "film": "https://www.circuitocinemabologna.it/film/un-talento-per-il-crimine-a-talent-for-murder"
+  },
+  {
+   "cinema": "bristol",
+   "sala": null,
+   "title": "Salute!",
+   "director": "Riccardo Milani",
+   "start": "2026-12-26T21:30+01:00",
+   "vos": false,
+   "tags": [],
+   "buy": "https://bristol.popupcinema.18tickets.it/film/142476/ebf8d9e3-58b6-4636-a734-a66a65dcd17f#theater-init",
+   "info": "https://bristol.popupcinema.18tickets.it/film/142476",
+   "image": "https://cdn.18tickets.net/ccb/uploads/film/playbill/142476/standard_3947b59c-32b6-438d-a29f-7d2f15138029.jpg",
+   "film": "https://bristol.popupcinema.18tickets.it/film/142476"
+  },
+  {
+   "cinema": "cervi",
+   "sala": null,
+   "title": "Fjord",
+   "director": "Cristian Mungiu",
+   "start": "2026-12-26T21:30+01:00",
+   "vos": true,
+   "tags": [
+    "Prima visione"
+   ],
+   "ita": false,
+   "buy": "https://cinetecabologna.18tickets.it/film/101656",
+   "info": "https://cinetecadibologna.it/programmazione/proiezione/fjord/?repeat=24351",
+   "image": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/10/coverlg.jpg",
+   "film": "https://cinetecadibologna.it/programmazione/proiezione/fjord"
   },
   {
    "cinema": "europa",
@@ -3532,7 +4065,7 @@
    "sala": null,
    "title": "Backrooms - Everything must go edition",
    "director": "Kane Parsons",
-   "start": "2026-12-26T22:15+01:00",
+   "start": "2026-12-26T22:00+01:00",
    "vos": true,
    "tags": [
     "V.m. 14"
@@ -3541,6 +4074,35 @@
    "info": "https://arlecchino.popupcinema.18tickets.it/film/95550",
    "image": "https://cdn.18tickets.net/ccb/uploads/film/playbill/95550/standard_a76bcf8a-6cec-4bc4-96f3-24a9fd198371.jpg",
    "film": "https://arlecchino.popupcinema.18tickets.it/film/95550"
+  },
+  {
+   "cinema": "lumiere",
+   "sala": "Sala Scorsese",
+   "title": "Un talento per il crimine",
+   "director": "Anton Corbijn",
+   "start": "2026-12-26T22:00+01:00",
+   "vos": true,
+   "tags": [
+    "Prima visione"
+   ],
+   "ita": false,
+   "buy": "https://lumiere.cinetecabologna.18tickets.it/film/117494",
+   "info": "https://cinetecadibologna.it/programmazione/proiezione/un-talento-per-il-crimine/?repeat=24337",
+   "image": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/12/Un-talento-per-il-crimine.jpg",
+   "film": "https://cinetecadibologna.it/programmazione/proiezione/un-talento-per-il-crimine"
+  },
+  {
+   "cinema": "jolly",
+   "sala": null,
+   "title": "Dune - Parte tre",
+   "director": "Denis Villeneuve",
+   "start": "2026-12-27T10:00+01:00",
+   "vos": true,
+   "tags": [],
+   "buy": "https://jolly.popupcinema.18tickets.it/film/138946/ff3b1abf-8304-4c68-a642-0041a836934c#theater-init",
+   "info": "https://jolly.popupcinema.18tickets.it/film/138946",
+   "image": "https://cdn.18tickets.net/ccb/uploads/film/playbill/138946/standard_1adec7c2-0121-4acf-accc-3db64f5201ad.jpg",
+   "film": "https://jolly.popupcinema.18tickets.it/film/138946"
   },
   {
    "cinema": "medica",
@@ -3554,6 +4116,19 @@
    "info": "https://medica.popupcinema.18tickets.it/film/117165",
    "image": "https://cdn.18tickets.net/ccb/uploads/film/playbill/117165/standard_42fcade6-7ec7-4729-9584-5284df4bbd7f.jpg",
    "film": "https://medica.popupcinema.18tickets.it/film/117165"
+  },
+  {
+   "cinema": "arlecchino",
+   "sala": null,
+   "title": "Original version: The invite - Il piacere e’ tutto nostro",
+   "director": "Olivia Wilde",
+   "start": "2026-12-27T10:30+01:00",
+   "vos": true,
+   "tags": [],
+   "buy": "https://arlecchino.popupcinema.18tickets.it/film/104592/debfb930-0f4e-4491-8e69-2872970ebba1#theater-init",
+   "info": "https://arlecchino.popupcinema.18tickets.it/film/104592",
+   "image": "https://cdn.18tickets.net/ccb/uploads/film/playbill/104592/standard_e9fbef15-6cdb-43ab-9744-ede93b5c0c37.jpg",
+   "film": "https://arlecchino.popupcinema.18tickets.it/film/104592"
   },
   {
    "cinema": "lumiere",
@@ -3585,6 +4160,48 @@
    "info": "https://cinetecadibologna.it/programmazione/proiezione/notting-hill/?repeat=23813",
    "image": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2022/06/notting-hill.jpeg",
    "film": "https://cinetecadibologna.it/programmazione/proiezione/notting-hill"
+  },
+  {
+   "cinema": "lumiere",
+   "sala": "Sala Scorsese",
+   "title": "Succederà questa notte",
+   "director": "Nanni Moretti",
+   "start": "2026-12-27T11:00+01:00",
+   "vos": false,
+   "tags": [
+    "Prima visione"
+   ],
+   "ita": true,
+   "buy": "https://lumiere.cinetecabologna.18tickets.it/film/111390",
+   "info": "https://cinetecadibologna.it/programmazione/proiezione/succedera-questa-notte/?repeat=24324",
+   "image": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/11/SuccederA020notte20film.webp",
+   "film": "https://cinetecadibologna.it/programmazione/proiezione/succedera-questa-notte"
+  },
+  {
+   "cinema": "arlecchino",
+   "sala": null,
+   "title": "Jumanji: Open world",
+   "director": "Jake Kasdan",
+   "start": "2026-12-27T14:30+01:00",
+   "vos": false,
+   "tags": [],
+   "buy": "https://arlecchino.popupcinema.18tickets.it/film/142543/14d2324f-fba6-4b5f-8b9c-4857660e458d#theater-init",
+   "info": "https://arlecchino.popupcinema.18tickets.it/film/142543",
+   "image": "https://cdn.18tickets.net/ccb/uploads/film/playbill/142543/standard_cc5b7da8-104e-46a6-bea6-03ee9d230944.jpg",
+   "film": "https://arlecchino.popupcinema.18tickets.it/film/142543"
+  },
+  {
+   "cinema": "bristol",
+   "sala": null,
+   "title": "Hexe - Il regno delle streghe",
+   "director": "F. Veerasunthorn, J. Hand",
+   "start": "2026-12-27T14:45+01:00",
+   "vos": false,
+   "tags": [],
+   "buy": "https://bristol.popupcinema.18tickets.it/film/133665/05771c31-f680-4095-87fc-c68ad9af1731#theater-init",
+   "info": "https://bristol.popupcinema.18tickets.it/film/133665",
+   "image": "https://cdn.18tickets.net/ccb/uploads/film/playbill/133665/standard_5c98baee-0d7a-4ea3-9025-6071aa0e71de.jpg",
+   "film": "https://bristol.popupcinema.18tickets.it/film/133665"
   },
   {
    "cinema": "medica",
@@ -3705,6 +4322,22 @@
   },
   {
    "cinema": "lumiere",
+   "sala": "Sala Scorsese",
+   "title": "Un talento per il crimine",
+   "director": "Anton Corbijn",
+   "start": "2026-12-27T15:30+01:00",
+   "vos": true,
+   "tags": [
+    "Prima visione"
+   ],
+   "ita": false,
+   "buy": "https://lumiere.cinetecabologna.18tickets.it/film/117494",
+   "info": "https://cinetecadibologna.it/programmazione/proiezione/un-talento-per-il-crimine/?repeat=24338",
+   "image": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/12/Un-talento-per-il-crimine.jpg",
+   "film": "https://cinetecadibologna.it/programmazione/proiezione/un-talento-per-il-crimine"
+  },
+  {
+   "cinema": "lumiere",
    "sala": "Sala Mastroianni",
    "title": "Dune – Parte tre",
    "director": "Denis Villeneuve",
@@ -3735,6 +4368,22 @@
    "film": "https://www.circuitocinemabologna.it/film/nella-gioia-e-nel-dolore"
   },
   {
+   "cinema": "cervi",
+   "sala": null,
+   "title": "Fjord",
+   "director": "Cristian Mungiu",
+   "start": "2026-12-27T16:00+01:00",
+   "vos": true,
+   "tags": [
+    "Prima visione"
+   ],
+   "ita": false,
+   "buy": "https://cinetecabologna.18tickets.it/film/101656",
+   "info": "https://cinetecadibologna.it/programmazione/proiezione/fjord/?repeat=24352",
+   "image": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/10/coverlg.jpg",
+   "film": "https://cinetecadibologna.it/programmazione/proiezione/fjord"
+  },
+  {
    "cinema": "modernissimo",
    "sala": null,
    "title": "Il gatto col cappello",
@@ -3762,6 +4411,32 @@
    "info": "https://www.circuitocinemabologna.it/film/i-swear-e-piu-forte-di-me/",
    "image": "https://www.circuitocinemabologna.it/wp-content/uploads/IS_1078-e1796313221914.jpg",
    "film": "https://www.circuitocinemabologna.it/film/i-swear-e-piu-forte-di-me"
+  },
+  {
+   "cinema": "arlecchino",
+   "sala": null,
+   "title": "Jumanji: Open world",
+   "director": "Jake Kasdan",
+   "start": "2026-12-27T17:00+01:00",
+   "vos": false,
+   "tags": [],
+   "buy": "https://arlecchino.popupcinema.18tickets.it/film/142543/646ad6a7-b6e6-4034-8fc0-c3e7ec3a1504#theater-init",
+   "info": "https://arlecchino.popupcinema.18tickets.it/film/142543",
+   "image": "https://cdn.18tickets.net/ccb/uploads/film/playbill/142543/standard_cc5b7da8-104e-46a6-bea6-03ee9d230944.jpg",
+   "film": "https://arlecchino.popupcinema.18tickets.it/film/142543"
+  },
+  {
+   "cinema": "bristol",
+   "sala": null,
+   "title": "Salute!",
+   "director": "Riccardo Milani",
+   "start": "2026-12-27T17:00+01:00",
+   "vos": false,
+   "tags": [],
+   "buy": "https://bristol.popupcinema.18tickets.it/film/142476/bae12604-ce5e-4a73-8ba3-dd680e6a9f0d#theater-init",
+   "info": "https://bristol.popupcinema.18tickets.it/film/142476",
+   "image": "https://cdn.18tickets.net/ccb/uploads/film/playbill/142476/standard_3947b59c-32b6-438d-a29f-7d2f15138029.jpg",
+   "film": "https://bristol.popupcinema.18tickets.it/film/142476"
   },
   {
    "cinema": "odeon",
@@ -3844,15 +4519,31 @@
   {
    "cinema": "jolly",
    "sala": null,
-   "title": "Dune – Parte tre",
+   "title": "Dune - Parte tre",
    "director": "Denis Villeneuve",
    "start": "2026-12-27T18:00+01:00",
-   "vos": false,
+   "vos": true,
    "tags": [],
-   "buy": "https://jolly.popupcinema.18tickets.it/film/138945/e34ffc4b-2c90-4815-beba-d4c89c44b410#theater-init",
-   "info": "https://jolly.popupcinema.18tickets.it/film/138945",
-   "image": "https://cdn.18tickets.net/ccb/uploads/film/playbill/138945/standard_fd640acf-3eb3-4cdd-82fc-d14f1fa51995.jpg",
-   "film": "https://jolly.popupcinema.18tickets.it/film/138945"
+   "buy": "https://jolly.popupcinema.18tickets.it/film/138946/80e740e7-7078-43f6-9ccc-2cf85b9a55e0#theater-init",
+   "info": "https://jolly.popupcinema.18tickets.it/film/138946",
+   "image": "https://cdn.18tickets.net/ccb/uploads/film/playbill/138946/standard_1adec7c2-0121-4acf-accc-3db64f5201ad.jpg",
+   "film": "https://jolly.popupcinema.18tickets.it/film/138946"
+  },
+  {
+   "cinema": "lumiere",
+   "sala": "Sala Scorsese",
+   "title": "Succederà questa notte",
+   "director": "Nanni Moretti",
+   "start": "2026-12-27T18:00+01:00",
+   "vos": false,
+   "tags": [
+    "Prima visione"
+   ],
+   "ita": true,
+   "buy": "https://lumiere.cinetecabologna.18tickets.it/film/111390",
+   "info": "https://cinetecadibologna.it/programmazione/proiezione/succedera-questa-notte/?repeat=24325",
+   "image": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/11/SuccederA020notte20film.webp",
+   "film": "https://cinetecadibologna.it/programmazione/proiezione/succedera-questa-notte"
   },
   {
    "cinema": "medica",
@@ -3923,6 +4614,22 @@
    "film": "https://www.circuitocinemabologna.it/film/i-swear-e-piu-forte-di-me"
   },
   {
+   "cinema": "cervi",
+   "sala": null,
+   "title": "Fjord",
+   "director": "Cristian Mungiu",
+   "start": "2026-12-27T18:45+01:00",
+   "vos": true,
+   "tags": [
+    "Prima visione"
+   ],
+   "ita": false,
+   "buy": "https://cinetecabologna.18tickets.it/film/101656",
+   "info": "https://cinetecadibologna.it/programmazione/proiezione/fjord/?repeat=24353",
+   "image": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/10/coverlg.jpg",
+   "film": "https://cinetecadibologna.it/programmazione/proiezione/fjord"
+  },
+  {
    "cinema": "lumiere",
    "sala": "Sala Mastroianni",
    "title": "Dune – Parte tre",
@@ -3939,6 +4646,19 @@
    "info": "https://cinetecadibologna.it/programmazione/proiezione/dune-parte-tre/?repeat=24307",
    "image": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/11/Dune-Parte-Tre.jpg",
    "film": "https://cinetecadibologna.it/programmazione/proiezione/dune-parte-tre"
+  },
+  {
+   "cinema": "bristol",
+   "sala": null,
+   "title": "Salute!",
+   "director": "Riccardo Milani",
+   "start": "2026-12-27T19:15+01:00",
+   "vos": false,
+   "tags": [],
+   "buy": "https://bristol.popupcinema.18tickets.it/film/142476/f4259052-755c-4795-b58b-eeefb6aa8a5b#theater-init",
+   "info": "https://bristol.popupcinema.18tickets.it/film/142476",
+   "image": "https://cdn.18tickets.net/ccb/uploads/film/playbill/142476/standard_3947b59c-32b6-438d-a29f-7d2f15138029.jpg",
+   "film": "https://bristol.popupcinema.18tickets.it/film/142476"
   },
   {
    "cinema": "arlecchino",
@@ -4030,6 +4750,22 @@
    "info": "https://www.cinemateatrogalliera.it/calle-malaga/",
    "image": null,
    "film": "https://www.cinemateatrogalliera.it/calle-malaga"
+  },
+  {
+   "cinema": "lumiere",
+   "sala": "Sala Scorsese",
+   "title": "Un talento per il crimine",
+   "director": "Anton Corbijn",
+   "start": "2026-12-27T20:00+01:00",
+   "vos": true,
+   "tags": [
+    "Prima visione"
+   ],
+   "ita": false,
+   "buy": "https://lumiere.cinetecabologna.18tickets.it/film/117494",
+   "info": "https://cinetecadibologna.it/programmazione/proiezione/un-talento-per-il-crimine/?repeat=24339",
+   "image": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/12/Un-talento-per-il-crimine.jpg",
+   "film": "https://cinetecadibologna.it/programmazione/proiezione/un-talento-per-il-crimine"
   },
   {
    "cinema": "modernissimo",
@@ -4127,6 +4863,35 @@
    "film": "https://www.circuitocinemabologna.it/film/un-talento-per-il-crimine-a-talent-for-murder-v-o"
   },
   {
+   "cinema": "bristol",
+   "sala": null,
+   "title": "Salute!",
+   "director": "Riccardo Milani",
+   "start": "2026-12-27T21:30+01:00",
+   "vos": false,
+   "tags": [],
+   "buy": "https://bristol.popupcinema.18tickets.it/film/142476/8b4782c6-9741-4634-b145-263afd1e1502#theater-init",
+   "info": "https://bristol.popupcinema.18tickets.it/film/142476",
+   "image": "https://cdn.18tickets.net/ccb/uploads/film/playbill/142476/standard_3947b59c-32b6-438d-a29f-7d2f15138029.jpg",
+   "film": "https://bristol.popupcinema.18tickets.it/film/142476"
+  },
+  {
+   "cinema": "cervi",
+   "sala": null,
+   "title": "Fjord",
+   "director": "Cristian Mungiu",
+   "start": "2026-12-27T21:30+01:00",
+   "vos": true,
+   "tags": [
+    "Prima visione"
+   ],
+   "ita": false,
+   "buy": "https://cinetecabologna.18tickets.it/film/101656",
+   "info": "https://cinetecadibologna.it/programmazione/proiezione/fjord/?repeat=24354",
+   "image": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/10/coverlg.jpg",
+   "film": "https://cinetecadibologna.it/programmazione/proiezione/fjord"
+  },
+  {
    "cinema": "europa",
    "sala": null,
    "title": "Salute!",
@@ -4210,6 +4975,22 @@
    "film": "https://cinetecadibologna.it/programmazione/proiezione/dune-parte-tre"
   },
   {
+   "cinema": "lumiere",
+   "sala": "Sala Scorsese",
+   "title": "Succederà questa notte",
+   "director": "Nanni Moretti",
+   "start": "2026-12-27T22:00+01:00",
+   "vos": false,
+   "tags": [
+    "Prima visione"
+   ],
+   "ita": true,
+   "buy": "https://lumiere.cinetecabologna.18tickets.it/film/111390",
+   "info": "https://cinetecadibologna.it/programmazione/proiezione/succedera-questa-notte/?repeat=24326",
+   "image": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/11/SuccederA020notte20film.webp",
+   "film": "https://cinetecadibologna.it/programmazione/proiezione/succedera-questa-notte"
+  },
+  {
    "cinema": "modernissimo",
    "sala": null,
    "title": "The Rocky Horror Picture Show",
@@ -4224,6 +5005,34 @@
    "info": "https://cinetecadibologna.it/programmazione/proiezione/the-rocky-horror-picture-show/?repeat=23816",
    "image": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2023/09/dicembre_15_venerdi_the_rocky_horror_pictures_show.jpg",
    "film": "https://cinetecadibologna.it/programmazione/proiezione/the-rocky-horror-picture-show"
+  },
+  {
+   "cinema": "arlecchino",
+   "sala": null,
+   "title": "Club kid",
+   "director": "Jordan Firstman",
+   "start": "2026-12-27T22:45+01:00",
+   "vos": true,
+   "tags": [
+    "V.m. 14"
+   ],
+   "buy": "https://arlecchino.popupcinema.18tickets.it/film/134392/28945352-61cf-4891-b59a-dc639e32e063#theater-init",
+   "info": "https://arlecchino.popupcinema.18tickets.it/film/134392",
+   "image": "https://cdn.18tickets.net/ccb/uploads/film/playbill/134392/standard_2b4daf6f-6cef-4ade-b5ea-41be3601711c.jpg",
+   "film": "https://arlecchino.popupcinema.18tickets.it/film/134392"
+  },
+  {
+   "cinema": "arlecchino",
+   "sala": null,
+   "title": "Primetime",
+   "director": "Lance Oppenheim",
+   "start": "2026-12-28T10:00+01:00",
+   "vos": true,
+   "tags": [],
+   "buy": "https://arlecchino.popupcinema.18tickets.it/film/117199/5cc05b78-81f0-4b98-aad1-2844c8f4a30e#theater-init",
+   "info": "https://arlecchino.popupcinema.18tickets.it/film/117199",
+   "image": "https://cdn.18tickets.net/ccb/uploads/film/playbill/117199/standard_726065af-2010-4981-8d35-56804a9ba2b5.jpg",
+   "film": "https://arlecchino.popupcinema.18tickets.it/film/117199"
   },
   {
    "cinema": "medica",
@@ -4250,6 +5059,32 @@
    "info": "https://medica.popupcinema.18tickets.it/film/24918",
    "image": "https://cdn.18tickets.net/ccb/uploads/film/playbill/24918/standard_35778e47-ac8d-4025-be43-9a80f75f268e.jpg",
    "film": "https://medica.popupcinema.18tickets.it/film/24918"
+  },
+  {
+   "cinema": "arlecchino",
+   "sala": null,
+   "title": "Jumanji: Open world",
+   "director": "Jake Kasdan",
+   "start": "2026-12-28T14:30+01:00",
+   "vos": true,
+   "tags": [],
+   "buy": "https://arlecchino.popupcinema.18tickets.it/film/142575/f9ac6fde-6472-4bd1-bb7f-a86de339770c#theater-init",
+   "info": "https://arlecchino.popupcinema.18tickets.it/film/142575",
+   "image": "https://cdn.18tickets.net/ccb/uploads/film/playbill/142575/standard_5ea1c697-6d8e-431e-b6b3-2b49981c13d1.jpg",
+   "film": "https://arlecchino.popupcinema.18tickets.it/film/142575"
+  },
+  {
+   "cinema": "bristol",
+   "sala": null,
+   "title": "Hexe - Il regno delle streghe",
+   "director": "F. Veerasunthorn, J. Hand",
+   "start": "2026-12-28T14:45+01:00",
+   "vos": false,
+   "tags": [],
+   "buy": "https://bristol.popupcinema.18tickets.it/film/133665/ef1eb6e3-3405-4f74-b90a-c0016d54756f#theater-init",
+   "info": "https://bristol.popupcinema.18tickets.it/film/133665",
+   "image": "https://cdn.18tickets.net/ccb/uploads/film/playbill/133665/standard_5c98baee-0d7a-4ea3-9025-6071aa0e71de.jpg",
+   "film": "https://bristol.popupcinema.18tickets.it/film/133665"
   },
   {
    "cinema": "medica",
@@ -4416,6 +5251,22 @@
    "film": "https://www.circuitocinemabologna.it/film/nella-gioia-e-nel-dolore"
   },
   {
+   "cinema": "cervi",
+   "sala": null,
+   "title": "Fjord",
+   "director": "Cristian Mungiu",
+   "start": "2026-12-28T16:00+01:00",
+   "vos": true,
+   "tags": [
+    "Prima visione"
+   ],
+   "ita": false,
+   "buy": "https://cinetecabologna.18tickets.it/film/101656",
+   "info": "https://cinetecadibologna.it/programmazione/proiezione/fjord/?repeat=24355",
+   "image": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/10/coverlg.jpg",
+   "film": "https://cinetecadibologna.it/programmazione/proiezione/fjord"
+  },
+  {
    "cinema": "roma",
    "sala": null,
    "title": "I Swear – È più forte di me",
@@ -4427,6 +5278,32 @@
    "info": "https://www.circuitocinemabologna.it/film/i-swear-e-piu-forte-di-me/",
    "image": "https://www.circuitocinemabologna.it/wp-content/uploads/IS_1078-e1796313221914.jpg",
    "film": "https://www.circuitocinemabologna.it/film/i-swear-e-piu-forte-di-me"
+  },
+  {
+   "cinema": "arlecchino",
+   "sala": null,
+   "title": "Jumanji: Open world",
+   "director": "Jake Kasdan",
+   "start": "2026-12-28T17:00+01:00",
+   "vos": false,
+   "tags": [],
+   "buy": "https://arlecchino.popupcinema.18tickets.it/film/142543/46e6bb10-fdb8-46f0-99c6-765e3e7005c7#theater-init",
+   "info": "https://arlecchino.popupcinema.18tickets.it/film/142543",
+   "image": "https://cdn.18tickets.net/ccb/uploads/film/playbill/142543/standard_cc5b7da8-104e-46a6-bea6-03ee9d230944.jpg",
+   "film": "https://arlecchino.popupcinema.18tickets.it/film/142543"
+  },
+  {
+   "cinema": "bristol",
+   "sala": null,
+   "title": "Salute!",
+   "director": "Riccardo Milani",
+   "start": "2026-12-28T17:00+01:00",
+   "vos": false,
+   "tags": [],
+   "buy": "https://bristol.popupcinema.18tickets.it/film/142476/fe171a5e-2d51-4a4d-b43b-f2be5819aa10#theater-init",
+   "info": "https://bristol.popupcinema.18tickets.it/film/142476",
+   "image": "https://cdn.18tickets.net/ccb/uploads/film/playbill/142476/standard_3947b59c-32b6-438d-a29f-7d2f15138029.jpg",
+   "film": "https://bristol.popupcinema.18tickets.it/film/142476"
   },
   {
    "cinema": "odeon",
@@ -4536,6 +5413,22 @@
    "film": "https://jolly.popupcinema.18tickets.it/film/138946"
   },
   {
+   "cinema": "lumiere",
+   "sala": "Sala Scorsese",
+   "title": "Succederà questa notte",
+   "director": "Nanni Moretti",
+   "start": "2026-12-28T18:00+01:00",
+   "vos": false,
+   "tags": [
+    "Prima visione"
+   ],
+   "ita": true,
+   "buy": "https://lumiere.cinetecabologna.18tickets.it/film/111390",
+   "info": "https://cinetecadibologna.it/programmazione/proiezione/succedera-questa-notte/?repeat=24327",
+   "image": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/11/SuccederA020notte20film.webp",
+   "film": "https://cinetecadibologna.it/programmazione/proiezione/succedera-questa-notte"
+  },
+  {
    "cinema": "medica",
    "sala": null,
    "title": "Avengers: Doomsday",
@@ -4588,6 +5481,22 @@
    "film": "https://www.circuitocinemabologna.it/film/i-swear-e-piu-forte-di-me"
   },
   {
+   "cinema": "cervi",
+   "sala": null,
+   "title": "Fjord",
+   "director": "Cristian Mungiu",
+   "start": "2026-12-28T18:45+01:00",
+   "vos": true,
+   "tags": [
+    "Prima visione"
+   ],
+   "ita": false,
+   "buy": "https://cinetecabologna.18tickets.it/film/101656",
+   "info": "https://cinetecadibologna.it/programmazione/proiezione/fjord/?repeat=24356",
+   "image": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/10/coverlg.jpg",
+   "film": "https://cinetecadibologna.it/programmazione/proiezione/fjord"
+  },
+  {
    "cinema": "lumiere",
    "sala": "Sala Mastroianni",
    "title": "Dune – Parte tre",
@@ -4604,6 +5513,19 @@
    "info": "https://cinetecadibologna.it/programmazione/proiezione/dune-parte-tre/?repeat=24310",
    "image": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/11/Dune-Parte-Tre.jpg",
    "film": "https://cinetecadibologna.it/programmazione/proiezione/dune-parte-tre"
+  },
+  {
+   "cinema": "bristol",
+   "sala": null,
+   "title": "Salute!",
+   "director": "Riccardo Milani",
+   "start": "2026-12-28T19:15+01:00",
+   "vos": false,
+   "tags": [],
+   "buy": "https://bristol.popupcinema.18tickets.it/film/142476/790a4665-5f8d-41a5-be06-b2baaa7a66a0#theater-init",
+   "info": "https://bristol.popupcinema.18tickets.it/film/142476",
+   "image": "https://cdn.18tickets.net/ccb/uploads/film/playbill/142476/standard_3947b59c-32b6-438d-a29f-7d2f15138029.jpg",
+   "film": "https://bristol.popupcinema.18tickets.it/film/142476"
   },
   {
    "cinema": "odeon",
@@ -4645,6 +5567,19 @@
    "film": "https://www.circuitocinemabologna.it/film/succedera-questa-notte-2"
   },
   {
+   "cinema": "arlecchino",
+   "sala": null,
+   "title": "La ballata del re delle api",
+   "director": "Andrew Patterson",
+   "start": "2026-12-28T19:30+01:00",
+   "vos": true,
+   "tags": [],
+   "buy": "https://arlecchino.popupcinema.18tickets.it/film/131125/f76cf40c-377f-44d1-acab-f8bc97964ca9#theater-init",
+   "info": "https://arlecchino.popupcinema.18tickets.it/film/131125",
+   "image": "https://cdn.18tickets.net/ccb/uploads/film/playbill/131125/standard_dea9f996-ba96-4662-8c28-af80095a3ca0.jpg",
+   "film": "https://arlecchino.popupcinema.18tickets.it/film/131125"
+  },
+  {
    "cinema": "europa",
    "sala": null,
    "title": "Salute!",
@@ -4684,6 +5619,22 @@
    "film": "https://www.circuitocinemabologna.it/film/il-caso-marie-claire-v-o"
   },
   {
+   "cinema": "lumiere",
+   "sala": "Sala Scorsese",
+   "title": "Succederà questa notte",
+   "director": "Nanni Moretti",
+   "start": "2026-12-28T20:00+01:00",
+   "vos": false,
+   "tags": [
+    "Prima visione"
+   ],
+   "ita": true,
+   "buy": "https://lumiere.cinetecabologna.18tickets.it/film/111390",
+   "info": "https://cinetecadibologna.it/programmazione/proiezione/succedera-questa-notte/?repeat=24328",
+   "image": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/11/SuccederA020notte20film.webp",
+   "film": "https://cinetecadibologna.it/programmazione/proiezione/succedera-questa-notte"
+  },
+  {
    "cinema": "modernissimo",
    "sala": null,
    "title": "Il caimano",
@@ -4702,15 +5653,15 @@
   {
    "cinema": "jolly",
    "sala": null,
-   "title": "Dune – Parte tre",
+   "title": "Dune - Parte tre",
    "director": "Denis Villeneuve",
    "start": "2026-12-28T21:00+01:00",
-   "vos": false,
+   "vos": true,
    "tags": [],
-   "buy": "https://jolly.popupcinema.18tickets.it/film/138945/ec4f2932-89d6-4b25-8540-52a33d199cb1#theater-init",
-   "info": "https://jolly.popupcinema.18tickets.it/film/138945",
-   "image": "https://cdn.18tickets.net/ccb/uploads/film/playbill/138945/standard_fd640acf-3eb3-4cdd-82fc-d14f1fa51995.jpg",
-   "film": "https://jolly.popupcinema.18tickets.it/film/138945"
+   "buy": "https://jolly.popupcinema.18tickets.it/film/138946/7185bfd2-2d29-48f6-962f-e6bd13133ce0#theater-init",
+   "info": "https://jolly.popupcinema.18tickets.it/film/138946",
+   "image": "https://cdn.18tickets.net/ccb/uploads/film/playbill/138946/standard_1adec7c2-0121-4acf-accc-3db64f5201ad.jpg",
+   "film": "https://jolly.popupcinema.18tickets.it/film/138946"
   },
   {
    "cinema": "roma",
@@ -4776,6 +5727,38 @@
    "info": "https://www.circuitocinemabologna.it/film/un-talento-per-il-crimine-a-talent-for-murder-v-o/",
    "image": "https://www.circuitocinemabologna.it/wp-content/uploads/22CUL-TALENT-FOR-MURDER-PIX-vcqk-videoSixteenByNine3000-v2.webp",
    "film": "https://www.circuitocinemabologna.it/film/un-talento-per-il-crimine-a-talent-for-murder-v-o"
+  },
+  {
+   "cinema": "bristol",
+   "sala": null,
+   "title": "Salute!",
+   "director": "Riccardo Milani",
+   "start": "2026-12-28T21:30+01:00",
+   "vos": false,
+   "tags": [
+    "Eventospeciale",
+    "Ospiti in sala"
+   ],
+   "buy": "https://bristol.popupcinema.18tickets.it/film/142509/45d49765-c263-45f6-ad92-029bf3736893#theater-init",
+   "info": "https://bristol.popupcinema.18tickets.it/film/142509",
+   "image": "https://cdn.18tickets.net/ccb/uploads/film/playbill/142509/standard_25ae89f8-dca3-4208-9b47-4ed73fafd675.jpg",
+   "film": "https://bristol.popupcinema.18tickets.it/film/142509"
+  },
+  {
+   "cinema": "cervi",
+   "sala": null,
+   "title": "Fjord",
+   "director": "Cristian Mungiu",
+   "start": "2026-12-28T21:30+01:00",
+   "vos": true,
+   "tags": [
+    "Prima visione"
+   ],
+   "ita": false,
+   "buy": "https://cinetecabologna.18tickets.it/film/101656",
+   "info": "https://cinetecadibologna.it/programmazione/proiezione/fjord/?repeat=24357",
+   "image": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/10/coverlg.jpg",
+   "film": "https://cinetecadibologna.it/programmazione/proiezione/fjord"
   },
   {
    "cinema": "europa",
@@ -4861,6 +5844,37 @@
    "film": "https://cinetecadibologna.it/programmazione/proiezione/dune-parte-tre"
   },
   {
+   "cinema": "lumiere",
+   "sala": "Sala Scorsese",
+   "title": "Un talento per il crimine",
+   "director": "Anton Corbijn",
+   "start": "2026-12-28T22:00+01:00",
+   "vos": true,
+   "tags": [
+    "Prima visione"
+   ],
+   "ita": false,
+   "buy": "https://lumiere.cinetecabologna.18tickets.it/film/117494",
+   "info": "https://cinetecadibologna.it/programmazione/proiezione/un-talento-per-il-crimine/?repeat=24340",
+   "image": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/12/Un-talento-per-il-crimine.jpg",
+   "film": "https://cinetecadibologna.it/programmazione/proiezione/un-talento-per-il-crimine"
+  },
+  {
+   "cinema": "arlecchino",
+   "sala": null,
+   "title": "Club kid",
+   "director": "Jordan Firstman",
+   "start": "2026-12-28T22:05+01:00",
+   "vos": true,
+   "tags": [
+    "V.m. 14"
+   ],
+   "buy": "https://arlecchino.popupcinema.18tickets.it/film/134392/361298f6-771e-41bd-bf3a-af71eed5b596#theater-init",
+   "info": "https://arlecchino.popupcinema.18tickets.it/film/134392",
+   "image": "https://cdn.18tickets.net/ccb/uploads/film/playbill/134392/standard_2b4daf6f-6cef-4ade-b5ea-41be3601711c.jpg",
+   "film": "https://arlecchino.popupcinema.18tickets.it/film/134392"
+  },
+  {
    "cinema": "modernissimo",
    "sala": null,
    "title": "Blue Jasmine",
@@ -4890,6 +5904,19 @@
    "film": "https://medica.popupcinema.18tickets.it/film/16820"
   },
   {
+   "cinema": "arlecchino",
+   "sala": null,
+   "title": "La ballata del re delle api",
+   "director": "Andrew Patterson",
+   "start": "2026-12-29T10:30+01:00",
+   "vos": true,
+   "tags": [],
+   "buy": "https://arlecchino.popupcinema.18tickets.it/film/131125/86db675c-6c0f-4377-8222-998b6fd4f00d#theater-init",
+   "info": "https://arlecchino.popupcinema.18tickets.it/film/131125",
+   "image": "https://cdn.18tickets.net/ccb/uploads/film/playbill/131125/standard_dea9f996-ba96-4662-8c28-af80095a3ca0.jpg",
+   "film": "https://arlecchino.popupcinema.18tickets.it/film/131125"
+  },
+  {
    "cinema": "modernissimo",
    "sala": null,
    "title": "Quasi amici",
@@ -4915,6 +5942,32 @@
    "info": "https://medica.popupcinema.18tickets.it/film/22106",
    "image": "https://cdn.18tickets.net/ccb/uploads/film/playbill/22106/standard_85546585-9b07-4a23-9a69-1b6f09da26cd.jpg",
    "film": "https://medica.popupcinema.18tickets.it/film/22106"
+  },
+  {
+   "cinema": "arlecchino",
+   "sala": null,
+   "title": "Jumanji: Open world",
+   "director": "Jake Kasdan",
+   "start": "2026-12-29T14:30+01:00",
+   "vos": false,
+   "tags": [],
+   "buy": "https://arlecchino.popupcinema.18tickets.it/film/142543/c80e7257-e42d-47d6-8327-7d63316eebdc#theater-init",
+   "info": "https://arlecchino.popupcinema.18tickets.it/film/142543",
+   "image": "https://cdn.18tickets.net/ccb/uploads/film/playbill/142543/standard_cc5b7da8-104e-46a6-bea6-03ee9d230944.jpg",
+   "film": "https://arlecchino.popupcinema.18tickets.it/film/142543"
+  },
+  {
+   "cinema": "bristol",
+   "sala": null,
+   "title": "Hexe - Il regno delle streghe",
+   "director": "F. Veerasunthorn, J. Hand",
+   "start": "2026-12-29T14:45+01:00",
+   "vos": false,
+   "tags": [],
+   "buy": "https://bristol.popupcinema.18tickets.it/film/133665/f1c952eb-5a4c-475e-8c3e-ca3732211dbc#theater-init",
+   "info": "https://bristol.popupcinema.18tickets.it/film/133665",
+   "image": "https://cdn.18tickets.net/ccb/uploads/film/playbill/133665/standard_5c98baee-0d7a-4ea3-9025-6071aa0e71de.jpg",
+   "film": "https://bristol.popupcinema.18tickets.it/film/133665"
   },
   {
    "cinema": "medica",
@@ -5081,6 +6134,22 @@
    "film": "https://www.circuitocinemabologna.it/film/nella-gioia-e-nel-dolore"
   },
   {
+   "cinema": "cervi",
+   "sala": null,
+   "title": "Fjord",
+   "director": "Cristian Mungiu",
+   "start": "2026-12-29T16:00+01:00",
+   "vos": true,
+   "tags": [
+    "Prima visione"
+   ],
+   "ita": false,
+   "buy": "https://cinetecabologna.18tickets.it/film/101656",
+   "info": "https://cinetecadibologna.it/programmazione/proiezione/fjord/?repeat=24358",
+   "image": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/10/coverlg.jpg",
+   "film": "https://cinetecadibologna.it/programmazione/proiezione/fjord"
+  },
+  {
    "cinema": "roma",
    "sala": null,
    "title": "I Swear – È più forte di me",
@@ -5092,6 +6161,32 @@
    "info": "https://www.circuitocinemabologna.it/film/i-swear-e-piu-forte-di-me/",
    "image": "https://www.circuitocinemabologna.it/wp-content/uploads/IS_1078-e1796313221914.jpg",
    "film": "https://www.circuitocinemabologna.it/film/i-swear-e-piu-forte-di-me"
+  },
+  {
+   "cinema": "arlecchino",
+   "sala": null,
+   "title": "Jumanji: Open world",
+   "director": "Jake Kasdan",
+   "start": "2026-12-29T17:00+01:00",
+   "vos": false,
+   "tags": [],
+   "buy": "https://arlecchino.popupcinema.18tickets.it/film/142543/4d366a3e-6a91-4fb2-bb61-60ed2239a0e2#theater-init",
+   "info": "https://arlecchino.popupcinema.18tickets.it/film/142543",
+   "image": "https://cdn.18tickets.net/ccb/uploads/film/playbill/142543/standard_cc5b7da8-104e-46a6-bea6-03ee9d230944.jpg",
+   "film": "https://arlecchino.popupcinema.18tickets.it/film/142543"
+  },
+  {
+   "cinema": "bristol",
+   "sala": null,
+   "title": "Salute!",
+   "director": "Riccardo Milani",
+   "start": "2026-12-29T17:00+01:00",
+   "vos": false,
+   "tags": [],
+   "buy": "https://bristol.popupcinema.18tickets.it/film/142476/86a446e3-c801-4043-909a-61239c9577a6#theater-init",
+   "info": "https://bristol.popupcinema.18tickets.it/film/142476",
+   "image": "https://cdn.18tickets.net/ccb/uploads/film/playbill/142476/standard_3947b59c-32b6-438d-a29f-7d2f15138029.jpg",
+   "film": "https://bristol.popupcinema.18tickets.it/film/142476"
   },
   {
    "cinema": "galliera",
@@ -5201,6 +6296,22 @@
    "film": "https://jolly.popupcinema.18tickets.it/film/138945"
   },
   {
+   "cinema": "lumiere",
+   "sala": "Sala Scorsese",
+   "title": "Succederà questa notte",
+   "director": "Nanni Moretti",
+   "start": "2026-12-29T18:00+01:00",
+   "vos": false,
+   "tags": [
+    "Prima visione"
+   ],
+   "ita": true,
+   "buy": "https://lumiere.cinetecabologna.18tickets.it/film/111390",
+   "info": "https://cinetecadibologna.it/programmazione/proiezione/succedera-questa-notte/?repeat=24329",
+   "image": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/11/SuccederA020notte20film.webp",
+   "film": "https://cinetecadibologna.it/programmazione/proiezione/succedera-questa-notte"
+  },
+  {
    "cinema": "medica",
    "sala": null,
    "title": "Avengers: Doomsday",
@@ -5253,6 +6364,22 @@
    "film": "https://www.circuitocinemabologna.it/film/i-swear-e-piu-forte-di-me"
   },
   {
+   "cinema": "cervi",
+   "sala": null,
+   "title": "Fjord",
+   "director": "Cristian Mungiu",
+   "start": "2026-12-29T18:45+01:00",
+   "vos": true,
+   "tags": [
+    "Prima visione"
+   ],
+   "ita": false,
+   "buy": "https://cinetecabologna.18tickets.it/film/101656",
+   "info": "https://cinetecadibologna.it/programmazione/proiezione/fjord/?repeat=24359",
+   "image": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/10/coverlg.jpg",
+   "film": "https://cinetecadibologna.it/programmazione/proiezione/fjord"
+  },
+  {
    "cinema": "lumiere",
    "sala": "Sala Mastroianni",
    "title": "Dune – Parte tre",
@@ -5269,6 +6396,19 @@
    "info": "https://cinetecadibologna.it/programmazione/proiezione/dune-parte-tre/?repeat=24313",
    "image": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/11/Dune-Parte-Tre.jpg",
    "film": "https://cinetecadibologna.it/programmazione/proiezione/dune-parte-tre"
+  },
+  {
+   "cinema": "bristol",
+   "sala": null,
+   "title": "Salute!",
+   "director": "Riccardo Milani",
+   "start": "2026-12-29T19:15+01:00",
+   "vos": false,
+   "tags": [],
+   "buy": "https://bristol.popupcinema.18tickets.it/film/142476/c9eddbcd-c652-44fa-b8f0-6dde50d2a7a0#theater-init",
+   "info": "https://bristol.popupcinema.18tickets.it/film/142476",
+   "image": "https://cdn.18tickets.net/ccb/uploads/film/playbill/142476/standard_3947b59c-32b6-438d-a29f-7d2f15138029.jpg",
+   "film": "https://bristol.popupcinema.18tickets.it/film/142476"
   },
   {
    "cinema": "galliera",
@@ -5349,6 +6489,22 @@
    "film": "https://www.circuitocinemabologna.it/film/il-caso-marie-claire-v-o"
   },
   {
+   "cinema": "lumiere",
+   "sala": "Sala Scorsese",
+   "title": "Un talento per il crimine",
+   "director": "Anton Corbijn",
+   "start": "2026-12-29T20:00+01:00",
+   "vos": true,
+   "tags": [
+    "Prima visione"
+   ],
+   "ita": false,
+   "buy": "https://lumiere.cinetecabologna.18tickets.it/film/117494",
+   "info": "https://cinetecadibologna.it/programmazione/proiezione/un-talento-per-il-crimine/?repeat=24341",
+   "image": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/12/Un-talento-per-il-crimine.jpg",
+   "film": "https://cinetecadibologna.it/programmazione/proiezione/un-talento-per-il-crimine"
+  },
+  {
    "cinema": "modernissimo",
    "sala": null,
    "title": "Il posto delle fragole",
@@ -5382,15 +6538,15 @@
   {
    "cinema": "jolly",
    "sala": null,
-   "title": "Dune – Parte tre",
+   "title": "Dune - Parte tre",
    "director": "Denis Villeneuve",
    "start": "2026-12-29T21:00+01:00",
-   "vos": false,
+   "vos": true,
    "tags": [],
-   "buy": "https://jolly.popupcinema.18tickets.it/film/138945/7e3e2903-4fa8-4d7a-b3ca-7ca10729dce0#theater-init",
-   "info": "https://jolly.popupcinema.18tickets.it/film/138945",
-   "image": "https://cdn.18tickets.net/ccb/uploads/film/playbill/138945/standard_fd640acf-3eb3-4cdd-82fc-d14f1fa51995.jpg",
-   "film": "https://jolly.popupcinema.18tickets.it/film/138945"
+   "buy": "https://jolly.popupcinema.18tickets.it/film/138946/806e8fcc-f676-40a7-9530-6c788bfd1faf#theater-init",
+   "info": "https://jolly.popupcinema.18tickets.it/film/138946",
+   "image": "https://cdn.18tickets.net/ccb/uploads/film/playbill/138946/standard_1adec7c2-0121-4acf-accc-3db64f5201ad.jpg",
+   "film": "https://jolly.popupcinema.18tickets.it/film/138946"
   },
   {
    "cinema": "roma",
@@ -5456,6 +6612,22 @@
    "info": "https://www.circuitocinemabologna.it/film/un-talento-per-il-crimine-a-talent-for-murder-v-o/",
    "image": "https://www.circuitocinemabologna.it/wp-content/uploads/22CUL-TALENT-FOR-MURDER-PIX-vcqk-videoSixteenByNine3000-v2.webp",
    "film": "https://www.circuitocinemabologna.it/film/un-talento-per-il-crimine-a-talent-for-murder-v-o"
+  },
+  {
+   "cinema": "cervi",
+   "sala": null,
+   "title": "Fjord",
+   "director": "Cristian Mungiu",
+   "start": "2026-12-29T21:30+01:00",
+   "vos": true,
+   "tags": [
+    "Prima visione"
+   ],
+   "ita": false,
+   "buy": "https://cinetecabologna.18tickets.it/film/101656",
+   "info": "https://cinetecadibologna.it/programmazione/proiezione/fjord/?repeat=24360",
+   "image": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/10/coverlg.jpg",
+   "film": "https://cinetecadibologna.it/programmazione/proiezione/fjord"
   },
   {
    "cinema": "europa",
@@ -5557,6 +6729,22 @@
    "film": "https://cinetecadibologna.it/programmazione/proiezione/the-social-il-prezzo-della-verita"
   },
   {
+   "cinema": "lumiere",
+   "sala": "Sala Scorsese",
+   "title": "Succederà questa notte",
+   "director": "Nanni Moretti",
+   "start": "2026-12-29T22:00+01:00",
+   "vos": false,
+   "tags": [
+    "Prima visione"
+   ],
+   "ita": true,
+   "buy": "https://lumiere.cinetecabologna.18tickets.it/film/111390",
+   "info": "https://cinetecadibologna.it/programmazione/proiezione/succedera-questa-notte/?repeat=24330",
+   "image": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/11/SuccederA020notte20film.webp",
+   "film": "https://cinetecadibologna.it/programmazione/proiezione/succedera-questa-notte"
+  },
+  {
    "cinema": "medica",
    "sala": null,
    "title": "Ernest e celestine - L’avventura delle 7 note",
@@ -5570,6 +6758,21 @@
    "film": "https://medica.popupcinema.18tickets.it/film/16820"
   },
   {
+   "cinema": "jolly",
+   "sala": null,
+   "title": "The debut - La grande occasione",
+   "director": "Jesse Eisenberg",
+   "start": "2026-12-30T10:30+01:00",
+   "vos": true,
+   "tags": [
+    "In anteprima"
+   ],
+   "buy": "https://jolly.popupcinema.18tickets.it/film/142608/f198211c-e1eb-4e18-b370-202a385fb2bd#theater-init",
+   "info": "https://jolly.popupcinema.18tickets.it/film/142608",
+   "image": "https://cdn.18tickets.net/ccb/uploads/film/playbill/142608/standard_531863df-c51c-4680-acb6-4e1f20e4e71c.jpg",
+   "film": "https://jolly.popupcinema.18tickets.it/film/142608"
+  },
+  {
    "cinema": "medica",
    "sala": null,
    "title": "La quercia e i suoi abitanti (La chene)",
@@ -5581,6 +6784,32 @@
    "info": "https://medica.popupcinema.18tickets.it/film/22106",
    "image": "https://cdn.18tickets.net/ccb/uploads/film/playbill/22106/standard_85546585-9b07-4a23-9a69-1b6f09da26cd.jpg",
    "film": "https://medica.popupcinema.18tickets.it/film/22106"
+  },
+  {
+   "cinema": "arlecchino",
+   "sala": null,
+   "title": "Jumanji: Open world",
+   "director": "Jake Kasdan",
+   "start": "2026-12-30T14:30+01:00",
+   "vos": true,
+   "tags": [],
+   "buy": "https://arlecchino.popupcinema.18tickets.it/film/142575/4b476eaa-cfdd-4362-ae42-f56f0f48582b#theater-init",
+   "info": "https://arlecchino.popupcinema.18tickets.it/film/142575",
+   "image": "https://cdn.18tickets.net/ccb/uploads/film/playbill/142575/standard_5ea1c697-6d8e-431e-b6b3-2b49981c13d1.jpg",
+   "film": "https://arlecchino.popupcinema.18tickets.it/film/142575"
+  },
+  {
+   "cinema": "bristol",
+   "sala": null,
+   "title": "Hexe - Il regno delle streghe",
+   "director": "F. Veerasunthorn, J. Hand",
+   "start": "2026-12-30T14:45+01:00",
+   "vos": false,
+   "tags": [],
+   "buy": "https://bristol.popupcinema.18tickets.it/film/133665/879c0299-73f4-49f5-aed8-900898f39024#theater-init",
+   "info": "https://bristol.popupcinema.18tickets.it/film/133665",
+   "image": "https://cdn.18tickets.net/ccb/uploads/film/playbill/133665/standard_5c98baee-0d7a-4ea3-9025-6071aa0e71de.jpg",
+   "film": "https://bristol.popupcinema.18tickets.it/film/133665"
   },
   {
    "cinema": "medica",
@@ -5598,15 +6827,15 @@
   {
    "cinema": "jolly",
    "sala": null,
-   "title": "Dune – Parte tre",
+   "title": "Dune - Parte tre",
    "director": "Denis Villeneuve",
    "start": "2026-12-30T15:00+01:00",
-   "vos": false,
+   "vos": true,
    "tags": [],
-   "buy": "https://jolly.popupcinema.18tickets.it/film/138945/44c93f25-fda8-42d9-bb0b-cfa31047798c#theater-init",
-   "info": "https://jolly.popupcinema.18tickets.it/film/138945",
-   "image": "https://cdn.18tickets.net/ccb/uploads/film/playbill/138945/standard_fd640acf-3eb3-4cdd-82fc-d14f1fa51995.jpg",
-   "film": "https://jolly.popupcinema.18tickets.it/film/138945"
+   "buy": "https://jolly.popupcinema.18tickets.it/film/138946/2b0b8a84-1caf-461b-887f-19b203bceee9#theater-init",
+   "info": "https://jolly.popupcinema.18tickets.it/film/138946",
+   "image": "https://cdn.18tickets.net/ccb/uploads/film/playbill/138946/standard_1adec7c2-0121-4acf-accc-3db64f5201ad.jpg",
+   "film": "https://jolly.popupcinema.18tickets.it/film/138946"
   },
   {
    "cinema": "odeon",
@@ -5718,6 +6947,22 @@
    "film": "https://www.circuitocinemabologna.it/film/nella-gioia-e-nel-dolore"
   },
   {
+   "cinema": "cervi",
+   "sala": null,
+   "title": "Fjord",
+   "director": "Cristian Mungiu",
+   "start": "2026-12-30T16:00+01:00",
+   "vos": true,
+   "tags": [
+    "Prima visione"
+   ],
+   "ita": false,
+   "buy": "https://cinetecabologna.18tickets.it/film/101656",
+   "info": "https://cinetecadibologna.it/programmazione/proiezione/fjord/?repeat=24361",
+   "image": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/10/coverlg.jpg",
+   "film": "https://cinetecadibologna.it/programmazione/proiezione/fjord"
+  },
+  {
    "cinema": "galliera",
    "sala": null,
    "title": "Calle malaga",
@@ -5756,6 +7001,32 @@
    "info": "https://www.circuitocinemabologna.it/film/i-swear-e-piu-forte-di-me/",
    "image": "https://www.circuitocinemabologna.it/wp-content/uploads/IS_1078-e1796313221914.jpg",
    "film": "https://www.circuitocinemabologna.it/film/i-swear-e-piu-forte-di-me"
+  },
+  {
+   "cinema": "arlecchino",
+   "sala": null,
+   "title": "Jumanji: Open world",
+   "director": "Jake Kasdan",
+   "start": "2026-12-30T17:00+01:00",
+   "vos": false,
+   "tags": [],
+   "buy": "https://arlecchino.popupcinema.18tickets.it/film/142543/cdde99b6-4e13-4755-a804-41a78e9e1711#theater-init",
+   "info": "https://arlecchino.popupcinema.18tickets.it/film/142543",
+   "image": "https://cdn.18tickets.net/ccb/uploads/film/playbill/142543/standard_cc5b7da8-104e-46a6-bea6-03ee9d230944.jpg",
+   "film": "https://arlecchino.popupcinema.18tickets.it/film/142543"
+  },
+  {
+   "cinema": "bristol",
+   "sala": null,
+   "title": "Salute!",
+   "director": "Riccardo Milani",
+   "start": "2026-12-30T17:00+01:00",
+   "vos": false,
+   "tags": [],
+   "buy": "https://bristol.popupcinema.18tickets.it/film/142476/26bb744b-a235-45e1-b115-e8d1ede0b184#theater-init",
+   "info": "https://bristol.popupcinema.18tickets.it/film/142476",
+   "image": "https://cdn.18tickets.net/ccb/uploads/film/playbill/142476/standard_3947b59c-32b6-438d-a29f-7d2f15138029.jpg",
+   "film": "https://bristol.popupcinema.18tickets.it/film/142476"
   },
   {
    "cinema": "odeon",
@@ -5834,6 +7105,22 @@
    "info": "https://jolly.popupcinema.18tickets.it/film/138945",
    "image": "https://cdn.18tickets.net/ccb/uploads/film/playbill/138945/standard_fd640acf-3eb3-4cdd-82fc-d14f1fa51995.jpg",
    "film": "https://jolly.popupcinema.18tickets.it/film/138945"
+  },
+  {
+   "cinema": "lumiere",
+   "sala": "Sala Scorsese",
+   "title": "Un talento per il crimine",
+   "director": "Anton Corbijn",
+   "start": "2026-12-30T18:00+01:00",
+   "vos": true,
+   "tags": [
+    "Prima visione"
+   ],
+   "ita": false,
+   "buy": "https://lumiere.cinetecabologna.18tickets.it/film/117494",
+   "info": "https://cinetecadibologna.it/programmazione/proiezione/un-talento-per-il-crimine/?repeat=24342",
+   "image": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/12/Un-talento-per-il-crimine.jpg",
+   "film": "https://cinetecadibologna.it/programmazione/proiezione/un-talento-per-il-crimine"
   },
   {
    "cinema": "medica",
@@ -5917,6 +7204,22 @@
    "film": "https://www.circuitocinemabologna.it/film/i-swear-e-piu-forte-di-me"
   },
   {
+   "cinema": "cervi",
+   "sala": null,
+   "title": "Fjord",
+   "director": "Cristian Mungiu",
+   "start": "2026-12-30T18:45+01:00",
+   "vos": true,
+   "tags": [
+    "Prima visione"
+   ],
+   "ita": false,
+   "buy": "https://cinetecabologna.18tickets.it/film/101656",
+   "info": "https://cinetecadibologna.it/programmazione/proiezione/fjord/?repeat=24362",
+   "image": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/10/coverlg.jpg",
+   "film": "https://cinetecadibologna.it/programmazione/proiezione/fjord"
+  },
+  {
    "cinema": "lumiere",
    "sala": "Sala Mastroianni",
    "title": "Dune – Parte tre",
@@ -5933,6 +7236,19 @@
    "info": "https://cinetecadibologna.it/programmazione/proiezione/dune-parte-tre/?repeat=24316",
    "image": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/11/Dune-Parte-Tre.jpg",
    "film": "https://cinetecadibologna.it/programmazione/proiezione/dune-parte-tre"
+  },
+  {
+   "cinema": "bristol",
+   "sala": null,
+   "title": "Salute!",
+   "director": "Riccardo Milani",
+   "start": "2026-12-30T19:15+01:00",
+   "vos": false,
+   "tags": [],
+   "buy": "https://bristol.popupcinema.18tickets.it/film/142476/52725dc8-62f0-4733-bfd2-a5d7ded47fdb#theater-init",
+   "info": "https://bristol.popupcinema.18tickets.it/film/142476",
+   "image": "https://cdn.18tickets.net/ccb/uploads/film/playbill/142476/standard_3947b59c-32b6-438d-a29f-7d2f15138029.jpg",
+   "film": "https://bristol.popupcinema.18tickets.it/film/142476"
   },
   {
    "cinema": "odeon",
@@ -5974,6 +7290,21 @@
    "film": "https://www.circuitocinemabologna.it/film/succedera-questa-notte-2"
   },
   {
+   "cinema": "arlecchino",
+   "sala": null,
+   "title": "Club kid",
+   "director": "Jordan Firstman",
+   "start": "2026-12-30T19:30+01:00",
+   "vos": true,
+   "tags": [
+    "V.m. 14"
+   ],
+   "buy": "https://arlecchino.popupcinema.18tickets.it/film/134392/9e50650a-6c3a-4c42-8740-d3aca9d35cae#theater-init",
+   "info": "https://arlecchino.popupcinema.18tickets.it/film/134392",
+   "image": "https://cdn.18tickets.net/ccb/uploads/film/playbill/134392/standard_2b4daf6f-6cef-4ade-b5ea-41be3601711c.jpg",
+   "film": "https://arlecchino.popupcinema.18tickets.it/film/134392"
+  },
+  {
    "cinema": "europa",
    "sala": null,
    "title": "Salute!",
@@ -6012,6 +7343,22 @@
    "info": "https://cinetecadibologna.it/programmazione/proiezione/il-gusto-degli-altri/?repeat=23825",
    "image": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/11/ob_09ccaa_gusto.jpg",
    "film": "https://cinetecadibologna.it/programmazione/proiezione/il-gusto-degli-altri"
+  },
+  {
+   "cinema": "lumiere",
+   "sala": "Sala Scorsese",
+   "title": "Succederà questa notte",
+   "director": "Nanni Moretti",
+   "start": "2026-12-30T20:00+01:00",
+   "vos": false,
+   "tags": [
+    "Prima visione"
+   ],
+   "ita": true,
+   "buy": "https://lumiere.cinetecabologna.18tickets.it/film/111390",
+   "info": "https://cinetecadibologna.it/programmazione/proiezione/succedera-questa-notte/?repeat=24331",
+   "image": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/11/SuccederA020notte20film.webp",
+   "film": "https://cinetecadibologna.it/programmazione/proiezione/succedera-questa-notte"
   },
   {
    "cinema": "jolly",
@@ -6090,6 +7437,35 @@
    "info": "https://www.circuitocinemabologna.it/film/un-talento-per-il-crimine-a-talent-for-murder-v-o/",
    "image": "https://www.circuitocinemabologna.it/wp-content/uploads/22CUL-TALENT-FOR-MURDER-PIX-vcqk-videoSixteenByNine3000-v2.webp",
    "film": "https://www.circuitocinemabologna.it/film/un-talento-per-il-crimine-a-talent-for-murder-v-o"
+  },
+  {
+   "cinema": "bristol",
+   "sala": null,
+   "title": "Salute!",
+   "director": "Riccardo Milani",
+   "start": "2026-12-30T21:30+01:00",
+   "vos": false,
+   "tags": [],
+   "buy": "https://bristol.popupcinema.18tickets.it/film/142476/44b6f077-c511-467e-a3f0-cb4b5721eeec#theater-init",
+   "info": "https://bristol.popupcinema.18tickets.it/film/142476",
+   "image": "https://cdn.18tickets.net/ccb/uploads/film/playbill/142476/standard_3947b59c-32b6-438d-a29f-7d2f15138029.jpg",
+   "film": "https://bristol.popupcinema.18tickets.it/film/142476"
+  },
+  {
+   "cinema": "cervi",
+   "sala": null,
+   "title": "Fjord",
+   "director": "Cristian Mungiu",
+   "start": "2026-12-30T21:30+01:00",
+   "vos": true,
+   "tags": [
+    "Prima visione"
+   ],
+   "ita": false,
+   "buy": "https://cinetecabologna.18tickets.it/film/101656",
+   "info": "https://cinetecadibologna.it/programmazione/proiezione/fjord/?repeat=24363",
+   "image": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/10/coverlg.jpg",
+   "film": "https://cinetecadibologna.it/programmazione/proiezione/fjord"
   },
   {
    "cinema": "europa",
@@ -6189,6 +7565,63 @@
    "info": "https://cinetecadibologna.it/programmazione/proiezione/i-diavoli/?repeat=23826",
    "image": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/09/vague-visages-of-love-and-other-demons-the-devils-one.webp",
    "film": "https://cinetecadibologna.it/programmazione/proiezione/i-diavoli"
+  },
+  {
+   "cinema": "arlecchino",
+   "sala": null,
+   "title": "The debut - La grande occasione",
+   "director": "Jesse Eisenberg",
+   "start": "2026-12-30T22:00+01:00",
+   "vos": true,
+   "tags": [
+    "In anteprima"
+   ],
+   "buy": "https://arlecchino.popupcinema.18tickets.it/film/142608/5586e2eb-4a49-4c9c-b9b8-56fdb3bf8afa#theater-init",
+   "info": "https://arlecchino.popupcinema.18tickets.it/film/142608",
+   "image": "https://cdn.18tickets.net/ccb/uploads/film/playbill/142608/standard_531863df-c51c-4680-acb6-4e1f20e4e71c.jpg",
+   "film": "https://arlecchino.popupcinema.18tickets.it/film/142608"
+  },
+  {
+   "cinema": "lumiere",
+   "sala": "Sala Scorsese",
+   "title": "Succederà questa notte",
+   "director": "Nanni Moretti",
+   "start": "2026-12-30T22:00+01:00",
+   "vos": false,
+   "tags": [
+    "Prima visione"
+   ],
+   "ita": true,
+   "buy": "https://lumiere.cinetecabologna.18tickets.it/film/111390",
+   "info": "https://cinetecadibologna.it/programmazione/proiezione/succedera-questa-notte/?repeat=24332",
+   "image": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/11/SuccederA020notte20film.webp",
+   "film": "https://cinetecadibologna.it/programmazione/proiezione/succedera-questa-notte"
+  },
+  {
+   "cinema": "medica",
+   "sala": null,
+   "title": "Le occasioni dell’amore (Hors saison)",
+   "director": "Stéphane Brizé",
+   "start": "2026-12-31T10:00+01:00",
+   "vos": false,
+   "tags": [],
+   "buy": "https://medica.popupcinema.18tickets.it/film/27028/20fc95e9-5262-4e15-944b-ce8fe1df4023#theater-init",
+   "info": "https://medica.popupcinema.18tickets.it/film/27028",
+   "image": "https://cdn.18tickets.net/ccb/uploads/film/playbill/27028/standard_25fab2c7-4193-4875-8590-d41166fc000d.jpg",
+   "film": "https://medica.popupcinema.18tickets.it/film/27028"
+  },
+  {
+   "cinema": "medica",
+   "sala": null,
+   "title": "Rider",
+   "director": "Davide Pavanello, Roan Johnson",
+   "start": "2026-12-31T12:15+01:00",
+   "vos": false,
+   "tags": [],
+   "buy": "https://medica.popupcinema.18tickets.it/film/117331/2428773b-29ed-4dec-9152-37abb906a380#theater-init",
+   "info": "https://medica.popupcinema.18tickets.it/film/117331",
+   "image": "https://cdn.18tickets.net/ccb/uploads/film/playbill/117331/standard_36f15a3a-e139-4eb9-994a-97df26309403.jpg",
+   "film": "https://medica.popupcinema.18tickets.it/film/117331"
   },
   {
    "cinema": "modernissimo",
@@ -6297,6 +7730,19 @@
    "film": "https://www.circuitocinemabologna.it/film/elsinore"
   },
   {
+   "cinema": "jolly",
+   "sala": null,
+   "title": "The debut - La grande occasione",
+   "director": "Jesse Eisenberg",
+   "start": "2026-12-31T21:30+01:00",
+   "vos": true,
+   "tags": [],
+   "buy": "https://jolly.popupcinema.18tickets.it/film/142707/4a0e9c5e-2638-489f-ade0-31d55a167610#theater-init",
+   "info": "https://jolly.popupcinema.18tickets.it/film/142707",
+   "image": "https://cdn.18tickets.net/ccb/uploads/film/playbill/142707/standard_87867c2f-b7f0-4c03-9e2c-125240bfb66f.jpg",
+   "film": "https://jolly.popupcinema.18tickets.it/film/142707"
+  },
+  {
    "cinema": "galliera",
    "sala": null,
    "title": "Ho perso la testa per un cervello",
@@ -6324,6 +7770,19 @@
    "info": "https://cinetecadibologna.it/programmazione/proiezione/rocky-sono-io/?repeat=23801",
    "image": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/11/i-play-rocky_still-2-2-scaled.webp",
    "film": "https://cinetecadibologna.it/programmazione/proiezione/rocky-sono-io"
+  },
+  {
+   "cinema": "arlecchino",
+   "sala": null,
+   "title": "Everything everywhere all at once",
+   "director": "Daniel Scheinert, Daniel Kwan",
+   "start": "2026-12-31T23:59+01:00",
+   "vos": true,
+   "tags": [],
+   "buy": "https://arlecchino.popupcinema.18tickets.it/film/15737/dacb77a4-9c2d-4cf0-9a67-4d5eb1698aa7#theater-init",
+   "info": "https://arlecchino.popupcinema.18tickets.it/film/15737",
+   "image": "https://cdn.18tickets.net/ccb/uploads/film/playbill/15737/standard_f09c4f78-ff02-4608-be55-71ba735646c3.jpg",
+   "film": "https://arlecchino.popupcinema.18tickets.it/film/15737"
   },
   {
    "cinema": "odeon",
@@ -6400,29 +7859,6 @@
   }
  ],
  "films": {
-  "https://medica.popupcinema.18tickets.it/film/22912": {
-   "year": 2023,
-   "cast": "Ilça Moreno, Louise Mauroy Panzani, Fredy Gomes Tavares, Abnara Gomes Varela, Arnaud Rebotini, Domingos Borges Almeida Trama È un rapporto di affetto sincero e potente, quello tra Cléo, sei anni, e la sua tata Gloria, un legame del tutto simile a quello che lega madre e figlia. Così, quando Gloria deve tornare a Capo Verde per prendersi cura della sua famiglia, la separazione è dolorosa. Ma c’è ancora tempo, c’è ancora un momento per stare insieme: con il permesso del padre, Cléo viaggia fino al Paese natale della sua tata e passa con lei un’ultima estate carica di dolcezza e speranza. Un’esperienza indimenticabile per imparare a crescere e gettarsi con coraggio nell’incertezza del futuro. Info 84 min",
-   "plot": "È un rapporto di affetto sincero e potente, quello tra Cléo, sei anni, e la sua tata Gloria, un legame del tutto simile a quello che lega madre e figlia. Così, quando Gloria deve tornare a Capo Verde per prendersi cura della sua famiglia, la separazione è dolorosa. Ma c’è ancora tempo, c’è ancora un momento per stare insieme: con il permesso del padre, Cléo viaggia fino al Paese natale della sua tata e passa con lei un’ultima estate carica di dolcezza e speranza. Un’esperienza indimenticabile per imparare a crescere e gettarsi con coraggio nell’incertezza del futuro.",
-   "genre": "Dramma",
-   "duration": 84,
-   "trailer": "https://www.youtube.com/watch?v=HiEkJL9xkN4",
-   "poster": "https://cdn.18tickets.net/ccb/uploads/film/playbill/22912/standard_5194e7b8-5fed-494e-becc-fcb6ab147d1f.jpg",
-   "fetched_at": "2026-12-16T16:56+01:00",
-   "wd_checked": true
-  },
-  "https://medica.popupcinema.18tickets.it/film/55686": {
-   "year": 2025,
-   "cast": "Luise Heyer, Lena Urzendowsky, Claudia Geisler Bading, Lea Drinda, Hanna Heckt, Laeni Geiseler, Florian Geißelmann, Andreas A... Trama La storia di quattro generazioni di donne di una fattoria nell'Altmark: Alma è una bambina silenziosa che cresce negli anni della grande guerra, testimone inconsapevole di un segreto legato all'amputazione di una gamba di un parente; durante il secondo dopoguerra, la sua discendente Erika è attratta da quella stessa persona; sua nipote Angelika negli anni '80 scopre la propria sessualità adolescenziale, ma è insidiata dallo zio orco: ai giorni nostri, la fattoria, diventata una casa vacanze, è testimone dell'amicizia della malinconica Lenka con una ragazza che ha perso la madre. Info 149 min",
-   "plot": "La storia di quattro generazioni di donne di una fattoria nell'Altmark: Alma è una bambina silenziosa che cresce negli anni della grande guerra, testimone inconsapevole di un segreto legato all'amputazione di una gamba di un parente; durante il secondo dopoguerra, la sua discendente Erika è attratta da quella stessa persona; sua nipote Angelika negli anni '80 scopre la propria sessualità adolescenziale, ma è insidiata dallo zio orco: ai giorni nostri, la fattoria, diventata una casa vacanze, è testimone dell'amicizia della malinconica Lenka con una ragazza che ha perso la madre.",
-   "genre": "Dramma",
-   "duration": 149,
-   "trailer": "https://www.youtube.com/watch?v=AuhvZTbJGwE",
-   "poster": "https://cdn.18tickets.net/ccb/uploads/film/playbill/55686/standard_ba27c454-098a-476c-933c-6d6dfc323f4d.jpg",
-   "fetched_at": "2026-12-16T16:56+01:00",
-   "wd_checked": true,
-   "country": "Germania"
-  },
   "https://cinetecadibologna.it/programmazione/proiezione/tempo-di-viaggio": {
    "duration": 63,
    "plot": "Il documentario girato da Tarkovskij e Tonino Guerra durante i sopralluoghi per Nostalghia . “Viaggio come reperage di ambienti, fra luoghi del sud e del centro Italia, ma anche come ricerca interiore di entrambi gli artisti. Viaggio come ricerca per un film da fare, dunque, e ricerca di un sentimento forte, la nostalghia , ma nascosto in profondità. Tempo di viaggio sta tra l’esperienza di lavoro e il documentario lirico; fra l’approccio graduale a un progetto ancor vago e la sintesi raggiunta” (Tullio Masoni, Paolo Vecchi). Per gentile concessione di Rai Teche",
@@ -6473,7 +7909,7 @@
    "plot": "Un misterioso giovane collaboratore di una casa editrice newyorkese viene mandato in Svizzera per convincere la celebre scrittrice Patricia Highsmith a scrivere un ultimo capitolo della saga di Mr. Ripley.",
    "trailer": "https://www.youtube.com/watch?v=6ESrTTwDrHM",
    "still": "https://www.circuitocinemabologna.it/wp-content/uploads/10202026_1_173156.webp",
-   "fetched_at": "2026-12-15T09:36+01:00",
+   "fetched_at": "2026-12-22T13:38+01:00",
    "poster": "https://www.circuitocinemabologna.it/wp-content/uploads/10202026_1_173156.webp"
   },
   "https://www.circuitocinemabologna.it/film/dune-parte-tre": {
@@ -6484,7 +7920,7 @@
    "plot": "Quasi due decenni dopo che ha preso il controllo dell’Impero, Paul Atreides ora un Imperatore spietato che deve affrontare le conseguenze del suo regno mentre vecchi alleati fanno ritorno, terrificanti nuove minacce emergono e il tradimento si annida in ogni ombra. Tormentato dalle visioni del crollo dell’Impero e dalla ricomparsa del suo amore perduto da tempo, Paul viene trascinato in una vasta cospirazione, al cui centro si trova Chani e il mistero che la circonda. Mentre la ribellione prende forma e i nemici si avvicinano, Paul dovrà confrontarsi con il vero prezzo del potere e con il destino delle persone che ama di più.",
    "trailer": "https://www.youtube.com/watch?v=hqO8w77vMpE",
    "still": "https://www.circuitocinemabologna.it/wp-content/uploads/6b0e13cc027439000dbc6b42High_Res_JPEG-e1796987112968.jpeg",
-   "fetched_at": "2026-12-15T09:36+01:00",
+   "fetched_at": "2026-12-22T13:38+01:00",
    "poster": "https://www.circuitocinemabologna.it/wp-content/uploads/6b0e13cc027439000dbc6b42High_Res_JPEG-e1796987112968.jpeg"
   },
   "https://www.circuitocinemabologna.it/film/succedera-questa-notte-2": {
@@ -6514,7 +7950,7 @@
    "plot": "Adriana Parigi è una diva del cinema, celebrata e amata non solo nel pubblico ma anche nel privato. Ha un gruppo di amici con cui ha un rapporto profondo, un matrimonio che nel tempo si è trasformato e un amore nascosto, sfuggente ma passionale, che non ha mai vissuto davvero. Mentre la sua carriera è all’apice e la sua vita emotiva è sempre più intensa, Adriana inizia lentamente a sgretolarsi. Il tempo e la verità si confondono, costringendo sia lei che le persone che le sono accanto a fare i conti con sé stesse. “Nella gioia e nel dolore” è una promessa ma anche una rivoluzione, una corsa contro il tempo, per fermarlo e rendere eterno anche un solo attimo. Perché la vita può stravolgere tutto, ma non può cancellare quello che conta veramente: le persone, i legami, l’amore.",
    "trailer": "https://www.youtube.com/watch?v=McvUAvR4bbg",
    "still": "https://www.circuitocinemabologna.it/wp-content/uploads/NELLA-GIOIA-E-NEL-DOLORE_D3_ph-Stefania-Casellato_95A3862-p2-2-2.jpg",
-   "fetched_at": "2026-12-15T09:36+01:00",
+   "fetched_at": "2026-12-22T13:38+01:00",
    "poster": "https://www.circuitocinemabologna.it/wp-content/uploads/NELLA-GIOIA-E-NEL-DOLORE_D3_ph-Stefania-Casellato_95A3862-p2-2-2.jpg"
   },
   "https://cinetecadibologna.it/programmazione/proiezione/fjord": {
@@ -6554,7 +7990,7 @@
    "plot": "Tratto dalla vita straordinaria del noto attivista per la sindrome di Tourette John Davidson, il suo percorso da adolescente incompreso, nella Gran Bretagna degli anni Ottanta fino a diventare oggi, un importante portavoce per la conoscenza e l’accettazione della sindrome di Tourette. Diagnosticato all’età di 15 anni, John affronta, contro ogni previsione, un’adolescenza difficile e il passaggio all’età adulta, trovando in sé stesso e nella gentilezza degli altri, l’ispirazione che lo porterà a scoprire il suo vero scopo nella vita.",
    "trailer": "https://www.youtube.com/watch?v=-6FO0xApovs",
    "still": "https://www.circuitocinemabologna.it/wp-content/uploads/IS_1078-e1796313221914.jpg",
-   "fetched_at": "2026-12-15T09:36+01:00",
+   "fetched_at": "2026-12-22T13:38+01:00",
    "poster": "https://www.circuitocinemabologna.it/wp-content/uploads/IS_1078-e1796313221914.jpg"
   },
   "https://www.circuitocinemabologna.it/film/wild-horse-nine": {
@@ -6576,7 +8012,7 @@
    "plot": "Novembre 1972. Al tribunale di Bobigny, un processo fuori dal comune scuote l’intera Francia. Marie-Claire Chevalier, 16 anni, è accusata di aver abortito illegalmente. Al banco dei testimoni, sua madre e tutte le donne che l’hanno aiutata. La loro avvocatessa, Gisèle Halimi, fa una scommessa folle, assurda: chiede loro di non dichiararsi colpevoli. Gisèle farà ciò che non è mai stato fatto prima, accuserà e attaccherà la legge, a rischio di perdere tutto.",
    "trailer": "https://www.youtube.com/watch?v=vAuHygZ9laE",
    "still": "https://www.circuitocinemabologna.it/wp-content/uploads/GISELE_AU_NOM_DE_TOUTES_cMarie-Camille-Orlando-e1795685920446.jpeg",
-   "fetched_at": "2026-12-15T09:36+01:00",
+   "fetched_at": "2026-12-22T13:38+01:00",
    "poster": "https://www.circuitocinemabologna.it/wp-content/uploads/GISELE_AU_NOM_DE_TOUTES_cMarie-Camille-Orlando-e1795685920446.jpeg"
   },
   "https://arlecchino.popupcinema.18tickets.it/film/117199": {
@@ -6610,7 +8046,7 @@
    "plot": "Dopo il passaggio a Venezia 2026, arriva in sala il nuovo film del leone di Monteverde, protagonisti Louis Garrel e Jasmine Trinca. “Come spesso è capitato, un altro Moretti che non ci si aspettava. Un film d’amore caldo, travolgente, come di rado se ne sono visti in Italia. Le vicende parallele di un uomo e una donna lungo i decenni, il loro incrociarsi, sfiorarsi, l’impossibilità e il persistere dei legami. E su tutto lo scorrere del tempo, malinconico e struggente, i padri e i figli. Il film, di libertà e scioltezza assoluta, è tratto da alcuni racconti di Eshkol Nevo, ma ricorda la leggerezza fulminea dei Sillabari di Parise. [...] Il sentimento pervade ogni inquadratura e il sottotono si apre a momenti lirici, visionari” (Emiliano Morreale).",
    "trailer": "https://www.youtube.com/watch?v=f4z6pq2tCjM",
    "still": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/11/SuccederA020notte20film-1200x630.webp",
-   "fetched_at": "2026-12-15T09:36+01:00"
+   "fetched_at": "2026-12-22T13:38+01:00"
   },
   "https://cinetecadibologna.it/programmazione/proiezione/un-talento-per-il-crimine": {
    "country": "GB, Italia",
@@ -6649,7 +8085,7 @@
    "plot": "Tratto dalla vita straordinaria del noto attivista per la sindrome di Tourette John Davidson, il suo percorso da adolescente incompreso, nella Gran Bretagna degli anni Ottanta fino a diventare oggi, un importante portavoce per la conoscenza e l’accettazione della sindrome di Tourette. Diagnosticato all’età di 15 anni, John affronta, contro ogni previsione, un’adolescenza difficile e il passaggio all’età adulta, trovando in sé stesso e nella gentilezza degli altri, l’ispirazione che lo porterà a scoprire il suo vero scopo nella vita.",
    "trailer": "https://www.youtube.com/watch?v=-6FO0xApovs",
    "still": "https://www.circuitocinemabologna.it/wp-content/uploads/IS_0392-e1796313194224.jpg",
-   "fetched_at": "2026-12-15T09:36+01:00",
+   "fetched_at": "2026-12-22T13:38+01:00",
    "poster": "https://www.circuitocinemabologna.it/wp-content/uploads/IS_0392-e1796313194224.jpg"
   },
   "https://www.circuitocinemabologna.it/film/wild-horse-nine-v-o": {
@@ -6671,7 +8107,7 @@
    "plot": "Novembre 1972. Al tribunale di Bobigny, un processo fuori dal comune scuote l’intera Francia. Marie-Claire Chevalier, 16 anni, è accusata di aver abortito illegalmente. Al banco dei testimoni, sua madre e tutte le donne che l’hanno aiutata. La loro avvocatessa, Gisèle Halimi, fa una scommessa folle, assurda: chiede loro di non dichiararsi colpevoli. Gisèle farà ciò che non è mai stato fatto prima, accuserà e attaccherà la legge, a rischio di perdere tutto.",
    "trailer": "https://www.youtube.com/watch?v=vAuHygZ9laE",
    "still": "https://www.circuitocinemabologna.it/wp-content/uploads/LAffaire-Marie-Claire-4-Photo-Marie-Camille-Orlando-c-2026-QUAD-FAM-ADNP-GAUMONT-FRANCE-3-CINEMA-e1796992042937.jpg",
-   "fetched_at": "2026-12-15T09:36+01:00",
+   "fetched_at": "2026-12-22T13:38+01:00",
    "poster": "https://www.circuitocinemabologna.it/wp-content/uploads/LAffaire-Marie-Claire-4-Photo-Marie-Camille-Orlando-c-2026-QUAD-FAM-ADNP-GAUMONT-FRANCE-3-CINEMA-e1796992042937.jpg"
   },
   "https://medica.popupcinema.18tickets.it/film/117165": {
@@ -6694,7 +8130,7 @@
    "plot": "Quasi due decenni dopo che ha preso il controllo dell’Impero, Paul Atreides ora un Imperatore spietato che deve affrontare le conseguenze del suo regno mentre vecchi alleati fanno ritorno, terrificanti nuove minacce emergono e il tradimento si annida in ogni ombra. Tormentato dalle visioni del crollo dell’Impero e dalla ricomparsa del suo amore perduto da tempo, Paul viene trascinato in una vasta cospirazione, al cui centro si trova Chani e il mistero che la circonda. Mentre la ribellione prende forma e i nemici si avvicinano, Paul dovrà confrontarsi con il vero prezzo del potere e con il destino delle persone che ama di più.",
    "trailer": "https://www.youtube.com/watch?v=hqO8w77vMpE",
    "still": "https://www.circuitocinemabologna.it/wp-content/uploads/Senza-titolo-e1796992609420.png",
-   "fetched_at": "2026-12-15T09:36+01:00",
+   "fetched_at": "2026-12-22T13:38+01:00",
    "poster": "https://www.circuitocinemabologna.it/wp-content/uploads/Senza-titolo-e1796992609420.png"
   },
   "https://www.circuitocinemabologna.it/film/un-talento-per-il-crimine-a-talent-for-murder-v-o": {
@@ -6705,7 +8141,7 @@
    "plot": "Un misterioso giovane collaboratore di una casa editrice newyorkese viene mandato in Svizzera per convincere la celebre scrittrice Patricia Highsmith a scrivere un ultimo capitolo della saga di Mr. Ripley.",
    "trailer": "https://www.youtube.com/watch?v=6ESrTTwDrHM",
    "still": "https://www.circuitocinemabologna.it/wp-content/uploads/22CUL-TALENT-FOR-MURDER-PIX-vcqk-videoSixteenByNine3000-v2.webp",
-   "fetched_at": "2026-12-15T09:36+01:00",
+   "fetched_at": "2026-12-22T13:38+01:00",
    "poster": "https://www.circuitocinemabologna.it/wp-content/uploads/22CUL-TALENT-FOR-MURDER-PIX-vcqk-videoSixteenByNine3000-v2.webp"
   },
   "https://arlecchino.popupcinema.18tickets.it/film/140991": {
@@ -6725,6 +8161,29 @@
    "plot": "“Nasce il cinema moderno: in due ore Welles stravolge struttura narrativa, tempi del racconto, tecniche di ripresa e montaggio. Come un Dio bambino che su una slitta scivola sulla propria creazione: grande come il mondo, piccola come una sfera di cristallo. Un capolavoro di sprezzatura, opera di un genio del Rinascimento nato per errore nel Wisconsin. La cinepresa è il giocattolo supremo e il vero protagonista, demiurgo mosso da un’ambizione smisurata (e consapevole del proprio scacco): raccontare la vita di un uomo. Un uomo americano”. (Altiero Scicchitano)",
    "still": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2023/11/PREF_Quarto_potere_01-1200x630.jpg",
    "fetched_at": "2026-12-20T02:52+01:00"
+  },
+  "https://medica.popupcinema.18tickets.it/film/55686": {
+   "year": 2025,
+   "cast": "Luise Heyer, Lena Urzendowsky, Claudia Geisler Bading, Lea Drinda, Hanna Heckt, Laeni Geiseler, Florian Geißelmann, Andreas A... Trama La storia di quattro generazioni di donne di una fattoria nell'Altmark: Alma è una bambina silenziosa che cresce negli anni della grande guerra, testimone inconsapevole di un segreto legato all'amputazione di una gamba di un parente; durante il secondo dopoguerra, la sua discendente Erika è attratta da quella stessa persona; sua nipote Angelika negli anni '80 scopre la propria sessualità adolescenziale, ma è insidiata dallo zio orco: ai giorni nostri, la fattoria, diventata una casa vacanze, è testimone dell'amicizia della malinconica Lenka con una ragazza che ha perso la madre. Info 149 min",
+   "plot": "La storia di quattro generazioni di donne di una fattoria nell'Altmark: Alma è una bambina silenziosa che cresce negli anni della grande guerra, testimone inconsapevole di un segreto legato all'amputazione di una gamba di un parente; durante il secondo dopoguerra, la sua discendente Erika è attratta da quella stessa persona; sua nipote Angelika negli anni '80 scopre la propria sessualità adolescenziale, ma è insidiata dallo zio orco: ai giorni nostri, la fattoria, diventata una casa vacanze, è testimone dell'amicizia della malinconica Lenka con una ragazza che ha perso la madre.",
+   "genre": "Dramma",
+   "duration": 149,
+   "trailer": "https://www.youtube.com/watch?v=AuhvZTbJGwE",
+   "poster": "https://cdn.18tickets.net/ccb/uploads/film/playbill/55686/standard_ba27c454-098a-476c-933c-6d6dfc323f4d.jpg",
+   "fetched_at": "2026-12-16T16:56+01:00",
+   "wd_checked": true,
+   "country": "Germania"
+  },
+  "https://medica.popupcinema.18tickets.it/film/22912": {
+   "year": 2023,
+   "cast": "Ilça Moreno, Louise Mauroy Panzani, Fredy Gomes Tavares, Abnara Gomes Varela, Arnaud Rebotini, Domingos Borges Almeida Trama È un rapporto di affetto sincero e potente, quello tra Cléo, sei anni, e la sua tata Gloria, un legame del tutto simile a quello che lega madre e figlia. Così, quando Gloria deve tornare a Capo Verde per prendersi cura della sua famiglia, la separazione è dolorosa. Ma c’è ancora tempo, c’è ancora un momento per stare insieme: con il permesso del padre, Cléo viaggia fino al Paese natale della sua tata e passa con lei un’ultima estate carica di dolcezza e speranza. Un’esperienza indimenticabile per imparare a crescere e gettarsi con coraggio nell’incertezza del futuro. Info 84 min",
+   "plot": "È un rapporto di affetto sincero e potente, quello tra Cléo, sei anni, e la sua tata Gloria, un legame del tutto simile a quello che lega madre e figlia. Così, quando Gloria deve tornare a Capo Verde per prendersi cura della sua famiglia, la separazione è dolorosa. Ma c’è ancora tempo, c’è ancora un momento per stare insieme: con il permesso del padre, Cléo viaggia fino al Paese natale della sua tata e passa con lei un’ultima estate carica di dolcezza e speranza. Un’esperienza indimenticabile per imparare a crescere e gettarsi con coraggio nell’incertezza del futuro.",
+   "genre": "Dramma",
+   "duration": 84,
+   "trailer": "https://www.youtube.com/watch?v=HiEkJL9xkN4",
+   "poster": "https://cdn.18tickets.net/ccb/uploads/film/playbill/22912/standard_5194e7b8-5fed-494e-becc-fcb6ab147d1f.jpg",
+   "fetched_at": "2026-12-16T16:56+01:00",
+   "wd_checked": true
   },
   "https://cinetecadibologna.it/programmazione/proiezione/varda-by-agnes": {
    "country": "Francia",
@@ -6826,7 +8285,30 @@
    "duration": 93,
    "plot": "“Era un film ‘politico’ che descriveva la crisi ideologica ed esistenziale di un militante della sinistra dopo il crollo dei miti e delle illusioni provocato dalla denuncia dello stalinismo. Nel 1965 era una novità per il cinema. Per produrlo, Vancini e io abbiamo dovuto ipotecare le nostre case. L’impresa fu possibile soltanto perché gli interpreti del film (Enrico Maria Salerno, Gian Maria Volonté, Jacqueline Sassard e Anouk Aimée) non esitarono a lavorare per un compenso simbolico, e un noleggiatore intelligente, Renzo Ventavoli, ci procurò un minimo garantito di cinquanta milioni” (Mario Gallo). Copia proveniente da CSC – Cineteca Nazionale",
    "still": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/11/GAL_4-1200x630.jpg",
-   "fetched_at": "2026-12-15T09:36+01:00"
+   "fetched_at": "2026-12-22T13:38+01:00"
+  },
+  "https://bristol.popupcinema.18tickets.it/film/141024": {
+   "year": 2026,
+   "cast": "Johnny Depp, Rupert Grint, Daisy Ridley, Ian Mc Kellen, Andrea Riseborough, Sam Claflin, Tramell Tillman, Arthur Conti, Ellie... Trama Un anziano avaro intraprende un viaggio soprannaturale dopo che le visite del fantasma del suo ex socio in affari e degli Spiriti del Natale passato, presente e ancora da venire lo costringono a confrontarsi con il suo passato e a lottare per una seconda possibilità di felicità. Info 118 min",
+   "plot": "Un anziano avaro intraprende un viaggio soprannaturale dopo che le visite del fantasma del suo ex socio in affari e degli Spiriti del Natale passato, presente e ancora da venire lo costringono a confrontarsi con il suo passato e a lottare per una seconda possibilità di felicità.",
+   "genre": "Commedia, Fantasy",
+   "duration": 118,
+   "trailer": "https://www.youtube.com/watch?v=FATCofGu-6k",
+   "poster": "https://cdn.18tickets.net/ccb/uploads/film/playbill/141024/standard_066783da-e2a0-4e7e-ab5c-05ef609c016f.jpg",
+   "fetched_at": "2026-12-22T13:38+01:00",
+   "wd_checked": true
+  },
+  "https://arlecchino.popupcinema.18tickets.it/film/130962": {
+   "year": 2025,
+   "cast": "Matthew Mc Conaughey, Kurt Russell, Angelina Looking Glass, Cole Sprouse, Scott Shepherd, Rob Morgan, Tony Revolori, Jake Hor... Trama Nel cuore delle zone più remote dell'Oklahoma rurale, il carismatico e talentuoso musicista Amziah King guida una strampalata band di bluegrass e gestisce la principale azienda produttrice di miele della zona. Quando la figlia adottiva, con cui non ha più rapporti da tempo, fa ritorno inaspettatamente, Amziah coglie al volo l'occasione per riallacciare i rapporti e creare un'attività di famiglia. Ma il mercato del miele è spietato e i rivali di Amziah minacciano di distruggere tutto ciò che ha costruito. Info 131 min",
+   "plot": "Nel cuore delle zone più remote dell'Oklahoma rurale, il carismatico e talentuoso musicista Amziah King guida una strampalata band di bluegrass e gestisce la principale azienda produttrice di miele della zona. Quando la figlia adottiva, con cui non ha più rapporti da tempo, fa ritorno inaspettatamente, Amziah coglie al volo l'occasione per riallacciare i rapporti e creare un'attività di famiglia. Ma il mercato del miele è spietato e i rivali di Amziah minacciano di distruggere tutto ciò che ha costruito.",
+   "genre": "Thriller, Dramma, Crime",
+   "duration": 131,
+   "trailer": "https://www.youtube.com/watch?v=X3iIJzlJpF0",
+   "poster": "https://cdn.18tickets.net/ccb/uploads/film/playbill/130962/standard_82807609-f923-4e8a-a7dc-31b5827e6abc.jpg",
+   "fetched_at": "2026-12-22T13:38+01:00",
+   "wd_checked": true,
+   "country": "Stati Uniti d'America, Regno Unito"
   },
   "https://cinetecadibologna.it/programmazione/proiezione/bellissima": {
    "country": "Italia",
@@ -6854,7 +8336,7 @@
    "duration": 115,
    "plot": "Una donna si presenta all’improvviso a casa della figlia per raccontarle la verità sulla loro famiglia, segnata da un patto stretto molti anni prima con un’estranea. Un segreto custodito a lungo che ora torna a reclamare il suo prezzo. Selezionato per rappresentare l’Italia agli Oscar 2027, “è un film esilarante e mozzafiato in cui Valeria Bruni Tedeschi ci regala la performance migliore della sua carriera” (Peter Bradshaw). “È una saga familiare e un thriller psicologico. Ma è soprattutto una tragedia, nella sua definizione aristotelica: un racconto che suscita pietà e terrore per condurre lo spettatore alla catarsi. Pietà e terrore, violenza e tenerezza: per me, l’esperienza di questo film nasce esattamente dal loro incontro” (Paolo Strippoli).",
    "still": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/11/coverlg-41-1200x630.jpg",
-   "fetched_at": "2026-12-15T09:36+01:00"
+   "fetched_at": "2026-12-22T13:38+01:00"
   },
   "https://cinetecadibologna.it/programmazione/proiezione/the-blues-brothers-2": {
    "country": "USA",
@@ -6862,7 +8344,19 @@
    "duration": 133,
    "plot": "Quando il gioco si fa duro... Questione di stile. Che cosa ha fatto di una farsa slapstick, concepita da John Landis e Dan Aykroyd come “un incrocio tra Singin’ in the Rain e Ben-Hur ”, un cult inossidabile, un fenomeno di costume, uno degli ultimi titoli della (post)modernità a suscitare un’autentica vampata cinefila? Sagome nere ben disegnate, cappelli e cravattine, occhiali Wayfarer, le taciturne camminate di Aykroyd e Belushi, orfani ribelli con una buona causa: segni che Landis tiene sempre a fuoco nell’apoteosi di musica blues e di macchine sfasciate. (pcris)",
    "still": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2023/11/bk2fTuIhQIvdAA3RbnrnvLvuaTc-1200x630.jpg",
-   "fetched_at": "2026-12-15T09:36+01:00"
+   "fetched_at": "2026-12-22T13:38+01:00"
+  },
+  "https://arlecchino.popupcinema.18tickets.it/film/142543": {
+   "year": 2026,
+   "cast": "Dwayne Johnson, Kevin Hart, Jack Black, Karen Gillan, Alex Wolff, Morgan Turner, Madison Iseman, Ser'darius Blain, Brittany O... Trama DOPO ESSERE SOPRAVVISSUTI ALLE GIUNGLE DI JUMANJI, I PROTAGONISTI AFFRONTANO UNA MINACCIA ANCORA PIÙ GRANDE: IL GIOCO RIESCE A LIBERARSI DALLA CONSOLE. Info 121 min",
+   "plot": "DOPO ESSERE SOPRAVVISSUTI ALLE GIUNGLE DI JUMANJI, I PROTAGONISTI AFFRONTANO UNA MINACCIA ANCORA PIÙ GRANDE: IL GIOCO RIESCE A LIBERARSI DALLA CONSOLE.",
+   "genre": "Avventura, Commedia, Fantasy",
+   "duration": 121,
+   "trailer": "https://www.youtube.com/watch?v=j1q8fiYrJ9c",
+   "poster": "https://cdn.18tickets.net/ccb/uploads/film/playbill/142543/standard_cc5b7da8-104e-46a6-bea6-03ee9d230944.jpg",
+   "fetched_at": "2026-12-22T13:38+01:00",
+   "wd_checked": true,
+   "country": "Stati Uniti d'America"
   },
   "https://www.circuitocinemabologna.it/film/salute": {
    "cast": "Antonio Albanese, Virginia Raffaele, Francesco Paolantoni, Biagio Izzo, Leo Gullotta, Marina Confalone, Nunzio Petti, Emilio Solfrizzi",
@@ -6882,6 +8376,18 @@
    "plot": "Arendelle è un piccolo regno immerso in un perenne inverno a causa di un potente incantesimo. Unica in grado di spezzare il maleficio, Elsa, primogenita della famiglia reale, fugge per timore dei propri poteri magici. Sulle sue tracce si mette la sorella Anna, che attraversa territori freddi e impervi in compagnia di un giovane coraggioso boscaiolo, della sua renna e di un bizzarro pupazzo di neve. Ispirato alla fiaba di Andersen La regina delle nevi , il cinquantatreesimo classico Disney è un’avventura toccante e divertente sul profondo legame tra due sorelle. Animazione. Dai 6 anni in su",
    "still": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2023/11/frozen-1200x630.png",
    "fetched_at": "2026-12-16T06:00+01:00"
+  },
+  "https://bristol.popupcinema.18tickets.it/film/133665": {
+   "year": 2026,
+   "cast": "Hailee Steinfeld, Rashida Jones, Jodie Foster, Walton Goggins, Tracey Ullman, Stephen Fry, Henry Winkler, Dan Stevens, Brett ... Trama Billie Doe, un'adolescente impulsiva e non convenzionale, scopre di avere abilità magiche che la portano dalla periferia a Hexe, un regno di streghe. Con la cauta madre Alice indaga sui segreti di famiglia legati al mondo delle streghe. Info 93 min",
+   "plot": "Billie Doe, un'adolescente impulsiva e non convenzionale, scopre di avere abilità magiche che la portano dalla periferia a Hexe, un regno di streghe. Con la cauta madre Alice indaga sui segreti di famiglia legati al mondo delle streghe.",
+   "genre": "Animazione, Avventura, Famiglia, Fantasy",
+   "duration": 93,
+   "trailer": "https://www.youtube.com/watch?v=3yTZi6aXTDo",
+   "poster": "https://cdn.18tickets.net/ccb/uploads/film/playbill/133665/standard_5c98baee-0d7a-4ea3-9025-6071aa0e71de.jpg",
+   "fetched_at": "2026-12-22T13:38+01:00",
+   "wd_checked": true,
+   "country": "Stati Uniti d'America"
   },
   "https://www.cinemateatrogalliera.it/il-corsetto": {
    "country": "Francia, Belgio",
@@ -6913,6 +8419,18 @@
    "trailer": "https://www.youtube.com/watch?v=djscxQOf8bo",
    "still": "https://www.cinemateatrogalliera.it/wp-content/uploads/2026/12/REEL-NATALE-OK-DATE-3.png",
    "fetched_at": "2026-12-21T13:54+01:00"
+  },
+  "https://bristol.popupcinema.18tickets.it/film/142476": {
+   "year": 2026,
+   "cast": "Antonio Albanese, Virginia Raffaele, Francesco Paolantoni, Biagio Izzo, Emilio Solfrizzi, Leo Gullotta, Marina Confalone, Nun... Trama Un chirurgo estetico che passa più tempo sui social che in corsia. Una primaria che si fa in quattro per i suoi pazienti e non molla mai. Un incidente con un camion che trasporta zampogne. Una regione che forse non esiste dove si trova l’ospedale più pazzo e umano del mondo. Il Sant’Onofrio Martire non è solo un policlinico ma un microcosmo coloratissimo popolato da infermieri che ballano lo Joropo, pazienti che fanno i medici, corsie dove si mangiano cotolette e pallotte cacio e ova. Info 96 min",
+   "plot": "Un chirurgo estetico che passa più tempo sui social che in corsia. Una primaria che si fa in quattro per i suoi pazienti e non molla mai. Un incidente con un camion che trasporta zampogne. Una regione che forse non esiste dove si trova l’ospedale più pazzo e umano del mondo. Il Sant’Onofrio Martire non è solo un policlinico ma un microcosmo coloratissimo popolato da infermieri che ballano lo Joropo, pazienti che fanno i medici, corsie dove si mangiano cotolette e pallotte cacio e ova.",
+   "genre": "Commedia",
+   "duration": 96,
+   "trailer": "https://www.youtube.com/watch?v=bRp3Zu8dhA4",
+   "poster": "https://cdn.18tickets.net/ccb/uploads/film/playbill/142476/standard_3947b59c-32b6-438d-a29f-7d2f15138029.jpg",
+   "fetched_at": "2026-12-22T13:38+01:00",
+   "wd_checked": true,
+   "country": "Italia"
   },
   "https://cinetecadibologna.it/programmazione/proiezione/habemus-papam": {
    "country": "Italia",
@@ -6963,6 +8481,16 @@
    "wd_checked": true,
    "country": "Italia, Francia"
   },
+  "https://arlecchino.popupcinema.18tickets.it/film/124326": {
+   "year": 2026,
+   "cast": "Elizabeth Holmes Trama Trentaquattro giorni prima di entrare in carcere per scontare una condanna per frode, Elizabeth Holmes, fondatrice della startup Theranos, invita una troupe a documentare ogni suo movimento. Quello che comincia come un ritratto intimo si trasforma in un viaggio di tre anni, nel quale la relazione tra chi filma e chi viene filmato rende sempre più incerto il confine tra osservazione e messa in scena. Info 174 min",
+   "plot": "Trentaquattro giorni prima di entrare in carcere per scontare una condanna per frode, Elizabeth Holmes, fondatrice della startup Theranos, invita una troupe a documentare ogni suo movimento. Quello che comincia come un ritratto intimo si trasforma in un viaggio di tre anni, nel quale la relazione tra chi filma e chi viene filmato rende sempre più incerto il confine tra osservazione e messa in scena.",
+   "duration": 174,
+   "poster": "https://cdn.18tickets.net/ccb/uploads/film/playbill/124326/standard_f364dca4-462a-480e-9acb-69fa41858838.jpg",
+   "fetched_at": "2026-12-17T19:59+01:00",
+   "wd_checked": true,
+   "country": "Stati Uniti d'America"
+  },
   "https://cinetecadibologna.it/programmazione/proiezione/a-qualcuno-piace-caldo": {
    "country": "USA",
    "year": 1959,
@@ -6971,6 +8499,29 @@
    "trailer": "https://www.youtube.com/watch?v=e4Xl2CrewiE",
    "still": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2021/12/A-qualcuno-piace-caldo.jpg",
    "fetched_at": "2026-12-17T00:25+01:00"
+  },
+  "https://medica.popupcinema.18tickets.it/film/61329": {
+   "year": 2026,
+   "cast": "Margot Ringard Oldra, Oscar Tresanini, Nathanaël Perrot, Alma Jodorowsky, Swann Arlaud, Vincent Macaigne, Louis Garrel, Willi... Trama E se gli arcobaleni fossero in realtà... dei viaggiatori spaziotemporali? Arco ha dieci anni e viene da un lontanissimo futuro. Durante il suo primo viaggio nella sua tuta arcobaleno, perde il controllo e precipita nel suo passato, che è un futuro a noi prossimo. Iris, una ragazza della sua stessa età, lo vede cadere dal cielo. Farà tutto il possibile per aiutarlo a tornare a casa. Info 90 min",
+   "plot": "E se gli arcobaleni fossero in realtà... dei viaggiatori spaziotemporali? Arco ha dieci anni e viene da un lontanissimo futuro. Durante il suo primo viaggio nella sua tuta arcobaleno, perde il controllo e precipita nel suo passato, che è un futuro a noi prossimo. Iris, una ragazza della sua stessa età, lo vede cadere dal cielo. Farà tutto il possibile per aiutarlo a tornare a casa.",
+   "genre": "Animazione, Avventura, Fantascienza, Famiglia, Fantasy, Dramma",
+   "duration": 90,
+   "trailer": "https://www.youtube.com/watch?v=f_ezeM-FhFk",
+   "poster": "https://cdn.18tickets.net/ccb/uploads/film/playbill/61329/standard_5a8c6dd5-693d-46de-a263-0af75e00199e.jpg",
+   "fetched_at": "2026-12-17T19:59+01:00",
+   "wd_checked": true
+  },
+  "https://arlecchino.popupcinema.18tickets.it/film/142575": {
+   "year": 2026,
+   "cast": "Dwayne Johnson, Kevin Hart, Jack Black, Karen Gillan, Alex Wolff, Morgan Turner, Madison Iseman, Ser'darius Blain, Brittany O... Trama DOPO ESSERE SOPRAVVISSUTI ALLE GIUNGLE DI JUMANJI, I PROTAGONISTI AFFRONTANO UNA MINACCIA ANCORA PIÙ GRANDE: IL GIOCO RIESCE A LIBERARSI DALLA CONSOLE. Info 121 min",
+   "plot": "DOPO ESSERE SOPRAVVISSUTI ALLE GIUNGLE DI JUMANJI, I PROTAGONISTI AFFRONTANO UNA MINACCIA ANCORA PIÙ GRANDE: IL GIOCO RIESCE A LIBERARSI DALLA CONSOLE.",
+   "genre": "Avventura, Commedia, Fantasy",
+   "duration": 121,
+   "trailer": "https://www.youtube.com/watch?v=j1q8fiYrJ9c",
+   "poster": "https://cdn.18tickets.net/ccb/uploads/film/playbill/142575/standard_5ea1c697-6d8e-431e-b6b3-2b49981c13d1.jpg",
+   "fetched_at": "2026-12-22T13:38+01:00",
+   "wd_checked": true,
+   "country": "Stati Uniti d'America"
   },
   "https://cinetecadibologna.it/programmazione/proiezione/gli-aristogatti": {
    "country": "USA",
@@ -7050,16 +8601,6 @@
    "still": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2023/11/casablanca_1-min-1200x630.jpg",
    "fetched_at": "2026-12-18T00:36+01:00"
   },
-  "https://arlecchino.popupcinema.18tickets.it/film/124326": {
-   "year": 2026,
-   "cast": "Elizabeth Holmes Trama Trentaquattro giorni prima di entrare in carcere per scontare una condanna per frode, Elizabeth Holmes, fondatrice della startup Theranos, invita una troupe a documentare ogni suo movimento. Quello che comincia come un ritratto intimo si trasforma in un viaggio di tre anni, nel quale la relazione tra chi filma e chi viene filmato rende sempre più incerto il confine tra osservazione e messa in scena. Info 174 min",
-   "plot": "Trentaquattro giorni prima di entrare in carcere per scontare una condanna per frode, Elizabeth Holmes, fondatrice della startup Theranos, invita una troupe a documentare ogni suo movimento. Quello che comincia come un ritratto intimo si trasforma in un viaggio di tre anni, nel quale la relazione tra chi filma e chi viene filmato rende sempre più incerto il confine tra osservazione e messa in scena.",
-   "duration": 174,
-   "poster": "https://cdn.18tickets.net/ccb/uploads/film/playbill/124326/standard_f364dca4-462a-480e-9acb-69fa41858838.jpg",
-   "fetched_at": "2026-12-17T19:59+01:00",
-   "wd_checked": true,
-   "country": "Stati Uniti d'America"
-  },
   "https://www.cinemateatrogalliera.it/calle-malaga": {
    "plot": "CALLE MALAGA di Maryam Touzani (Spagna | 2025) drammatico | durata 116 min. con Marta Etura, Carmen Maura, María Alfonsa Rosso, Miguel Garcés, Ahmed Boulane, Fouad Mnebhi, Sanae Regragui, Mohammed El Aouni, Ghali Errazqi, Tarik Gharbaoui, Youssef Imrani",
    "trailer": "https://www.youtube.com/watch?v=vtZOgip3yt8",
@@ -7084,17 +8625,6 @@
    "still": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2023/09/dicembre_15_venerdi_the_rocky_horror_pictures_show.jpg",
    "fetched_at": "2026-12-18T00:36+01:00"
   },
-  "https://medica.popupcinema.18tickets.it/film/61329": {
-   "year": 2026,
-   "cast": "Margot Ringard Oldra, Oscar Tresanini, Nathanaël Perrot, Alma Jodorowsky, Swann Arlaud, Vincent Macaigne, Louis Garrel, Willi... Trama E se gli arcobaleni fossero in realtà... dei viaggiatori spaziotemporali? Arco ha dieci anni e viene da un lontanissimo futuro. Durante il suo primo viaggio nella sua tuta arcobaleno, perde il controllo e precipita nel suo passato, che è un futuro a noi prossimo. Iris, una ragazza della sua stessa età, lo vede cadere dal cielo. Farà tutto il possibile per aiutarlo a tornare a casa. Info 90 min",
-   "plot": "E se gli arcobaleni fossero in realtà... dei viaggiatori spaziotemporali? Arco ha dieci anni e viene da un lontanissimo futuro. Durante il suo primo viaggio nella sua tuta arcobaleno, perde il controllo e precipita nel suo passato, che è un futuro a noi prossimo. Iris, una ragazza della sua stessa età, lo vede cadere dal cielo. Farà tutto il possibile per aiutarlo a tornare a casa.",
-   "genre": "Animazione, Avventura, Fantascienza, Famiglia, Fantasy, Dramma",
-   "duration": 90,
-   "trailer": "https://www.youtube.com/watch?v=f_ezeM-FhFk",
-   "poster": "https://cdn.18tickets.net/ccb/uploads/film/playbill/61329/standard_5a8c6dd5-693d-46de-a263-0af75e00199e.jpg",
-   "fetched_at": "2026-12-17T19:59+01:00",
-   "wd_checked": true
-  },
   "https://www.cinemateatrogalliera.it/festa-in-casa-muppet": {
    "country": "U.S.A., UK",
    "year": 1992,
@@ -7105,6 +8635,18 @@
    "trailer": "https://www.youtube.com/watch?v=PYWe8vN2MAw",
    "still": "https://www.cinemateatrogalliera.it/wp-content/uploads/2026/12/71.png",
    "fetched_at": "2026-12-21T23:03+01:00"
+  },
+  "https://arlecchino.popupcinema.18tickets.it/film/131125": {
+   "year": 2025,
+   "cast": "Matthew Mc Conaughey, Kurt Russell, Angelina Looking Glass, Cole Sprouse, Scott Shepherd, Rob Morgan, Tony Revolori, Jake Hor... Trama Nel cuore delle zone più remote dell'Oklahoma rurale, il carismatico e talentuoso musicista Amziah King guida una strampalata band di bluegrass e gestisce la principale azienda produttrice di miele della zona. Quando la figlia adottiva, con cui non ha più rapporti da tempo, fa ritorno inaspettatamente, Amziah coglie al volo l'occasione per riallacciare i rapporti e creare un'attività di famiglia. Ma il mercato del miele è spietato e i rivali di Amziah minacciano di distruggere tutto ciò che ha costruito. Info 130 min",
+   "plot": "Nel cuore delle zone più remote dell'Oklahoma rurale, il carismatico e talentuoso musicista Amziah King guida una strampalata band di bluegrass e gestisce la principale azienda produttrice di miele della zona. Quando la figlia adottiva, con cui non ha più rapporti da tempo, fa ritorno inaspettatamente, Amziah coglie al volo l'occasione per riallacciare i rapporti e creare un'attività di famiglia. Ma il mercato del miele è spietato e i rivali di Amziah minacciano di distruggere tutto ciò che ha costruito.",
+   "genre": "Thriller, Dramma, Crime",
+   "duration": 130,
+   "trailer": "https://www.youtube.com/watch?v=X3iIJzlJpF0",
+   "poster": "https://cdn.18tickets.net/ccb/uploads/film/playbill/131125/standard_dea9f996-ba96-4662-8c28-af80095a3ca0.jpg",
+   "fetched_at": "2026-12-22T13:38+01:00",
+   "wd_checked": true,
+   "country": "Stati Uniti d'America, Regno Unito"
   },
   "https://www.cinemateatrogalliera.it/il-canto-della-foresta": {
    "plot": "IL CANTO DELLA FORESTA di Vincent Munier (Francia | 2025) documentario | durata 95 minuti con la voce narrante di Vasco Brondi e le musiche di Warren Ellis SELEZIONE DOC",
@@ -7119,6 +8661,18 @@
    "plot": "Un film su Berlusconi che non si può fare e non si farà. Perché Berlusconi è irrappresentabile, multiforme, ubiquo, “parassita dell’immaginario” (Gianni Canova). O in fondo è solo la maschera d’una tragicommedia stantia, e la vita è altrove: in un addio dolce e straziato, nel traffico di Roma. Quando Moretti si fa Berlusconi, è la collisione di due narcisismi titanici: ne esce un personaggio cupo, scespiriano, di inverosimile altezza. Anche l’Italia è altrove. (pcris)",
    "still": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/11/il-caimano-orlando-1200x630.jpg",
    "fetched_at": "2026-12-19T03:04+01:00"
+  },
+  "https://bristol.popupcinema.18tickets.it/film/142509": {
+   "year": 2026,
+   "cast": "Antonio Albanese, Virginia Raffaele, Francesco Paolantoni, Biagio Izzo, Emilio Solfrizzi, Leo Gullotta, Marina Confalone, Nun... Trama Un chirurgo estetico che passa più tempo sui social che in corsia. Una primaria che si fa in quattro per i suoi pazienti e non molla mai. Un incidente con un camion che trasporta zampogne. Una regione che forse non esiste dove si trova l’ospedale più pazzo e umano del mondo. Il Sant’Onofrio Martire non è solo un policlinico ma un microcosmo coloratissimo popolato da infermieri che ballano lo Joropo, pazienti che fanno i medici, corsie dove si mangiano cotolette e pallotte cacio e ova. Info 96 min",
+   "plot": "Un chirurgo estetico che passa più tempo sui social che in corsia. Una primaria che si fa in quattro per i suoi pazienti e non molla mai. Un incidente con un camion che trasporta zampogne. Una regione che forse non esiste dove si trova l’ospedale più pazzo e umano del mondo. Il Sant’Onofrio Martire non è solo un policlinico ma un microcosmo coloratissimo popolato da infermieri che ballano lo Joropo, pazienti che fanno i medici, corsie dove si mangiano cotolette e pallotte cacio e ova.",
+   "genre": "Commedia",
+   "duration": 96,
+   "trailer": "https://www.youtube.com/watch?v=bRp3Zu8dhA4",
+   "poster": "https://cdn.18tickets.net/ccb/uploads/film/playbill/142509/standard_25ae89f8-dca3-4208-9b47-4ed73fafd675.jpg",
+   "fetched_at": "2026-12-22T13:38+01:00",
+   "wd_checked": true,
+   "country": "Italia"
   },
   "https://cinetecadibologna.it/programmazione/proiezione/blue-jasmine": {
    "country": "USA",
@@ -7201,6 +8755,17 @@
    "still": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/11/THE_SOCIAL-07685_r-1200x630.webp",
    "fetched_at": "2026-12-20T00:03+01:00"
   },
+  "https://jolly.popupcinema.18tickets.it/film/142608": {
+   "year": 2026,
+   "cast": "Julianne Moore, Paul Giamatti, Halle Bailey, Colton Ryan, Eldar İsgəndərov, K. Todd Freeman, Susan Blommaert, Jesse Eisenber... Trama Mona Friedman è una donna timida e riservata, abituata a una vita tranquilla. Tutto cambia quando viene scelta per entrare in una compagnia teatrale amatoriale. Spinta da un regista deciso a far emergere il suo talento, Mona scoprirà una passione inaspettata per la recitazione, trasformandosi in un'attrice determinata a difendere il proprio ruolo e la propria visione artistica. Info 106 min",
+   "plot": "Mona Friedman è una donna timida e riservata, abituata a una vita tranquilla. Tutto cambia quando viene scelta per entrare in una compagnia teatrale amatoriale. Spinta da un regista deciso a far emergere il suo talento, Mona scoprirà una passione inaspettata per la recitazione, trasformandosi in un'attrice determinata a difendere il proprio ruolo e la propria visione artistica.",
+   "genre": "Commedia, Musica, Dramma",
+   "duration": 106,
+   "trailer": "https://www.youtube.com/watch?v=UpLX64oyWqU",
+   "poster": "https://cdn.18tickets.net/ccb/uploads/film/playbill/142608/standard_531863df-c51c-4680-acb6-4e1f20e4e71c.jpg",
+   "fetched_at": "2026-12-22T13:38+01:00",
+   "wd_checked": true
+  },
   "https://cinetecadibologna.it/programmazione/proiezione/little-miss-sunshine": {
    "country": "USA",
    "year": 2006,
@@ -7232,6 +8797,40 @@
    "plot": "Da un testo di Aldous Huxley, adattato per il teatro da John Whiting, Russell realizza il suo film più esplosivo. Un monastero. L’abate Grandier è un prete che non disdegna i piaceri carnali. La sua bellezza non lascia indifferente madre Jeanne des Anges. Lotte di potere, seduzioni, isteria, possessione demoniaca. A Venezia 1971 il film è accusato di blasfemia e innesca un turbine di polemiche che lo porteranno al sequestro. Nella sua versione integrale “è un capolavoro senza compromessi, ancora più attuale in questi tempi di ‘post-verità’ di quanto non lo fosse quando Russell diede forma per la prima volta ai suoi indimenticabili eccessi di ardente intensità” (Mark Kermode). Fondamentali le scenografie di Derek Jarman, alla sua prima esperienza nel cinema. Restaurato nel 2026 da Warner Bros., a partire dal negativo camera originale",
    "still": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/09/vague-visages-of-love-and-other-demons-the-devils-one-1200x630.webp",
    "fetched_at": "2026-12-21T03:00+01:00"
+  },
+  "https://arlecchino.popupcinema.18tickets.it/film/142608": {
+   "year": 2026,
+   "cast": "Julianne Moore, Paul Giamatti, Halle Bailey, Colton Ryan, Eldar İsgəndərov, K. Todd Freeman, Susan Blommaert, Jesse Eisenber... Trama Mona Friedman è una donna timida e riservata, abituata a una vita tranquilla. Tutto cambia quando viene scelta per entrare in una compagnia teatrale amatoriale. Spinta da un regista deciso a far emergere il suo talento, Mona scoprirà una passione inaspettata per la recitazione, trasformandosi in un'attrice determinata a difendere il proprio ruolo e la propria visione artistica. Info 106 min",
+   "plot": "Mona Friedman è una donna timida e riservata, abituata a una vita tranquilla. Tutto cambia quando viene scelta per entrare in una compagnia teatrale amatoriale. Spinta da un regista deciso a far emergere il suo talento, Mona scoprirà una passione inaspettata per la recitazione, trasformandosi in un'attrice determinata a difendere il proprio ruolo e la propria visione artistica.",
+   "genre": "Commedia, Musica, Dramma",
+   "duration": 106,
+   "trailer": "https://www.youtube.com/watch?v=UpLX64oyWqU",
+   "poster": "https://cdn.18tickets.net/ccb/uploads/film/playbill/142608/standard_531863df-c51c-4680-acb6-4e1f20e4e71c.jpg",
+   "fetched_at": "2026-12-22T13:38+01:00",
+   "wd_checked": true
+  },
+  "https://medica.popupcinema.18tickets.it/film/27028": {
+   "year": 2023,
+   "cast": "Guillaume Canet, Alba Rohrwacher, Sharif Andoura, Emmy Boissard Paumelle, Marie Drucker, Lucette Beudin, Gilberte Bellus, Hug... Trama Mathieu vive a Parigi, Alice in una piccola localita' di mare nella Francia occidentale. Lui e' un famoso attore in procinto di compiere cinquant’anni, lei un’insegnante di piano sulla quarantina. Innamorati quindici anni fa, successivamente separati. Il tempo e' passato. Ciascuno ha preso la propria strada e le ferite si sono lentamente rimarginate. Quando Mathieu va in una spa per cercare di superare la malinconia che lo attanaglia, si imbatte in Alice. Info 115 min",
+   "plot": "Mathieu vive a Parigi, Alice in una piccola localita' di mare nella Francia occidentale. Lui e' un famoso attore in procinto di compiere cinquant’anni, lei un’insegnante di piano sulla quarantina. Innamorati quindici anni fa, successivamente separati. Il tempo e' passato. Ciascuno ha preso la propria strada e le ferite si sono lentamente rimarginate. Quando Mathieu va in una spa per cercare di superare la malinconia che lo attanaglia, si imbatte in Alice.",
+   "genre": "Dramma",
+   "duration": 115,
+   "trailer": "https://www.youtube.com/watch?v=VvM8yj4X-Gk",
+   "poster": "https://cdn.18tickets.net/ccb/uploads/film/playbill/27028/standard_25fab2c7-4193-4875-8590-d41166fc000d.jpg",
+   "fetched_at": "2026-12-22T13:38+01:00",
+   "wd_checked": true
+  },
+  "https://medica.popupcinema.18tickets.it/film/117331": {
+   "year": 2026,
+   "cast": "Lorenzo Aloi, Paola Gioia Kaze Formisano, Mattia Mor, Kyshan Wilson, Johnny Marsiglia, Levante, Ensi, Rosa Chemical, Axos, Al... Trama Samuele, detto Sami, è un giovane rider, che ogni giorno si muove per le strade di Milano con la sua bici. La notte di Capodanno, mentre la città esplode di luci, consegna un enorme ordine di sushi in una lussuosa villa. Invitato a rimanere per la serata, incontra Nia, una ragazza libera e irrequieta che come lui si sente fuori posto nel mondo, con cui scatta subito una forte connessione. Ma, mentre un nuovo amore muove i primi passi, Sami dovrà decidere se affrontare le conseguenze fatali di una decisione presa d’impulso. Info 86 min",
+   "plot": "Samuele, detto Sami, è un giovane rider, che ogni giorno si muove per le strade di Milano con la sua bici. La notte di Capodanno, mentre la città esplode di luci, consegna un enorme ordine di sushi in una lussuosa villa. Invitato a rimanere per la serata, incontra Nia, una ragazza libera e irrequieta che come lui si sente fuori posto nel mondo, con cui scatta subito una forte connessione. Ma, mentre un nuovo amore muove i primi passi, Sami dovrà decidere se affrontare le conseguenze fatali di una decisione presa d’impulso.",
+   "genre": "Dramma",
+   "duration": 86,
+   "trailer": "https://www.youtube.com/watch?v=q7YWdkDbebw",
+   "poster": "https://cdn.18tickets.net/ccb/uploads/film/playbill/117331/standard_36f15a3a-e139-4eb9-994a-97df26309403.jpg",
+   "fetched_at": "2026-12-22T13:38+01:00",
+   "wd_checked": true,
+   "country": "Italia"
   },
   "https://cinetecadibologna.it/programmazione/proiezione/hexe-il-regno-delle-streghe": {
    "country": "USA",
@@ -7315,6 +8914,17 @@
    "plot": "Il volto di Sylvester Stallone è indissolubilmente legato a quello dell’immaginario pugile italo-americano Rocky Balboa. Ma forse non tutti sanno che Stallone fu anche ideatore e sceneggiatore del film che gli diede fama imperitura. E che dovette superare non pochi ostacoli per riuscire a portarlo sullo schermo (tutti ampiamente ripagati dal successo al botteghino, dagli Oscar, dai sequel e, nel tempo, dalla trasformazione in mito). Peter Farrelly ci trasporta dietro le quinte del film, per raccontare la storia di un attore sconosciuto – e Stallone è interpretato a sua volta da un altro attore sconosciuto, Anthony Ippolito – che, come il suo personaggio, combatte per realizzare il suo sogno. Alle ore 23.00, contenuti speciali in attesa della mezzanotte e a seguire, dopo il brindisi con panettone, proiezione del film. Biglietto unico: 20 €",
    "still": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/11/i-play-rocky_still-2-2-1200x630.webp",
    "fetched_at": "2026-12-22T04:53+01:00"
+  },
+  "https://arlecchino.popupcinema.18tickets.it/film/15737": {
+   "year": 2022,
+   "cast": "Michelle Yeoh, Stephanie Hsu, Ke Huy Quan, Jamie Lee Curtis, James Hong, Tallie Medel, Jenny Slate, Harry Shum Jr., Biff Wiff... Trama Evelyn Wang (Michelle Yeoh) gestisce una piccola lavanderia a gettoni, ha una figlia adolescente che non capisce più, un padre rintronato e un matrimonio alla frutta. Un controllo fiscale di routine diventa inaspettatamente la porta attraverso cui Evelyn viene trascinata in una avvincente e coloratissima avventura nel multiverso più innovativo e divertente mai visto al cinema. Chiamata a salvare il destino degli universi, dovrà attingere a tutto il suo coraggio per sconfiggere un nemico all’apparenza inarrestabile e riportare l’armonia nella sua famiglia. Con la sorprendente Stephanie Hsu (Shang-Chi), il film segna il ritorno alle scene dopo 40 anni del mitico Ke Huy Quan, interprete degli amatissimi Data (I Goonies) e Short Round (Indiana Jones e il tempio maledetto). Info 139 min",
+   "plot": "Evelyn Wang (Michelle Yeoh) gestisce una piccola lavanderia a gettoni, ha una figlia adolescente che non capisce più, un padre rintronato e un matrimonio alla frutta. Un controllo fiscale di routine diventa inaspettatamente la porta attraverso cui Evelyn viene trascinata in una avvincente e coloratissima avventura nel multiverso più innovativo e divertente mai visto al cinema. Chiamata a salvare il destino degli universi, dovrà attingere a tutto il suo coraggio per sconfiggere un nemico all’apparenza inarrestabile e riportare l’armonia nella sua famiglia. Con la sorprendente Stephanie Hsu (Shang-Chi), il film segna il ritorno alle scene dopo 40 anni del mitico Ke Huy Quan, interprete degli amatissimi Data (I Goonies) e Short Round (Indiana Jones e il tempio maledetto).",
+   "genre": "Avventura, Fantascienza, Azione",
+   "duration": 139,
+   "trailer": "https://www.youtube.com/watch?v=4c54mh9Yu-Q",
+   "poster": "https://cdn.18tickets.net/ccb/uploads/film/playbill/15737/standard_f09c4f78-ff02-4608-be55-71ba735646c3.jpg",
+   "fetched_at": "2026-12-22T13:38+01:00",
+   "wd_checked": true
   },
   "https://www.circuitocinemabologna.it/film/hexe": {
    "cast": "Hailee Steinfeld, Rashida Jones, Tracey Ullman, Stephen Fry, Jodie Foster, Walton Goggins, Alan Tudyk, Emilie Claire Barlow",
