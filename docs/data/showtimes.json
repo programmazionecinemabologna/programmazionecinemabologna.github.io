@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T04:17+01:00",
+ "generated_at": "2026-12-23T13:14+01:00",
  "sources": {
   "ccb": {
    "ok": true,
@@ -11,7 +11,7 @@
   },
   "popup": {
    "ok": true,
-   "count": 131
+   "count": 130
   },
   "galliera": {
    "ok": true,
@@ -129,19 +129,6 @@
   }
  ],
  "shows": [
-  {
-   "cinema": "medica",
-   "sala": null,
-   "title": "Il suono di una caduta (Sound of falling)",
-   "director": "Mascha Schilinski",
-   "start": "2026-12-23T10:00+01:00",
-   "vos": false,
-   "tags": [],
-   "buy": "https://medica.popupcinema.18tickets.it/film/55686/b30cf23a-7ee2-4ada-a5ff-fca2fa1740f3#theater-init",
-   "info": "https://medica.popupcinema.18tickets.it/film/55686",
-   "image": "https://cdn.18tickets.net/ccb/uploads/film/playbill/55686/standard_ba27c454-098a-476c-933c-6d6dfc323f4d.jpg",
-   "film": "https://medica.popupcinema.18tickets.it/film/55686"
-  },
   {
    "cinema": "medica",
    "sala": null,
@@ -1958,19 +1945,6 @@
    "film": "https://www.circuitocinemabologna.it/film/salute"
   },
   {
-   "cinema": "jolly",
-   "sala": null,
-   "title": "Dune – Parte tre",
-   "director": "Denis Villeneuve",
-   "start": "2026-12-25T18:00+01:00",
-   "vos": false,
-   "tags": [],
-   "buy": "https://jolly.popupcinema.18tickets.it/film/138945/932bfcea-6a62-40b1-800a-bd6669632627#theater-init",
-   "info": "https://jolly.popupcinema.18tickets.it/film/138945",
-   "image": "https://cdn.18tickets.net/ccb/uploads/film/playbill/138945/standard_fd640acf-3eb3-4cdd-82fc-d14f1fa51995.jpg",
-   "film": "https://jolly.popupcinema.18tickets.it/film/138945"
-  },
-  {
    "cinema": "lumiere",
    "sala": "Sala Scorsese",
    "title": "Succederà questa notte",
@@ -2014,6 +1988,19 @@
    "info": "https://cinetecadibologna.it/programmazione/proiezione/viale-del-tramonto/?repeat=23804",
    "image": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2025/06/image-w1280-20.jpg",
    "film": "https://cinetecadibologna.it/programmazione/proiezione/viale-del-tramonto"
+  },
+  {
+   "cinema": "jolly",
+   "sala": null,
+   "title": "Dune - Parte tre",
+   "director": "Denis Villeneuve",
+   "start": "2026-12-25T18:01+01:00",
+   "vos": true,
+   "tags": [],
+   "buy": "https://jolly.popupcinema.18tickets.it/film/138946/f5f7386b-7dde-44d5-b6b7-54d529fec7cc#theater-init",
+   "info": "https://jolly.popupcinema.18tickets.it/film/138946",
+   "image": "https://cdn.18tickets.net/ccb/uploads/film/playbill/138946/standard_1adec7c2-0121-4acf-accc-3db64f5201ad.jpg",
+   "film": "https://jolly.popupcinema.18tickets.it/film/138946"
   },
   {
    "cinema": "odeon",
@@ -2571,15 +2558,15 @@
   {
    "cinema": "jolly",
    "sala": null,
-   "title": "Dune – Parte tre",
+   "title": "Dune - Parte tre",
    "director": "Denis Villeneuve",
-   "start": "2026-12-26T15:00+01:00",
-   "vos": false,
+   "start": "2026-12-26T15:01+01:00",
+   "vos": true,
    "tags": [],
-   "buy": "https://jolly.popupcinema.18tickets.it/film/138945/41a349fc-f823-4a83-88cf-779c044156b2#theater-init",
-   "info": "https://jolly.popupcinema.18tickets.it/film/138945",
-   "image": "https://cdn.18tickets.net/ccb/uploads/film/playbill/138945/standard_fd640acf-3eb3-4cdd-82fc-d14f1fa51995.jpg",
-   "film": "https://jolly.popupcinema.18tickets.it/film/138945"
+   "buy": "https://jolly.popupcinema.18tickets.it/film/138946/6215e4b2-b322-46f3-ba4f-cbd95723c6d7#theater-init",
+   "info": "https://jolly.popupcinema.18tickets.it/film/138946",
+   "image": "https://cdn.18tickets.net/ccb/uploads/film/playbill/138946/standard_1adec7c2-0121-4acf-accc-3db64f5201ad.jpg",
+   "film": "https://jolly.popupcinema.18tickets.it/film/138946"
   },
   {
    "cinema": "odeon",
@@ -3378,12 +3365,12 @@
    "title": "Avengers: Doomsday",
    "director": "Joe Russo, Anthony Russo",
    "start": "2026-12-27T10:00+01:00",
-   "vos": false,
+   "vos": true,
    "tags": [],
-   "buy": "https://medica.popupcinema.18tickets.it/film/117165/fbe881c3-674c-4090-accb-822162cb60e7#theater-init",
-   "info": "https://medica.popupcinema.18tickets.it/film/117165",
-   "image": "https://cdn.18tickets.net/ccb/uploads/film/playbill/117165/standard_42fcade6-7ec7-4729-9584-5284df4bbd7f.jpg",
-   "film": "https://medica.popupcinema.18tickets.it/film/117165"
+   "buy": "https://medica.popupcinema.18tickets.it/film/117198/7d6b2b1f-c14d-43c0-a14c-5093dfd58776#theater-init",
+   "info": "https://medica.popupcinema.18tickets.it/film/117198",
+   "image": "https://cdn.18tickets.net/ccb/uploads/film/playbill/117198/standard_5329d09e-f352-4896-a4be-ff2d36a6ce71.jpg",
+   "film": "https://medica.popupcinema.18tickets.it/film/117198"
   },
   {
    "cinema": "arlecchino",
@@ -7217,18 +7204,6 @@
   }
  ],
  "films": {
-  "https://medica.popupcinema.18tickets.it/film/55686": {
-   "year": 2025,
-   "cast": "Luise Heyer, Lena Urzendowsky, Claudia Geisler Bading, Lea Drinda, Hanna Heckt, Laeni Geiseler, Florian Geißelmann, Andreas A... Trama La storia di quattro generazioni di donne di una fattoria nell'Altmark: Alma è una bambina silenziosa che cresce negli anni della grande guerra, testimone inconsapevole di un segreto legato all'amputazione di una gamba di un parente; durante il secondo dopoguerra, la sua discendente Erika è attratta da quella stessa persona; sua nipote Angelika negli anni '80 scopre la propria sessualità adolescenziale, ma è insidiata dallo zio orco: ai giorni nostri, la fattoria, diventata una casa vacanze, è testimone dell'amicizia della malinconica Lenka con una ragazza che ha perso la madre. Info 149 min",
-   "plot": "La storia di quattro generazioni di donne di una fattoria nell'Altmark: Alma è una bambina silenziosa che cresce negli anni della grande guerra, testimone inconsapevole di un segreto legato all'amputazione di una gamba di un parente; durante il secondo dopoguerra, la sua discendente Erika è attratta da quella stessa persona; sua nipote Angelika negli anni '80 scopre la propria sessualità adolescenziale, ma è insidiata dallo zio orco: ai giorni nostri, la fattoria, diventata una casa vacanze, è testimone dell'amicizia della malinconica Lenka con una ragazza che ha perso la madre.",
-   "genre": "Dramma",
-   "duration": 149,
-   "trailer": "https://www.youtube.com/watch?v=AuhvZTbJGwE",
-   "poster": "https://cdn.18tickets.net/ccb/uploads/film/playbill/55686/standard_ba27c454-098a-476c-933c-6d6dfc323f4d.jpg",
-   "fetched_at": "2026-12-16T16:56+01:00",
-   "wd_checked": true,
-   "country": "Germania"
-  },
   "https://medica.popupcinema.18tickets.it/film/22912": {
    "year": 2023,
    "cast": "Ilça Moreno, Louise Mauroy Panzani, Fredy Gomes Tavares, Abnara Gomes Varela, Arnaud Rebotini, Domingos Borges Almeida Trama È un rapporto di affetto sincero e potente, quello tra Cléo, sei anni, e la sua tata Gloria, un legame del tutto simile a quello che lega madre e figlia. Così, quando Gloria deve tornare a Capo Verde per prendersi cura della sua famiglia, la separazione è dolorosa. Ma c’è ancora tempo, c’è ancora un momento per stare insieme: con il permesso del padre, Cléo viaggia fino al Paese natale della sua tata e passa con lei un’ultima estate carica di dolcezza e speranza. Un’esperienza indimenticabile per imparare a crescere e gettarsi con coraggio nell’incertezza del futuro. Info 84 min",
@@ -7305,7 +7280,7 @@
    "plot": "Leggendo i racconti di Eshkol Nevo quello che mi ha colpito subito è stata la precisione con cui sono descritte le relazioni e la profondità dei sentimenti. Sono storie che parlano di amori, incontri e abbandoni, ma anche di genitori e figli adulti e di tutti quei legami che ci accompagnano, in modo più o meno silenzioso, per tutta la vita. L’unità di temi e la carica emotiva che da lettore avevo percepito nei racconti mi hanno spinto a immaginare che se ne potesse trarre un film, costruire una trama unitaria. Con le sceneggiatrici Federica Pontremoli e Valia Santella abbiamo iniziato a selezionare i racconti che ci avevano maggiormente colpito. Da alcuni abbiamo preso una relazione, da altri dei personaggi, ma in qualche caso abbiamo tenuto solo un’immagine. Oltre all’intensità dei sentimenti, nei racconti è molto forte il senso del tempo e delle occasioni. Da questo è nata la voglia di raccontare una storia d’amore, ma una storia d’amore in cui una donna e un uomo si incontrano sempre nel momento sbagliato. A guidare i personaggi c’è il desiderio di una nuova occasione, c’è la volontà di credere nel fatto che la vita ci offra sempre un’altra possibilità, che ci sia sempre un tempo in cui le cose possano ancora accadere. Che arrivi sempre il momento in cui succederà.",
    "trailer": "https://www.youtube.com/watch?v=f4z6pq2tCjM",
    "still": "https://www.circuitocinemabologna.it/wp-content/uploads/8_SQN1_86531-e1796908100641.jpg",
-   "fetched_at": "2026-12-16T06:00+01:00",
+   "fetched_at": "2026-12-23T13:14+01:00",
    "poster": "https://www.circuitocinemabologna.it/wp-content/uploads/8_SQN1_86531-e1796908100641.jpg"
   },
   "https://cinetecadibologna.it/programmazione/proiezione/dune-parte-tre": {
@@ -7431,7 +7406,7 @@
    "plot": "Svizzera, 1995. Patricia Highsmith, celebre autrice del ciclo di romanzi dedicato all’antieroe criminale Tom Ripley, vive in isolamento tra le montagne. A raggiungerla da New York è Edward Ridgeway, giovane emissario della casa editrice, che ha l’incarico di convincerla a scrivere il capitolo finale della serie. Come il suo predecessore, misteriosamente scomparso, Edward si trova ad affrontare una donna combattiva e imprevedibile, capace di comprendere i lati più oscuri della natura umana. Nel frattempo, Edward incontra Clementine, una giovane newyorkese che spera di convincere la ricca zia Peggy a sbloccarle il fondo fiduciario. Tra i due scatta subito l’attrazione. Quando finalmente Highsmith accetta di scrivere il nuovo romanzo a condizione che Edward la aiuti a ideare l’omicidio perfetto, il confine tra autore, personaggio e realtà si fa sempre più sottile.",
    "trailer": "https://www.youtube.com/watch?v=ZNHny9QvydQ",
    "still": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/12/Un-talento-per-il-crimine-1200x630.jpg",
-   "fetched_at": "2026-12-16T06:00+01:00"
+   "fetched_at": "2026-12-23T13:14+01:00"
   },
   "https://cinetecadibologna.it/programmazione/proiezione/harry-ti-presento-sally": {
    "country": "USA",
@@ -7681,7 +7656,7 @@
    "duration": 100,
    "plot": "Arendelle è un piccolo regno immerso in un perenne inverno a causa di un potente incantesimo. Unica in grado di spezzare il maleficio, Elsa, primogenita della famiglia reale, fugge per timore dei propri poteri magici. Sulle sue tracce si mette la sorella Anna, che attraversa territori freddi e impervi in compagnia di un giovane coraggioso boscaiolo, della sua renna e di un bizzarro pupazzo di neve. Ispirato alla fiaba di Andersen La regina delle nevi , il cinquantatreesimo classico Disney è un’avventura toccante e divertente sul profondo legame tra due sorelle. Animazione. Dai 6 anni in su",
    "still": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2023/11/frozen-1200x630.png",
-   "fetched_at": "2026-12-16T06:00+01:00"
+   "fetched_at": "2026-12-23T13:14+01:00"
   },
   "https://bristol.popupcinema.18tickets.it/film/133665": {
    "year": 2026,
@@ -7713,7 +7688,7 @@
    "plot": "Il sublime melodramma sull’invecchiare d’una donna si apre sul cadavere galleggiante d’un uomo giovane. Capolavoro di paradossi, di voci dall’aldilà o dal fuori campo, di romanticismo nero, di profumi marcescenti, sarabanda di illusioni: “Non si faccia ingannare, è tutta imbottitura” dice William Holden a Gloria Swanson che gli tasta rapace le spalle. Eric von Stroheim guida un’Isotta Fraschini, Buster Keaton è convitato di pietra a un tavolo di poker. Siamo a Hollywood, e questo è il più grande film mai fatto sul cinema americano. (pcris)",
    "trailer": "https://www.youtube.com/watch?v=3V9CRsl8LgM",
    "still": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2025/06/image-w1280-20-1200x630.jpg",
-   "fetched_at": "2026-12-16T06:00+01:00"
+   "fetched_at": "2026-12-23T13:14+01:00"
   },
   "https://www.cinemateatrogalliera.it/wild-horse-nine": {
    "country": "UK, Irlanda",
@@ -7744,7 +7719,7 @@
    "duration": 102,
    "plot": "Un cardinale francese (Michel Piccoli) viene eletto al Santo Soglio. Ma al momento di affacciarsi è colto dai dubbi e il balcone resta vuoto. È l’immagine simbolo di questo film sul diritto a rifiutare l’impegno (il protagonista si chiama Melville, omaggio al “preferirei di no” del suo Bartleby lo scrivano). Dopo la rinuncia di Ratzinger si è parlato di premonizione, ma è solo capacità di leggere inquietudini e paure del presente. Moretti è lo psichiatra (“Lei è il più bravo” “Che condanna, me lo dicono sempre tutti”) chiamato ad analizzare il titubante pontefice. (gds)",
    "still": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/11/Habemus-Papam-1200x630.avif",
-   "fetched_at": "2026-12-16T06:00+01:00"
+   "fetched_at": "2026-12-23T13:14+01:00"
   },
   "https://www.cinemateatrogalliera.it/e-andata-cosi": {
    "genre": "Commedia, Drammatico",
@@ -7773,7 +7748,7 @@
    "duration": 117,
    "plot": "Il grande Jeffrey ‘Dude’ Lebowski, un reduce di giuste battaglie. Un eroe dei nostri (altri) tempi. Un’icona di stile, con le sue camicie hawaiane, i bermuda, i sandali, e quella stazza debordante e filosofica, la malinconica coscienza di trovarsi sempre altrove rispetto al senso delle cose (che comunque non esiste). Lebowski è un Marlowe post-hippy, cinico quanto basta a salvarsi la vita, fedele ai propri principi etici ed estetici, incline a certi sogni lisergici. (pcris)",
    "still": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2022/10/big-lebowski.png",
-   "fetched_at": "2026-12-16T06:00+01:00"
+   "fetched_at": "2026-12-23T13:14+01:00"
   },
   "https://medica.popupcinema.18tickets.it/film/24918": {
    "year": 2023,
