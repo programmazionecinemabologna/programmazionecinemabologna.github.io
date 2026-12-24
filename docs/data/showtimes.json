@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T01:14+01:00",
+ "generated_at": "2026-12-24T13:22+01:00",
  "sources": {
   "ccb": {
    "ok": true,
@@ -11,7 +11,7 @@
   },
   "popup": {
    "ok": true,
-   "count": 117
+   "count": 115
   },
   "galliera": {
    "ok": true,
@@ -129,32 +129,6 @@
   }
  ],
  "shows": [
-  {
-   "cinema": "medica",
-   "sala": null,
-   "title": "Quasi nemici - L’importante e’ avere ragione (Le brio)",
-   "director": "Yvan Attal",
-   "start": "2026-12-24T10:00+01:00",
-   "vos": false,
-   "tags": [],
-   "buy": "https://medica.popupcinema.18tickets.it/film/6591/d4725b62-c0fd-47b5-9cb4-3db4d945acc9#theater-init",
-   "info": "https://medica.popupcinema.18tickets.it/film/6591",
-   "image": "https://cdn.18tickets.net/ccb/uploads/film/playbill/6591/standard_6549301e-c845-4f67-ab59-a0a133d5b6c9.jpg",
-   "film": "https://medica.popupcinema.18tickets.it/film/6591"
-  },
-  {
-   "cinema": "medica",
-   "sala": null,
-   "title": "Il mio amico robot (Robot dreams)",
-   "director": "Pablo Berger",
-   "start": "2026-12-24T11:55+01:00",
-   "vos": true,
-   "tags": [],
-   "buy": "https://medica.popupcinema.18tickets.it/film/23057/e279a10a-bfa4-4ca3-8b35-7c72f7c3620e#theater-init",
-   "info": "https://medica.popupcinema.18tickets.it/film/23057",
-   "image": "https://cdn.18tickets.net/ccb/uploads/film/playbill/23057/standard_df0e2be8-8324-4577-ad12-fbca2f6e7228.jpg",
-   "film": "https://medica.popupcinema.18tickets.it/film/23057"
-  },
   {
    "cinema": "arlecchino",
    "sala": null,
@@ -6534,29 +6508,6 @@
   }
  ],
  "films": {
-  "https://medica.popupcinema.18tickets.it/film/6591": {
-   "year": 2017,
-   "cast": "Daniel Auteuil, Camélia Jordana, Yasin Houicha, Nozha Khouadra, Nicolas Vaude, Jean Baptiste Lafarge Trama Neïla Salah (Camélia Jordana, Premio César 2018 per la miglior nuova promessa femminile) è cresciuta a Créteil, nella multietnica banlieu parigina, e sogna di diventare avvocato. Iscrittasi alla prestigiosa università di Panthéon-Assas a Parigi, sin dal primo giorno si scontra con Pierre Mazard (Daniel Auteuil), professore celebre per i suoi modi bruschi, le sue provocazioni e il suo atteggiamento prevenuto. Ma proprio il professor Mazard, per evitare il licenziamento all’indomani di uno scandalo legato a questi suoi comportamenti, si troverà ad aiutare Neïla a prepararsi per l’imminente concorso di eloquenza. Cinico ed esigente, Pierre potrebbe rivelare di essere proprio il mentore di cui lei ha bisogno… tuttavia, entrambi dovranno prima riuscire a superare i propri pregiudizi. Info 95 min",
-   "plot": "Neïla Salah (Camélia Jordana, Premio César 2018 per la miglior nuova promessa femminile) è cresciuta a Créteil, nella multietnica banlieu parigina, e sogna di diventare avvocato. Iscrittasi alla prestigiosa università di Panthéon-Assas a Parigi, sin dal primo giorno si scontra con Pierre Mazard (Daniel Auteuil), professore celebre per i suoi modi bruschi, le sue provocazioni e il suo atteggiamento prevenuto. Ma proprio il professor Mazard, per evitare il licenziamento all’indomani di uno scandalo legato a questi suoi comportamenti, si troverà ad aiutare Neïla a prepararsi per l’imminente concorso di eloquenza. Cinico ed esigente, Pierre potrebbe rivelare di essere proprio il mentore di cui lei ha bisogno… tuttavia, entrambi dovranno prima riuscire a superare i propri pregiudizi.",
-   "genre": "Commedia, Dramma",
-   "duration": 95,
-   "trailer": "https://www.youtube.com/watch?v=YswqRsij7Ew",
-   "poster": "https://cdn.18tickets.net/ccb/uploads/film/playbill/6591/standard_6549301e-c845-4f67-ab59-a0a133d5b6c9.jpg",
-   "fetched_at": "2026-12-17T12:38+01:00",
-   "wd_checked": true
-  },
-  "https://medica.popupcinema.18tickets.it/film/23057": {
-   "year": 2024,
-   "cast": "Ivan Labanda, Tito Trifol, Rafa Calvo, José García Tos, José Luis Mediavilla, Graciela Molina, Esther Solans Trama New York, anni 80, settembre. Dog, cane antropomorfo, vive un'esistenza solitaria, fatta di televisione e cibi preconfezionati. Durante una serata malinconica, consulta dei modelli di robot da acquistare e ne ordina uno per corrispondenza. Quando Robot gli viene recapitato a domicilio, nasce un'intensa amicizia tra questi e Dog: i due girano Manhattan in lungo e in largo, condividendo esperienze inebrianti. Dopo una giornata trascorsa in spiaggia Robot si blocca e non riesce più a rialzarsi: Dog cerca una soluzione, ma al suo ritorno trova lo stabilimento chiuso fino alla stagione successiva. Costretti a rimanere separati l'uno dall'altro per molti mesi, Dog e Robot finiranno per trovare soluzioni alternative alla rispettiva solitudine. Info 92 min",
-   "plot": "New York, anni 80, settembre. Dog, cane antropomorfo, vive un'esistenza solitaria, fatta di televisione e cibi preconfezionati. Durante una serata malinconica, consulta dei modelli di robot da acquistare e ne ordina uno per corrispondenza. Quando Robot gli viene recapitato a domicilio, nasce un'intensa amicizia tra questi e Dog: i due girano Manhattan in lungo e in largo, condividendo esperienze inebrianti. Dopo una giornata trascorsa in spiaggia Robot si blocca e non riesce più a rialzarsi: Dog cerca una soluzione, ma al suo ritorno trova lo stabilimento chiuso fino alla stagione successiva. Costretti a rimanere separati l'uno dall'altro per molti mesi, Dog e Robot finiranno per trovare soluzioni alternative alla rispettiva solitudine.",
-   "genre": "Animazione, Commedia, Famiglia, Dramma",
-   "duration": 92,
-   "trailer": "https://www.youtube.com/watch?v=BgYL7ufsMZ0",
-   "poster": "https://cdn.18tickets.net/ccb/uploads/film/playbill/23057/standard_df0e2be8-8324-4577-ad12-fbca2f6e7228.jpg",
-   "fetched_at": "2026-12-17T12:38+01:00",
-   "wd_checked": true,
-   "country": "Spagna, Francia"
-  },
   "https://arlecchino.popupcinema.18tickets.it/film/134392": {
    "year": 2026,
    "cast": "Jordan Firstman, Reggie Absolom, Cara Delevingne, Diego Calva, Kirby Howell Baptiste, Colleen Camp, Vicki Pepperdine, Nigil W... Trama Diretto da Jordan Firstman Info 126 min",
@@ -7018,7 +6969,7 @@
    "duration": 73,
    "trailer": "https://www.youtube.com/watch?v=xcQdO5371R4",
    "poster": "https://cdn.18tickets.net/ccb/uploads/film/playbill/24918/standard_35778e47-ac8d-4025-be43-9a80f75f268e.jpg",
-   "fetched_at": "2026-12-17T12:38+01:00",
+   "fetched_at": "2026-12-24T13:23+01:00",
    "wd_checked": true,
    "country": "Italia, Francia"
   },
