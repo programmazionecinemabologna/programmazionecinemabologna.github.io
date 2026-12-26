@@ -1,21 +1,21 @@
 {
- "generated_at": "2026-12-26T19:49+01:00",
+ "generated_at": "2026-12-27T00:37+01:00",
  "sources": {
   "ccb": {
    "ok": true,
-   "count": 130
+   "count": 122
   },
   "cineteca": {
    "ok": true,
-   "count": 94
+   "count": 84
   },
   "popup": {
    "ok": true,
-   "count": 78
+   "count": 72
   },
   "galliera": {
    "ok": true,
-   "count": 24
+   "count": 20
   }
  },
  "cinemas": [
@@ -129,491 +129,6 @@
   }
  ],
  "shows": [
-  {
-   "cinema": "modernissimo",
-   "sala": null,
-   "title": "A qualcuno piace caldo",
-   "director": "Billy Wilder",
-   "start": "2026-12-26T10:30+01:00",
-   "vos": true,
-   "tags": [
-    "Best of Modernissimo"
-   ],
-   "ita": false,
-   "buy": null,
-   "info": "https://cinetecadibologna.it/programmazione/proiezione/a-qualcuno-piace-caldo/?repeat=23807",
-   "image": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2021/12/A-qualcuno-piace-caldo.jpg",
-   "film": "https://cinetecadibologna.it/programmazione/proiezione/a-qualcuno-piace-caldo"
-  },
-  {
-   "cinema": "galliera",
-   "sala": null,
-   "title": "Il corsetto",
-   "director": "Luis Clichy",
-   "start": "2026-12-26T15:00+01:00",
-   "vos": false,
-   "tags": [
-    "Prima visione"
-   ],
-   "buy": "https://linktr.ee/Galliera_Prenotazioni",
-   "info": "https://www.cinemateatrogalliera.it/il-corsetto/",
-   "image": null,
-   "film": "https://www.cinemateatrogalliera.it/il-corsetto"
-  },
-  {
-   "cinema": "lumiere",
-   "sala": "Sala Scorsese",
-   "title": "Succederà questa notte",
-   "director": "Nanni Moretti",
-   "start": "2026-12-26T15:30+01:00",
-   "vos": false,
-   "tags": [
-    "Prima visione"
-   ],
-   "ita": true,
-   "buy": null,
-   "info": "https://cinetecadibologna.it/programmazione/proiezione/succedera-questa-notte/?repeat=24322",
-   "image": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/11/SuccederA020notte20film.webp",
-   "film": "https://cinetecadibologna.it/programmazione/proiezione/succedera-questa-notte"
-  },
-  {
-   "cinema": "lumiere",
-   "sala": "Sala Mastroianni",
-   "title": "Dune – Parte tre",
-   "director": "Denis Villeneuve",
-   "start": "2026-12-26T15:45+01:00",
-   "vos": true,
-   "tags": [
-    "Prima visione",
-    "Proiezione in pellicola",
-    "Proiezione in 70mm."
-   ],
-   "ita": false,
-   "buy": null,
-   "info": "https://cinetecadibologna.it/programmazione/proiezione/dune-parte-tre/?repeat=24302",
-   "image": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/11/Dune-Parte-Tre.jpg",
-   "film": "https://cinetecadibologna.it/programmazione/proiezione/dune-parte-tre"
-  },
-  {
-   "cinema": "cervi",
-   "sala": null,
-   "title": "Fjord",
-   "director": "Cristian Mungiu",
-   "start": "2026-12-26T16:00+01:00",
-   "vos": true,
-   "tags": [
-    "Prima visione"
-   ],
-   "ita": false,
-   "buy": null,
-   "info": "https://cinetecadibologna.it/programmazione/proiezione/fjord/?repeat=24349",
-   "image": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/10/coverlg.jpg",
-   "film": "https://cinetecadibologna.it/programmazione/proiezione/fjord"
-  },
-  {
-   "cinema": "modernissimo",
-   "sala": null,
-   "title": "Gli Aristogatti",
-   "director": "Wolfgang Reitherman",
-   "start": "2026-12-26T16:00+01:00",
-   "vos": false,
-   "tags": [
-    "Sold out",
-    "Schermi e Lavagne"
-   ],
-   "ita": false,
-   "buy": null,
-   "info": "https://cinetecadibologna.it/programmazione/proiezione/gli-aristogatti/?repeat=23808",
-   "image": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2023/11/aristogatti_disney.jpg",
-   "film": "https://cinetecadibologna.it/programmazione/proiezione/gli-aristogatti"
-  },
-  {
-   "cinema": "galliera",
-   "sala": null,
-   "title": "Coyote vs. Acme",
-   "director": "Dave Green",
-   "start": "2026-12-26T17:00+01:00",
-   "vos": false,
-   "tags": [],
-   "buy": "https://linktr.ee/Galliera_Prenotazioni",
-   "info": "https://www.cinemateatrogalliera.it/coyote-vs-acme/",
-   "image": null,
-   "film": "https://www.cinemateatrogalliera.it/coyote-vs-acme"
-  },
-  {
-   "cinema": "modernissimo",
-   "sala": null,
-   "title": "A 007, dalla Russia con amore",
-   "director": "Terence Young",
-   "start": "2026-12-26T17:45+01:00",
-   "vos": true,
-   "tags": [
-    "Best of Modernissimo"
-   ],
-   "ita": false,
-   "buy": null,
-   "info": "https://cinetecadibologna.it/programmazione/proiezione/a-007-dalla-russia-con-amore/?repeat=23809",
-   "image": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/11/frwl1.jpg",
-   "film": "https://cinetecadibologna.it/programmazione/proiezione/a-007-dalla-russia-con-amore"
-  },
-  {
-   "cinema": "lumiere",
-   "sala": "Sala Scorsese",
-   "title": "Un talento per il crimine",
-   "director": "Anton Corbijn",
-   "start": "2026-12-26T18:00+01:00",
-   "vos": true,
-   "tags": [
-    "Prima visione"
-   ],
-   "ita": false,
-   "buy": null,
-   "info": "https://cinetecadibologna.it/programmazione/proiezione/un-talento-per-il-crimine/?repeat=24336",
-   "image": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/12/Un-talento-per-il-crimine.jpg",
-   "film": "https://cinetecadibologna.it/programmazione/proiezione/un-talento-per-il-crimine"
-  },
-  {
-   "cinema": "cervi",
-   "sala": null,
-   "title": "Fjord",
-   "director": "Cristian Mungiu",
-   "start": "2026-12-26T18:45+01:00",
-   "vos": true,
-   "tags": [
-    "Prima visione"
-   ],
-   "ita": false,
-   "buy": null,
-   "info": "https://cinetecadibologna.it/programmazione/proiezione/fjord/?repeat=24350",
-   "image": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/10/coverlg.jpg",
-   "film": "https://cinetecadibologna.it/programmazione/proiezione/fjord"
-  },
-  {
-   "cinema": "lumiere",
-   "sala": "Sala Mastroianni",
-   "title": "Dune – Parte tre",
-   "director": "Denis Villeneuve",
-   "start": "2026-12-26T18:45+01:00",
-   "vos": true,
-   "tags": [
-    "Prima visione",
-    "Proiezione in pellicola",
-    "Proiezione in 70mm."
-   ],
-   "ita": false,
-   "buy": null,
-   "info": "https://cinetecadibologna.it/programmazione/proiezione/dune-parte-tre/?repeat=24303",
-   "image": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/11/Dune-Parte-Tre.jpg",
-   "film": "https://cinetecadibologna.it/programmazione/proiezione/dune-parte-tre"
-  },
-  {
-   "cinema": "bristol",
-   "sala": null,
-   "title": "Salute!",
-   "director": "Riccardo Milani",
-   "start": "2026-12-26T19:15+01:00",
-   "vos": false,
-   "tags": [],
-   "buy": "https://bristol.popupcinema.18tickets.it/film/142476/91a62dad-624e-42ca-a8ec-40a219c7beee#theater-init",
-   "info": "https://bristol.popupcinema.18tickets.it/film/142476",
-   "image": "https://cdn.18tickets.net/ccb/uploads/film/playbill/142476/standard_3947b59c-32b6-438d-a29f-7d2f15138029.jpg",
-   "film": "https://bristol.popupcinema.18tickets.it/film/142476"
-  },
-  {
-   "cinema": "galliera",
-   "sala": null,
-   "title": "E’ andata cosi’",
-   "director": "Gianni Zanasi",
-   "start": "2026-12-26T19:15+01:00",
-   "vos": false,
-   "tags": [],
-   "buy": "https://linktr.ee/Galliera_Prenotazioni",
-   "info": "https://www.cinemateatrogalliera.it/e-andata-cosi/",
-   "image": null,
-   "film": "https://www.cinemateatrogalliera.it/e-andata-cosi"
-  },
-  {
-   "cinema": "arlecchino",
-   "sala": null,
-   "title": "Club kid",
-   "director": "Jordan Firstman",
-   "start": "2026-12-26T19:30+01:00",
-   "vos": true,
-   "tags": [
-    "V.m. 14"
-   ],
-   "buy": "https://arlecchino.popupcinema.18tickets.it/film/134392/278f0041-c669-42eb-bb85-c6886f5e9aae#theater-init",
-   "info": "https://arlecchino.popupcinema.18tickets.it/film/134392",
-   "image": "https://cdn.18tickets.net/ccb/uploads/film/playbill/134392/standard_2b4daf6f-6cef-4ade-b5ea-41be3601711c.jpg",
-   "film": "https://arlecchino.popupcinema.18tickets.it/film/134392"
-  },
-  {
-   "cinema": "lumiere",
-   "sala": "Sala Scorsese",
-   "title": "Succederà questa notte",
-   "director": "Nanni Moretti",
-   "start": "2026-12-26T20:00+01:00",
-   "vos": false,
-   "tags": [
-    "Prima visione"
-   ],
-   "ita": true,
-   "buy": "https://lumiere.cinetecabologna.18tickets.it/film/111390",
-   "info": "https://cinetecadibologna.it/programmazione/proiezione/succedera-questa-notte/?repeat=24323",
-   "image": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/11/SuccederA020notte20film.webp",
-   "film": "https://cinetecadibologna.it/programmazione/proiezione/succedera-questa-notte"
-  },
-  {
-   "cinema": "modernissimo",
-   "sala": null,
-   "title": "Full Monty – Squattrinati organizzati",
-   "director": "Peter Cattaneo",
-   "start": "2026-12-26T20:00+01:00",
-   "vos": true,
-   "tags": [],
-   "ita": false,
-   "buy": "https://modernissimo.cinetecabologna.18tickets.it/film/16925",
-   "info": "https://cinetecadibologna.it/programmazione/proiezione/full-monty/?repeat=23810",
-   "image": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2024/04/93f4284283fef5e1077997b464154116Y29udGVudHNlYXJjaGFwaSwxNjQ4NTU0Mjc0-2.1067338.jpg",
-   "film": "https://cinetecadibologna.it/programmazione/proiezione/full-monty"
-  },
-  {
-   "cinema": "jolly",
-   "sala": null,
-   "title": "Dune – Parte tre",
-   "director": "Denis Villeneuve",
-   "start": "2026-12-26T21:00+01:00",
-   "vos": false,
-   "tags": [],
-   "buy": "https://jolly.popupcinema.18tickets.it/film/138945/ff492195-84fd-4a82-ab5f-917994574bb0#theater-init",
-   "info": "https://jolly.popupcinema.18tickets.it/film/138945",
-   "image": "https://cdn.18tickets.net/ccb/uploads/film/playbill/138945/standard_fd640acf-3eb3-4cdd-82fc-d14f1fa51995.jpg",
-   "film": "https://jolly.popupcinema.18tickets.it/film/138945"
-  },
-  {
-   "cinema": "roma",
-   "sala": null,
-   "title": "I Swear – È più forte di me",
-   "director": "Kirk Jones",
-   "start": "2026-12-26T21:00+01:00",
-   "vos": false,
-   "tags": [],
-   "buy": "https://roma.ccb.18tickets.it/film/i-swear-e-piu-forte-di-me-v-o-_2026-51461277-b74e-4b25-b0db-4254700e4281/885292#sala",
-   "info": "https://www.circuitocinemabologna.it/film/i-swear-e-piu-forte-di-me/",
-   "image": "https://www.circuitocinemabologna.it/wp-content/uploads/IS_1078-e1796313221914.jpg",
-   "film": "https://www.circuitocinemabologna.it/film/i-swear-e-piu-forte-di-me"
-  },
-  {
-   "cinema": "medica",
-   "sala": null,
-   "title": "Avengers: Doomsday",
-   "director": "Joe Russo, Anthony Russo",
-   "start": "2026-12-26T21:15+01:00",
-   "vos": true,
-   "tags": [],
-   "buy": "https://medica.popupcinema.18tickets.it/film/117198/c7d0d27b-22d2-4511-8914-1929e2ff8e12#theater-init",
-   "info": "https://medica.popupcinema.18tickets.it/film/117198",
-   "image": "https://cdn.18tickets.net/ccb/uploads/film/playbill/117198/standard_5329d09e-f352-4896-a4be-ff2d36a6ce71.jpg",
-   "film": "https://medica.popupcinema.18tickets.it/film/117198"
-  },
-  {
-   "cinema": "odeon",
-   "sala": "Sala B",
-   "title": "Dune - Parte III",
-   "director": "Denis Villeneuve",
-   "start": "2026-12-26T21:15+01:00",
-   "vos": false,
-   "tags": [],
-   "buy": "https://odeon.ccb.18tickets.it/film/dune-parte-tre_2026-08f69b34-72c3-4c46-a5e8-89aa3bd0654f/885323#sala",
-   "info": "https://www.circuitocinemabologna.it/film/dune-parte-tre/",
-   "image": "https://www.circuitocinemabologna.it/wp-content/uploads/6b0e13cc027439000dbc6b42High_Res_JPEG-e1796987112968.jpeg",
-   "film": "https://www.circuitocinemabologna.it/film/dune-parte-tre"
-  },
-  {
-   "cinema": "rialto",
-   "sala": "Sala 1",
-   "title": "Nella gioia e nel dolore",
-   "director": "Ferzan özpetek",
-   "start": "2026-12-26T21:15+01:00",
-   "vos": false,
-   "tags": [],
-   "buy": "https://rialto.ccb.18tickets.it/film/nella-gioia-e-nel-dolore_2026/885214#sala",
-   "info": "https://www.circuitocinemabologna.it/film/nella-gioia-e-nel-dolore/",
-   "image": "https://www.circuitocinemabologna.it/wp-content/uploads/NELLA-GIOIA-E-NEL-DOLORE_D3_ph-Stefania-Casellato_95A3862-p2-2-2.jpg",
-   "film": "https://www.circuitocinemabologna.it/film/nella-gioia-e-nel-dolore"
-  },
-  {
-   "cinema": "odeon",
-   "sala": "Sala C",
-   "title": "Un talento per il crimine",
-   "director": "Anton Corbijn",
-   "start": "2026-12-26T21:25+01:00",
-   "vos": false,
-   "tags": [],
-   "buy": "https://odeon.ccb.18tickets.it/film/un-talento-per-il-crimine-a-talent-for-murder-_2026/885375#sala",
-   "info": "https://www.circuitocinemabologna.it/film/un-talento-per-il-crimine-a-talent-for-murder/",
-   "image": "https://www.circuitocinemabologna.it/wp-content/uploads/10202026_1_173156.webp",
-   "film": "https://www.circuitocinemabologna.it/film/un-talento-per-il-crimine-a-talent-for-murder"
-  },
-  {
-   "cinema": "bristol",
-   "sala": null,
-   "title": "Salute!",
-   "director": "Riccardo Milani",
-   "start": "2026-12-26T21:30+01:00",
-   "vos": false,
-   "tags": [],
-   "buy": "https://bristol.popupcinema.18tickets.it/film/142476/ebf8d9e3-58b6-4636-a734-a66a65dcd17f#theater-init",
-   "info": "https://bristol.popupcinema.18tickets.it/film/142476",
-   "image": "https://cdn.18tickets.net/ccb/uploads/film/playbill/142476/standard_3947b59c-32b6-438d-a29f-7d2f15138029.jpg",
-   "film": "https://bristol.popupcinema.18tickets.it/film/142476"
-  },
-  {
-   "cinema": "cervi",
-   "sala": null,
-   "title": "Fjord",
-   "director": "Cristian Mungiu",
-   "start": "2026-12-26T21:30+01:00",
-   "vos": true,
-   "tags": [
-    "Prima visione"
-   ],
-   "ita": false,
-   "buy": "https://cinetecabologna.18tickets.it/film/101656",
-   "info": "https://cinetecadibologna.it/programmazione/proiezione/fjord/?repeat=24351",
-   "image": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/10/coverlg.jpg",
-   "film": "https://cinetecadibologna.it/programmazione/proiezione/fjord"
-  },
-  {
-   "cinema": "europa",
-   "sala": null,
-   "title": "Salute!",
-   "director": "Riccardo Milani",
-   "start": "2026-12-26T21:30+01:00",
-   "vos": false,
-   "tags": [],
-   "buy": "https://europa.ccb.18tickets.it/film/salute_2026/885475#sala",
-   "info": "https://www.circuitocinemabologna.it/film/salute/",
-   "image": "https://www.circuitocinemabologna.it/wp-content/uploads/A.Albanese-V.Raffaele-Film.Salute-1120.jpg",
-   "film": "https://www.circuitocinemabologna.it/film/salute"
-  },
-  {
-   "cinema": "odeon",
-   "sala": "Sala A",
-   "title": "Succederà questa notte",
-   "director": "Nanni Moretti",
-   "start": "2026-12-26T21:30+01:00",
-   "vos": false,
-   "tags": [],
-   "buy": "https://odeon.ccb.18tickets.it/film/succedera-questa-notte_2026-98c0288a-c8ac-4ed3-bffe-f68a4bf0f444/885265#sala",
-   "info": "https://www.circuitocinemabologna.it/film/succedera-questa-notte-2/",
-   "image": "https://www.circuitocinemabologna.it/wp-content/uploads/8_SQN1_86531-e1796908100641.jpg",
-   "film": "https://www.circuitocinemabologna.it/film/succedera-questa-notte-2"
-  },
-  {
-   "cinema": "odeon",
-   "sala": "Sala D",
-   "title": "Wild Horse Nine",
-   "director": "Martin Mc Donagh",
-   "start": "2026-12-26T21:30+01:00",
-   "vos": false,
-   "tags": [],
-   "buy": "https://odeon.ccb.18tickets.it/film/wild-horse-nine_2026/885403#sala",
-   "info": "https://www.circuitocinemabologna.it/film/wild-horse-nine/",
-   "image": "https://www.circuitocinemabologna.it/wp-content/uploads/3ggXqsIXgDM7IMntjSfmK4lAvKY-e1791978060366.webp",
-   "film": "https://www.circuitocinemabologna.it/film/wild-horse-nine"
-  },
-  {
-   "cinema": "rialto",
-   "sala": "Sala 2",
-   "title": "Succederà questa notte",
-   "director": "Nanni Moretti",
-   "start": "2026-12-26T21:30+01:00",
-   "vos": false,
-   "tags": [],
-   "buy": "https://rialto.ccb.18tickets.it/film/succedera-questa-notte_2026-98c0288a-c8ac-4ed3-bffe-f68a4bf0f444/885336#sala",
-   "info": "https://www.circuitocinemabologna.it/film/succedera-questa-notte-2/",
-   "image": "https://www.circuitocinemabologna.it/wp-content/uploads/8_SQN1_86531-e1796908100641.jpg",
-   "film": "https://www.circuitocinemabologna.it/film/succedera-questa-notte-2"
-  },
-  {
-   "cinema": "galliera",
-   "sala": null,
-   "title": "Wild horse nine",
-   "director": "Martin McDonagh",
-   "start": "2026-12-26T21:45+01:00",
-   "vos": false,
-   "tags": [],
-   "buy": "https://linktr.ee/Galliera_Prenotazioni",
-   "info": "https://www.cinemateatrogalliera.it/wild-horse-nine/",
-   "image": null,
-   "film": "https://www.cinemateatrogalliera.it/wild-horse-nine"
-  },
-  {
-   "cinema": "lumiere",
-   "sala": "Sala Mastroianni",
-   "title": "Dune – Parte tre",
-   "director": "Denis Villeneuve",
-   "start": "2026-12-26T21:45+01:00",
-   "vos": true,
-   "tags": [
-    "Prima visione",
-    "Proiezione in pellicola",
-    "Proiezione in 70mm."
-   ],
-   "ita": false,
-   "buy": "https://lumiere.cinetecabologna.18tickets.it/film/111851",
-   "info": "https://cinetecadibologna.it/programmazione/proiezione/dune-parte-tre/?repeat=24304",
-   "image": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/11/Dune-Parte-Tre.jpg",
-   "film": "https://cinetecadibologna.it/programmazione/proiezione/dune-parte-tre"
-  },
-  {
-   "cinema": "modernissimo",
-   "sala": null,
-   "title": "La ballata del re delle api",
-   "director": "Andrew Patterson",
-   "start": "2026-12-26T21:45+01:00",
-   "vos": true,
-   "tags": [
-    "Cinema del presente"
-   ],
-   "ita": false,
-   "buy": "https://modernissimo.cinetecabologna.18tickets.it/film/112284",
-   "info": "https://cinetecadibologna.it/programmazione/proiezione/la-ballata-del-re-delle-api/?repeat=23811",
-   "image": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/11/la-ballata-del-re-delle-api-2025.jpg",
-   "film": "https://cinetecadibologna.it/programmazione/proiezione/la-ballata-del-re-delle-api"
-  },
-  {
-   "cinema": "arlecchino",
-   "sala": null,
-   "title": "Backrooms - Everything must go edition",
-   "director": "Kane Parsons",
-   "start": "2026-12-26T22:00+01:00",
-   "vos": true,
-   "tags": [
-    "V.m. 14"
-   ],
-   "buy": "https://arlecchino.popupcinema.18tickets.it/film/95550/535aa9cb-748a-4ca7-a80e-f4e3899e893b#theater-init",
-   "info": "https://arlecchino.popupcinema.18tickets.it/film/95550",
-   "image": "https://cdn.18tickets.net/ccb/uploads/film/playbill/95550/standard_a76bcf8a-6cec-4bc4-96f3-24a9fd198371.jpg",
-   "film": "https://arlecchino.popupcinema.18tickets.it/film/95550"
-  },
-  {
-   "cinema": "lumiere",
-   "sala": "Sala Scorsese",
-   "title": "Un talento per il crimine",
-   "director": "Anton Corbijn",
-   "start": "2026-12-26T22:00+01:00",
-   "vos": true,
-   "tags": [
-    "Prima visione"
-   ],
-   "ita": false,
-   "buy": "https://lumiere.cinetecabologna.18tickets.it/film/117494",
-   "info": "https://cinetecadibologna.it/programmazione/proiezione/un-talento-per-il-crimine/?repeat=24337",
-   "image": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/12/Un-talento-per-il-crimine.jpg",
-   "film": "https://cinetecadibologna.it/programmazione/proiezione/un-talento-per-il-crimine"
-  },
   {
    "cinema": "jolly",
    "sala": null,
@@ -4619,6 +4134,86 @@
    "film": "https://cinetecadibologna.it/programmazione/proiezione/lodio"
   },
   {
+   "cinema": "modernissimo",
+   "sala": null,
+   "title": "Je so’ pazzo",
+   "director": "Nicola Prosatore",
+   "start": "2027-01-05T10:30+01:00",
+   "vos": false,
+   "tags": [
+    "Cinema del presente"
+   ],
+   "ita": true,
+   "buy": "https://cinetecabologna.18tickets.it/film/117032?ref_date=2027-01-05",
+   "info": "https://cinetecadibologna.it/programmazione/proiezione/je-so-pazzo/?repeat=24180",
+   "image": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/12/jesopazzo.png",
+   "film": "https://cinetecadibologna.it/programmazione/proiezione/je-so-pazzo"
+  },
+  {
+   "cinema": "modernissimo",
+   "sala": null,
+   "title": "I vitelloni",
+   "director": "Federico Fellini",
+   "start": "2027-01-05T15:45+01:00",
+   "vos": false,
+   "tags": [
+    "Fellini 8½"
+   ],
+   "ita": true,
+   "buy": "https://cinetecabologna.18tickets.it/film/5592?ref_date=2027-01-05",
+   "info": "https://cinetecadibologna.it/programmazione/proiezione/i-vitelloni/?repeat=24193",
+   "image": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/09/i-vitelloni-1953-federico-fellini-recensione-01.jpg",
+   "film": "https://cinetecadibologna.it/programmazione/proiezione/i-vitelloni"
+  },
+  {
+   "cinema": "modernissimo",
+   "sala": null,
+   "title": "Alfie",
+   "director": "Lewis Gilbert",
+   "start": "2027-01-05T17:45+01:00",
+   "vos": true,
+   "tags": [
+    "Michael Caine Tris"
+   ],
+   "ita": false,
+   "buy": "https://cinetecabologna.18tickets.it/film/117034?ref_date=2027-01-05",
+   "info": "https://cinetecadibologna.it/programmazione/proiezione/alfie/?repeat=24194",
+   "image": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/12/image-w1280-37.jpg",
+   "film": "https://cinetecadibologna.it/programmazione/proiezione/alfie"
+  },
+  {
+   "cinema": "modernissimo",
+   "sala": null,
+   "title": "Il fuoco che ti porti dentro",
+   "director": "Edoardo De Angelis",
+   "start": "2027-01-05T20:00+01:00",
+   "vos": false,
+   "tags": [
+    "Cinema del presente"
+   ],
+   "ita": true,
+   "buy": "https://cinetecabologna.18tickets.it/film/117035?ref_date=2027-01-05",
+   "info": "https://cinetecadibologna.it/programmazione/proiezione/il-fuoco-che-ti-porti-dentro/?repeat=24195",
+   "image": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/12/Il-fuoco-che-ti-porti-dentro-e1794491176252-1440x1021-1.jpg",
+   "film": "https://cinetecadibologna.it/programmazione/proiezione/il-fuoco-che-ti-porti-dentro"
+  },
+  {
+   "cinema": "modernissimo",
+   "sala": null,
+   "title": "Tre manifesti a Ebbing, Missouri",
+   "director": "Martin McDonagh",
+   "start": "2027-01-05T21:45+01:00",
+   "vos": true,
+   "tags": [
+    "Omaggio a Frances McDormand"
+   ],
+   "ita": false,
+   "buy": "https://cinetecabologna.18tickets.it/film/19860?ref_date=2027-01-05",
+   "info": "https://cinetecadibologna.it/programmazione/proiezione/tre-manifesti-a-ebbing-missouri/?repeat=24196",
+   "image": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2024/12/three-billboards-watching-superJumbo-v3.jpg",
+   "film": "https://cinetecadibologna.it/programmazione/proiezione/tre-manifesti-a-ebbing-missouri"
+  },
+  {
    "cinema": "galliera",
    "sala": null,
    "title": "La bola negra",
@@ -4706,152 +4301,17 @@
   }
  ],
  "films": {
-  "https://cinetecadibologna.it/programmazione/proiezione/a-qualcuno-piace-caldo": {
-   "country": "USA",
-   "year": 1959,
-   "duration": 121,
-   "plot": "La più celebrata commedia americana, sarabanda dei generi e dei sessi, apoteosi del doppio senso e del travestimento. E tuttavia A qualcuno piace caldo è anche apoteosi del romance, e lo è grazie a Marilyn Monroe. Che nella vita stava andando alla deriva, e che, nell’arte, il genio di Wilder portò al vertice. Sugar Kane è la sola vera eroina romantica nel destino di Marilyn: geneticamente disposta alla malinconia, tutta una fragilità e un tremolio, corpo espanso che Charles Lang e Orry-Kelly svestono di luce, ragazza che vuole essere amata e poi vuol farla finita con l’amore in due canzoni che ancora mettono i brividi. Solo per lei la sarabanda queer si ferma, nel tempo sospeso della sovrannaturale armonia, della sensuale simultaneità degli eventi. (pcris)",
-   "trailer": "https://www.youtube.com/watch?v=e4Xl2CrewiE",
-   "still": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2021/12/A-qualcuno-piace-caldo.jpg",
-   "fetched_at": "2026-12-24T01:14+01:00"
-  },
-  "https://www.cinemateatrogalliera.it/il-corsetto": {
-   "country": "Francia, Belgio",
-   "year": 2026,
-   "genre": "Animazione",
-   "duration": 90,
-   "cast": "Alexandre Astier, Rod Paradot, Brune Moulin, Dimitris Golas, Gary Clichy",
-   "plot": "Nella Francia rurale, Christophe, 10 anni, cerca di essere all’altezza del padre, rigido e distante, nella fattoria di famiglia. Ma il bambino inizia improvvisamente a piegarsi e a crollare su sè stesso senza preavviso — sul trattore, a scuola, a tavola… Un medico trova la soluzione: Christophe deve indossare un corsetto di ferro per restare dritto. Costretto a reinventare la propria vita lontano dalla fattoria, Christophe scopre una nuova passione per la musica, incontra una nuova amica e la segue nella sua prima marachella. Ma tutto questo basterà davvero a rimettere in equilibrio ciò che si è spezzato?",
-   "trailer": "https://www.youtube.com/watch?v=d5FuOrwA5-E",
-   "still": "https://www.cinemateatrogalliera.it/wp-content/uploads/2026/12/22.png",
-   "fetched_at": "2026-12-25T20:47+01:00"
-  },
-  "https://cinetecadibologna.it/programmazione/proiezione/succedera-questa-notte": {
-   "country": "Italia, Francia, Spagna",
-   "year": 2026,
-   "duration": 103,
-   "cast": "Jasmine Trinca e Louis Garrel",
-   "plot": "Dopo il passaggio a Venezia 2026, arriva in sala il nuovo film del leone di Monteverde, protagonisti Louis Garrel e Jasmine Trinca. “Come spesso è capitato, un altro Moretti che non ci si aspettava. Un film d’amore caldo, travolgente, come di rado se ne sono visti in Italia. Le vicende parallele di un uomo e una donna lungo i decenni, il loro incrociarsi, sfiorarsi, l’impossibilità e il persistere dei legami. E su tutto lo scorrere del tempo, malinconico e struggente, i padri e i figli. Il film, di libertà e scioltezza assoluta, è tratto da alcuni racconti di Eshkol Nevo, ma ricorda la leggerezza fulminea dei Sillabari di Parise. [...] Il sentimento pervade ogni inquadratura e il sottotono si apre a momenti lirici, visionari” (Emiliano Morreale).",
-   "trailer": "https://www.youtube.com/watch?v=f4z6pq2tCjM",
-   "still": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/11/SuccederA020notte20film-1200x630.webp",
-   "fetched_at": "2026-12-22T13:38+01:00"
-  },
-  "https://cinetecadibologna.it/programmazione/proiezione/dune-parte-tre": {
-   "country": "USA, Canada",
-   "year": 2026,
-   "duration": 150,
-   "plot": "Conclusione mozzafiato dell’epica trilogia costruita da Denis Villeneuve intorno all’universo creato da Frank Herbert. Tratto dal secondo volume della saga, Dune – Parte Tre è ambientato quasi due decenni dopo che Paul Atreides ha preso il controllo dell’Impero. Mentre terrificanti nuove minacce emergono e il tradimento si annida in ogni ombra, Paul dovrà confrontarsi con il vero prezzo del potere e con i suoi effetti sul destino delle persone che ama. “Come artista, sento di essere riuscito a fare qualcosa che non ero riuscito a realizzare nei primi due film. C’è tensione, c’è un forte percorso emotivo di cui sono davvero soddisfatto. Da regista, sono contento di aver costruito questa progressione” (Denis Villeneuve).",
-   "still": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/11/Dune-Parte-Tre-1200x630.jpg",
-   "fetched_at": "2026-12-20T02:52+01:00"
-  },
-  "https://cinetecadibologna.it/programmazione/proiezione/fjord": {
-   "country": "Norvegia, Romania, Svezia, Finlandia, Danimarca, Francia",
-   "year": 2026,
-   "duration": 146,
-   "cast": "Renate Reinsve",
-   "plot": "“Famiglia evangelista dalla Romania alla Norvegia, causa lavoro. L’affidamento della prole (cinque bimbi, con un neonato) è tolto ai genitori (Stan e Reinsve), a causa di un livido sul volto della figlia adolescente: la loro educazione rigida (no a device e musica, sì a punizioni) non è adatta a un paese laico e progressista. Le destre protestano. Con il solito realismo lucido e sardonico Mungiu mette a paradossale processo una cultura subdola che, tramite la lingua della burocrazia, impone la propria verità” (Giulio Sangiorgio). Palma d’Oro a Cannes 2026, seconda per il regista rumeno diciassette anni dopo 4 mesi, 3 settimane, 2 giorni .",
-   "trailer": "https://www.youtube.com/watch?v=frg59VOungA",
-   "still": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/10/coverlg-1200x630.jpg",
-   "fetched_at": "2026-12-23T20:55+01:00"
-  },
-  "https://cinetecadibologna.it/programmazione/proiezione/gli-aristogatti": {
-   "country": "USA",
-   "year": 1970,
-   "duration": 100,
-   "plot": "Nel cuore di Parigi, una gentile ed eccentrica milionaria decide di lasciare tutti i beni a Duchessa, la sua aristocratica gatta e ai suoi tre adorabili micetti. Risate e avventure si susseguono mentre l’avido e maldestro maggiordomo Edgar cerca di disfarsi di tutta la scomoda cucciolata. Toccherà al gattone scavezzacollo Romeo e alla sua band di jazzisti salvare i piccoli in pericolo. Un irresistibile classico Disney, tornato sullo schermo in una spettacolare edizione digitale. Animazione. Dai 5 anni in su",
-   "still": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2023/11/aristogatti_disney-1200x630.jpg",
-   "fetched_at": "2026-12-24T01:14+01:00"
-  },
-  "https://www.cinemateatrogalliera.it/coyote-vs-acme": {
-   "country": "USA",
-   "year": 2026,
-   "genre": "Animazione, Avventura, Commedia",
-   "duration": 103,
-   "cast": "John Cena, Lana Condor, Will Forte, P.J. Byrne, Nancy Linehan Charles",
-   "plot": "Willy il Coyote, come al solito, non se la passa bene: la sua infinita caccia al velocissimo e inafferrabile Beep Beep continua a risolversi in una serie di catastrofici fallimenti, spesso determinati dal malfunzionamento della strumentazione e degli esplosivi acquistati per posta dalla ACME. Quando vede alla Tv lo spot dell’avvocato Kevin Avery, pronto a fare causa proprio alla ACME per incidenti da cartone animato, Willy parte per Albuquerque e porta con sé tutta la montagna di prodotti difettosi comprati da ACME. A Kevin la causa sembra troppo grossa, ma l’astuzia del Coyote e la solerzia di una assistente dello studio legale lo portano ad accettarla. Kevin confida di risolvere tutto in un rapido patteggiamento, ma il Coyote dà fuoco alle carte e innesca così una guerra legale senza esclusione di colpi, che coinvolgerà molti dei più celebri personaggi dei Looney Tunes.",
-   "trailer": "https://www.youtube.com/watch?v=HROwYhJGgpw",
-   "still": "https://www.cinemateatrogalliera.it/wp-content/uploads/2026/11/51.png",
-   "fetched_at": "2026-12-21T13:54+01:00"
-  },
-  "https://cinetecadibologna.it/programmazione/proiezione/a-007-dalla-russia-con-amore": {
-   "country": "GB",
-   "year": 1963,
-   "duration": 118,
-   "plot": "Tra i capolavori della serie ispirata a Ian Fleming. Tutt’una scintilla Sixties: la guerra fredda si scioglie tra le lenzuola dove l’agente Tatiana Romanova mette alla prova l’ars amatoria di James Bond. Non ancora pop, i colori e l’intrigo hanno un fasto da commedia d’alta classe hollywoodiana con il giusto twist d’amoralità britannica. Le Bond girls sono l’elegante e ironica Daniela Bianchi, unica italiana nel prestigioso mazzo, e la terrificante Lotte Lenya dagli stivaletti a scatto assassino. La lunga sequenza del treno si potrebbe rivedere all’infinito. (pcris)",
-   "still": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/11/frwl1-1200x630.jpg",
-   "fetched_at": "2026-12-24T01:14+01:00"
-  },
-  "https://cinetecadibologna.it/programmazione/proiezione/un-talento-per-il-crimine": {
-   "country": "GB, Italia",
-   "year": 2026,
-   "duration": 105,
-   "cast": "Helen Mirren",
-   "plot": "Svizzera, 1995. Patricia Highsmith, celebre autrice del ciclo di romanzi dedicato all’antieroe criminale Tom Ripley, vive in isolamento tra le montagne. A raggiungerla da New York è Edward Ridgeway, giovane emissario della casa editrice, che ha l’incarico di convincerla a scrivere il capitolo finale della serie. Come il suo predecessore, misteriosamente scomparso, Edward si trova ad affrontare una donna combattiva e imprevedibile, capace di comprendere i lati più oscuri della natura umana. Nel frattempo, Edward incontra Clementine, una giovane newyorkese che spera di convincere la ricca zia Peggy a sbloccarle il fondo fiduciario. Tra i due scatta subito l’attrazione. Quando finalmente Highsmith accetta di scrivere il nuovo romanzo a condizione che Edward la aiuti a ideare l’omicidio perfetto, il confine tra autore, personaggio e realtà si fa sempre più sottile.",
-   "trailer": "https://www.youtube.com/watch?v=ZNHny9QvydQ",
-   "still": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/12/Un-talento-per-il-crimine-1200x630.jpg",
-   "fetched_at": "2026-12-23T13:14+01:00"
-  },
-  "https://bristol.popupcinema.18tickets.it/film/142476": {
-   "year": 2026,
-   "cast": "Antonio Albanese, Virginia Raffaele, Francesco Paolantoni, Biagio Izzo, Emilio Solfrizzi, Leo Gullotta, Marina Confalone, Nun... Trama Un chirurgo estetico che passa più tempo sui social che in corsia. Una primaria che si fa in quattro per i suoi pazienti e non molla mai. Un incidente con un camion che trasporta zampogne. Una regione che forse non esiste dove si trova l’ospedale più pazzo e umano del mondo. Il Sant’Onofrio Martire non è solo un policlinico ma un microcosmo coloratissimo popolato da infermieri che ballano lo Joropo, pazienti che fanno i medici, corsie dove si mangiano cotolette e pallotte cacio e ova. Info 96 min",
-   "plot": "Un chirurgo estetico che passa più tempo sui social che in corsia. Una primaria che si fa in quattro per i suoi pazienti e non molla mai. Un incidente con un camion che trasporta zampogne. Una regione che forse non esiste dove si trova l’ospedale più pazzo e umano del mondo. Il Sant’Onofrio Martire non è solo un policlinico ma un microcosmo coloratissimo popolato da infermieri che ballano lo Joropo, pazienti che fanno i medici, corsie dove si mangiano cotolette e pallotte cacio e ova.",
-   "genre": "Commedia",
-   "duration": 96,
-   "trailer": "https://www.youtube.com/watch?v=bRp3Zu8dhA4",
-   "poster": "https://cdn.18tickets.net/ccb/uploads/film/playbill/142476/standard_3947b59c-32b6-438d-a29f-7d2f15138029.jpg",
-   "fetched_at": "2026-12-22T13:38+01:00",
-   "wd_checked": true,
-   "country": "Italia"
-  },
-  "https://www.cinemateatrogalliera.it/e-andata-cosi": {
-   "genre": "Commedia, Drammatico",
-   "duration": 120,
-   "cast": "Michele Riondino, Valentina Lodovini, Valerio Mastandrea, Indri Shiroka, Leonardo Lidi",
-   "plot": "Cecilia (Valentina Lodovini) è madre single di due figli e donna determinata. La sua vita non è mai stata noiosa, specialmente dopo tre relazioni importanti finite male. Quando un’improvvisa crisi la mette con le spalle al muro, Cecilia decide di rivolgersi agli uomini della sua vita per trovare una soluzione. Christophe (Valerio Mastandrea), il suo primo grande amore e padre della figlia maggiore, è un regista teatrale in crisi che vive nel ricordo della sua carriera sfolgorante. Guido (Leonardo Lidi), padre del secondo figlio, è un ex manager rampante che ha scelto di reinventarsi come rider. E infine, Tony (Michele Riondino), sedicente manager musicale, è l’unico che l’ha sposata, per poi anche lasciarla. Per affrontare la situazione, i tre ex finiscono per convivere con lei come una strana famiglia allargata, dando vita a una situazione improbabile in cui ciascuno cerca di trarre vantaggio dall’altro. Tra tensioni, equivoci e momenti di umorismo, la storia esplora i legami familiari, l’amore e la capacità di reinventarsi quando la vita mette tutto in discussione.",
-   "trailer": "https://www.youtube.com/watch?v=d7DgZoV4HKw",
-   "still": "https://www.cinemateatrogalliera.it/wp-content/uploads/2026/12/41.png",
-   "fetched_at": "2026-12-21T13:54+01:00"
-  },
-  "https://arlecchino.popupcinema.18tickets.it/film/134392": {
-   "year": 2026,
-   "cast": "Jordan Firstman, Reggie Absolom, Cara Delevingne, Diego Calva, Kirby Howell Baptiste, Colleen Camp, Vicki Pepperdine, Nigil W... Trama Diretto da Jordan Firstman Info 126 min",
-   "plot": "Diretto da Jordan Firstman",
-   "genre": "Commedia, Dramma",
-   "duration": 126,
-   "poster": "https://cdn.18tickets.net/ccb/uploads/film/playbill/134392/standard_2b4daf6f-6cef-4ade-b5ea-41be3601711c.jpg",
-   "fetched_at": "2026-12-24T01:14+01:00",
-   "wd_checked": true,
-   "country": "Stati Uniti d'America"
-  },
-  "https://cinetecadibologna.it/programmazione/proiezione/full-monty": {
-   "country": "GB, USA",
-   "year": 1997,
-   "duration": 91,
-   "plot": "Sullo sfondo di una Sheffield in crisi industriale, Robert Carlyle capeggia un manipolo di operai che scelgono lo spogliarello come antidoto alla disoccupazione. Un racconto di riscatto che “si iscrive in un filone che rinverdisce i fasti del free cinema in chiave a volte grottesca, passando più o meno marginalmente per Ken Loach e Mike Leigh, ma soprattutto per la cosiddetta trilogia di Roddy Doyle ( The Commitments , The Snapper e Due sulla strada )” (Giorgio Cremonini). Prodotta da Uberto Pasolini, ebbe un clamoroso successo internazionale.",
-   "still": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2024/04/93f4284283fef5e1077997b464154116Y29udGVudHNlYXJjaGFwaSwxNjQ4NTU0Mjc0-2.1067338-1200x630.jpg",
-   "fetched_at": "2026-12-24T01:14+01:00"
-  },
-  "https://jolly.popupcinema.18tickets.it/film/138945": {
+  "https://jolly.popupcinema.18tickets.it/film/138946": {
    "year": 2026,
    "cast": "Timothée Chalamet, Zendaya, Jason Momoa, Florence Pugh, Rebecca Ferguson, Isaach De Bankolé, Charlotte Rampling, Anya Taylor ... Trama Paul Atreides è diventato Imperatore dell’universo. Ma il suo dominio è minacciato dai numerosi nemici e pur avendo previsto questo futuro, Paul lo considera il meno distruttivo possibile per l’umanità. Sposato con la principessa Irulan ma innamorato di Chani, Paul non riesce ad avere figli a causa di un complotto delle Bene Gesserit. Intanto queste, insieme alla Gilda Spaziale e ai Tleilaxu, tramano per eliminarlo. Info 140 min",
    "plot": "Paul Atreides è diventato Imperatore dell’universo. Ma il suo dominio è minacciato dai numerosi nemici e pur avendo previsto questo futuro, Paul lo considera il meno distruttivo possibile per l’umanità. Sposato con la principessa Irulan ma innamorato di Chani, Paul non riesce ad avere figli a causa di un complotto delle Bene Gesserit. Intanto queste, insieme alla Gilda Spaziale e ai Tleilaxu, tramano per eliminarlo.",
    "genre": "Avventura, Fantascienza",
    "duration": 140,
    "trailer": "https://www.youtube.com/watch?v=hqO8w77vMpE",
-   "poster": "https://cdn.18tickets.net/ccb/uploads/film/playbill/138945/standard_fd640acf-3eb3-4cdd-82fc-d14f1fa51995.jpg",
+   "poster": "https://cdn.18tickets.net/ccb/uploads/film/playbill/138946/standard_1adec7c2-0121-4acf-accc-3db64f5201ad.jpg",
    "fetched_at": "2026-12-25T01:09+01:00",
-   "wd_checked": true
-  },
-  "https://www.circuitocinemabologna.it/film/i-swear-e-piu-forte-di-me": {
-   "cast": "Robert Aramayo, Maxine Peake, Peter Mullan, Shirley Henderson, Scott Ellis Watson, David Carlyle, Francesco Piacentini Smith, Somerled Campbell",
-   "country": "Regno Unito",
-   "duration": 121,
-   "genre": "Biografico",
-   "plot": "Tratto dalla vita straordinaria del noto attivista per la sindrome di Tourette John Davidson, il suo percorso da adolescente incompreso, nella Gran Bretagna degli anni Ottanta fino a diventare oggi, un importante portavoce per la conoscenza e l’accettazione della sindrome di Tourette. Diagnosticato all’età di 15 anni, John affronta, contro ogni previsione, un’adolescenza difficile e il passaggio all’età adulta, trovando in sé stesso e nella gentilezza degli altri, l’ispirazione che lo porterà a scoprire il suo vero scopo nella vita.",
-   "trailer": "https://www.youtube.com/watch?v=-6FO0xApovs",
-   "still": "https://www.circuitocinemabologna.it/wp-content/uploads/IS_1078-e1796313221914.jpg",
-   "fetched_at": "2026-12-22T13:38+01:00",
-   "poster": "https://www.circuitocinemabologna.it/wp-content/uploads/IS_1078-e1796313221914.jpg"
+   "wd_checked": true,
+   "country": "Canada, Ungheria, Stati Uniti d'America"
   },
   "https://medica.popupcinema.18tickets.it/film/117198": {
    "year": 2026,
@@ -4865,114 +4325,6 @@
    "wd_checked": true,
    "country": "Stati Uniti d'America"
   },
-  "https://www.circuitocinemabologna.it/film/dune-parte-tre": {
-   "cast": "Timothée Chalamet, Zendaya, Jason Momoa, Florence Pugh, Rebecca Ferguson, Isaach De Bankolé, Charlotte Rampling, Anya Taylor Joy, Robert Pattinson, Javier Bardem, Nakoa Wolf Momoa, Josh Brolin",
-   "country": "Stati Uniti",
-   "duration": 150,
-   "genre": "Fantascienza",
-   "plot": "Quasi due decenni dopo che ha preso il controllo dell’Impero, Paul Atreides ora un Imperatore spietato che deve affrontare le conseguenze del suo regno mentre vecchi alleati fanno ritorno, terrificanti nuove minacce emergono e il tradimento si annida in ogni ombra. Tormentato dalle visioni del crollo dell’Impero e dalla ricomparsa del suo amore perduto da tempo, Paul viene trascinato in una vasta cospirazione, al cui centro si trova Chani e il mistero che la circonda. Mentre la ribellione prende forma e i nemici si avvicinano, Paul dovrà confrontarsi con il vero prezzo del potere e con il destino delle persone che ama di più.",
-   "trailer": "https://www.youtube.com/watch?v=hqO8w77vMpE",
-   "still": "https://www.circuitocinemabologna.it/wp-content/uploads/6b0e13cc027439000dbc6b42High_Res_JPEG-e1796987112968.jpeg",
-   "fetched_at": "2026-12-22T13:38+01:00",
-   "poster": "https://www.circuitocinemabologna.it/wp-content/uploads/6b0e13cc027439000dbc6b42High_Res_JPEG-e1796987112968.jpeg"
-  },
-  "https://www.circuitocinemabologna.it/film/nella-gioia-e-nel-dolore": {
-   "cast": "Vanessa Scalera, Sabrina Ferilli, Luca Argentero, Miguel ángel Silvestre, Mara Venier, Geppi Cucciari, Liliana Bottone, Erik Tonelli, Carmine Recano, Alvise Rigo, Lorenzo Franzin, Marco Aceti, Amanda",
-   "country": "Italia",
-   "duration": 136,
-   "genre": "Drammatico",
-   "plot": "Adriana Parigi è una diva del cinema, celebrata e amata non solo nel pubblico ma anche nel privato. Ha un gruppo di amici con cui ha un rapporto profondo, un matrimonio che nel tempo si è trasformato e un amore nascosto, sfuggente ma passionale, che non ha mai vissuto davvero. Mentre la sua carriera è all’apice e la sua vita emotiva è sempre più intensa, Adriana inizia lentamente a sgretolarsi. Il tempo e la verità si confondono, costringendo sia lei che le persone che le sono accanto a fare i conti con sé stesse. “Nella gioia e nel dolore” è una promessa ma anche una rivoluzione, una corsa contro il tempo, per fermarlo e rendere eterno anche un solo attimo. Perché la vita può stravolgere tutto, ma non può cancellare quello che conta veramente: le persone, i legami, l’amore.",
-   "trailer": "https://www.youtube.com/watch?v=McvUAvR4bbg",
-   "still": "https://www.circuitocinemabologna.it/wp-content/uploads/NELLA-GIOIA-E-NEL-DOLORE_D3_ph-Stefania-Casellato_95A3862-p2-2-2.jpg",
-   "fetched_at": "2026-12-22T13:38+01:00",
-   "poster": "https://www.circuitocinemabologna.it/wp-content/uploads/NELLA-GIOIA-E-NEL-DOLORE_D3_ph-Stefania-Casellato_95A3862-p2-2-2.jpg"
-  },
-  "https://www.circuitocinemabologna.it/film/un-talento-per-il-crimine-a-talent-for-murder": {
-   "cast": "Helen Mirren, Alden Ehrenreich, Olivia Cooke, Juliet Stevenson, James Faulkner, Brid Brennan, Maddalena Vallecchi Williams, Nikolai Selikovsky, Luca Ferrini, Norbert Ortner, Alma Leiberg, Enrico Mutti",
-   "country": "Stati Uniti",
-   "duration": 106,
-   "genre": "Thriller",
-   "plot": "Un misterioso giovane collaboratore di una casa editrice newyorkese viene mandato in Svizzera per convincere la celebre scrittrice Patricia Highsmith a scrivere un ultimo capitolo della saga di Mr. Ripley.",
-   "trailer": "https://www.youtube.com/watch?v=6ESrTTwDrHM",
-   "still": "https://www.circuitocinemabologna.it/wp-content/uploads/10202026_1_173156.webp",
-   "fetched_at": "2026-12-22T13:38+01:00",
-   "poster": "https://www.circuitocinemabologna.it/wp-content/uploads/10202026_1_173156.webp"
-  },
-  "https://www.circuitocinemabologna.it/film/salute": {
-   "cast": "Antonio Albanese, Virginia Raffaele, Francesco Paolantoni, Biagio Izzo, Leo Gullotta, Marina Confalone, Nunzio Petti, Emilio Solfrizzi",
-   "country": "Italia",
-   "duration": 97,
-   "genre": "Commedia",
-   "plot": "Un chirurgo estetico che passa più tempo sui social che in corsia. Una primaria che si fa in quattro per i suoi pazienti e non molla mai. Un incidente con un camion che trasporta zampogne. Una regione che forse non esiste dove si trova l’ospedale più pazzo e umano del mondo. Il Sant’Onofrio Martire non è solo un policlinico ma un microcosmo coloratissimo popolato da infermieri che ballano lo Joropo, pazienti che fanno i medici, corsie dove si mangiano cotolette e pallotte cacio e ova.",
-   "trailer": "https://www.youtube.com/watch?v=bRp3Zu8dhA4",
-   "still": "https://www.circuitocinemabologna.it/wp-content/uploads/A.Albanese-V.Raffaele-Film.Salute-1120.jpg",
-   "fetched_at": "2026-12-21T23:03+01:00",
-   "poster": "https://www.circuitocinemabologna.it/wp-content/uploads/A.Albanese-V.Raffaele-Film.Salute-1120.jpg"
-  },
-  "https://www.circuitocinemabologna.it/film/succedera-questa-notte-2": {
-   "cast": "Louis Garrel, Jasmine Trinca, Angela Finocchiaro, Elena Lietti, Antonio De Matteo, Andrea Lattanzi, Hippolyte Girardot, Elisabetta Traversa, Nanni Moretti, Melina åkerman Kvie, Leonardo Callegaro, Pi",
-   "country": "Italia",
-   "duration": 103,
-   "genre": "Commedia",
-   "plot": "Leggendo i racconti di Eshkol Nevo quello che mi ha colpito subito è stata la precisione con cui sono descritte le relazioni e la profondità dei sentimenti. Sono storie che parlano di amori, incontri e abbandoni, ma anche di genitori e figli adulti e di tutti quei legami che ci accompagnano, in modo più o meno silenzioso, per tutta la vita. L’unità di temi e la carica emotiva che da lettore avevo percepito nei racconti mi hanno spinto a immaginare che se ne potesse trarre un film, costruire una trama unitaria. Con le sceneggiatrici Federica Pontremoli e Valia Santella abbiamo iniziato a selezionare i racconti che ci avevano maggiormente colpito. Da alcuni abbiamo preso una relazione, da altri dei personaggi, ma in qualche caso abbiamo tenuto solo un’immagine. Oltre all’intensità dei sentimenti, nei racconti è molto forte il senso del tempo e delle occasioni. Da questo è nata la voglia di raccontare una storia d’amore, ma una storia d’amore in cui una donna e un uomo si incontrano sempre nel momento sbagliato. A guidare i personaggi c’è il desiderio di una nuova occasione, c’è la volontà di credere nel fatto che la vita ci offra sempre un’altra possibilità, che ci sia sempre un tempo in cui le cose possano ancora accadere. Che arrivi sempre il momento in cui succederà.",
-   "trailer": "https://www.youtube.com/watch?v=f4z6pq2tCjM",
-   "still": "https://www.circuitocinemabologna.it/wp-content/uploads/8_SQN1_86531-e1796908100641.jpg",
-   "fetched_at": "2026-12-23T13:14+01:00",
-   "poster": "https://www.circuitocinemabologna.it/wp-content/uploads/8_SQN1_86531-e1796908100641.jpg"
-  },
-  "https://www.circuitocinemabologna.it/film/wild-horse-nine": {
-   "cast": "John Malkovich, Sam Rockwell, Steve Buscemi, Mariana Di Girolamo, Ailín Salas, Tom Waits, Parker Posey, Samuel Wayt",
-   "country": "Regno Unito",
-   "duration": 117,
-   "genre": "Commedia",
-   "plot": "Poco prima del golpe cileno del 1973, gli agenti della CIA Chris e Lee vengono inviati da Santiago all'Isola di Pasqua dal loro capo ufficio, MJ. Tra le iconiche statue dell'isola, mentre i due partner di lunga data fanno i conti con i propri torbidi trascorsi e con le cospirazioni in atto, il legame appena nato tra Chris e due studentesse ribelli minaccia di far precipitare la situazione per tutti in quel paradiso remoto.",
-   "trailer": "https://www.youtube.com/watch?v=5Zbl_AakI9c",
-   "still": "https://www.circuitocinemabologna.it/wp-content/uploads/3ggXqsIXgDM7IMntjSfmK4lAvKY-e1791978060366.webp",
-   "fetched_at": "2026-12-21T13:54+01:00",
-   "poster": "https://www.circuitocinemabologna.it/wp-content/uploads/3ggXqsIXgDM7IMntjSfmK4lAvKY-e1791978060366.webp"
-  },
-  "https://www.cinemateatrogalliera.it/wild-horse-nine": {
-   "country": "UK, Irlanda",
-   "year": 2026,
-   "genre": "Thriller, Commedia, Drammatico",
-   "duration": 118,
-   "cast": "Sam Rockwell, John Malkovich, Steve Buscemi, Parker Posey, Tom Waits, Mariana Di Girólamo, Ailín Salas",
-   "plot": "Poco prima del colpo di Stato cileno del 1973, gli agenti della CIA Chris (John Malkovich) e Lee (Sam Rockwell) vengono inviati da Santiago all’Isola di Pasqua dal loro capo di sezione, MJ (Steve Buscemi), per una missione che li porta nel cuore di uno dei luoghi più remoti e suggestivi del mondo. Tra le iconiche statue moai e i paesaggi incontaminati dell’isola, i due partner di lunga data si trovano a fare i conti con i propri oscuri passati e con le cospirazioni che si agitano sullo sfondo di un Cile ormai sull’orlo del cambiamento. Ma l’apparente tranquillità del luogo viene presto sconvolta quando Chris stringe un legame inatteso con due giovani studentesse ribelli (Mariana di Girolamo e Ailín Salas). Quella relazione, destinata a complicare una missione già delicata, rischia di mandare all’aria i piani di tutti e di trasformare il viaggio in quello che avrebbe dovuto essere un remoto paradiso in una situazione sempre più pericolosa e imprevedibile.",
-   "trailer": "https://www.youtube.com/watch?v=djscxQOf8bo",
-   "still": "https://www.cinemateatrogalliera.it/wp-content/uploads/2026/12/REEL-NATALE-OK-DATE-3.png",
-   "fetched_at": "2026-12-21T13:54+01:00"
-  },
-  "https://cinetecadibologna.it/programmazione/proiezione/la-ballata-del-re-delle-api": {
-   "country": "USA",
-   "year": 2025,
-   "duration": 130,
-   "plot": "Amziah King guida un eccentrico gruppo di sbandati uniti dalla passione per l’apicoltura e la musica bluegrass. Il ritorno della figlia adottiva è l’occasione per riallacciare i rapporti e insegnarle il lavoro – e come difenderlo. Perfettamente in parte, Matthew McConaughey è la star di questa sorta di “favola musicale western di vendetta in stile neorealista” (Owen Gleiberman). Gli splendidi paesaggi sono quelli dell’Oklahoma rurale da cui proviene il regista Andrew Patterson: “Volevo riprodurre in modo autentico i tipi di persone e gli ambienti in cui sono cresciuto”.",
-   "still": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/11/la-ballata-del-re-delle-api-2025-1200x630.jpg",
-   "fetched_at": "2026-12-24T01:14+01:00"
-  },
-  "https://arlecchino.popupcinema.18tickets.it/film/95550": {
-   "year": 2026,
-   "cast": "Chiwetel Ejiofor, Renate Reinsve, Mark Duplass, Finn Bennett, Lukita Maxwell, Avan Jogia, Robert Bobroczkyi, Ember Ambrose, K... Trama Se non fai attenzione e superi la barriera della realtà, entrerai nelle backrooms. Se finisci lì dentro, resta vigile, perché i passi che echeggiano in quelle stanze potrebbero non essere solo i tuoi… Info 126 min",
-   "plot": "Se non fai attenzione e superi la barriera della realtà, entrerai nelle backrooms. Se finisci lì dentro, resta vigile, perché i passi che echeggiano in quelle stanze potrebbero non essere solo i tuoi…",
-   "genre": "Fantascienza, Horror, Mistero",
-   "duration": 126,
-   "trailer": "https://www.youtube.com/watch?v=Glc2LWw_S5g",
-   "poster": "https://cdn.18tickets.net/ccb/uploads/film/playbill/95550/standard_a76bcf8a-6cec-4bc4-96f3-24a9fd198371.jpg",
-   "fetched_at": "2026-12-24T20:57+01:00",
-   "wd_checked": true
-  },
-  "https://jolly.popupcinema.18tickets.it/film/138946": {
-   "year": 2026,
-   "cast": "Timothée Chalamet, Zendaya, Jason Momoa, Florence Pugh, Rebecca Ferguson, Isaach De Bankolé, Charlotte Rampling, Anya Taylor ... Trama Paul Atreides è diventato Imperatore dell’universo. Ma il suo dominio è minacciato dai numerosi nemici e pur avendo previsto questo futuro, Paul lo considera il meno distruttivo possibile per l’umanità. Sposato con la principessa Irulan ma innamorato di Chani, Paul non riesce ad avere figli a causa di un complotto delle Bene Gesserit. Intanto queste, insieme alla Gilda Spaziale e ai Tleilaxu, tramano per eliminarlo. Info 140 min",
-   "plot": "Paul Atreides è diventato Imperatore dell’universo. Ma il suo dominio è minacciato dai numerosi nemici e pur avendo previsto questo futuro, Paul lo considera il meno distruttivo possibile per l’umanità. Sposato con la principessa Irulan ma innamorato di Chani, Paul non riesce ad avere figli a causa di un complotto delle Bene Gesserit. Intanto queste, insieme alla Gilda Spaziale e ai Tleilaxu, tramano per eliminarlo.",
-   "genre": "Avventura, Fantascienza",
-   "duration": 140,
-   "trailer": "https://www.youtube.com/watch?v=hqO8w77vMpE",
-   "poster": "https://cdn.18tickets.net/ccb/uploads/film/playbill/138946/standard_1adec7c2-0121-4acf-accc-3db64f5201ad.jpg",
-   "fetched_at": "2026-12-25T01:09+01:00",
-   "wd_checked": true,
-   "country": "Canada, Ungheria, Stati Uniti d'America"
-  },
   "https://arlecchino.popupcinema.18tickets.it/film/104592": {
    "year": 2026,
    "cast": "Seth Rogen, Olivia Wilde, Penélope Cruz, Edward Norton, Skip Howland, Mel Powell, Rachel Thurow, Mario Valdez Trama Il matrimonio di Joe e Angela è ormai logorato dalla routine, ma quando invitano a cena i loro enigmatici vicini di casa, una coppia affascinante e spregiudicata, la serata – e la loro relazione – prenderà una piega inaspettata. Info 107 min",
@@ -4984,6 +4336,14 @@
    "fetched_at": "2026-12-24T20:57+01:00",
    "wd_checked": true
   },
+  "https://cinetecadibologna.it/programmazione/proiezione/dune-parte-tre": {
+   "country": "USA, Canada",
+   "year": 2026,
+   "duration": 150,
+   "plot": "Conclusione mozzafiato dell’epica trilogia costruita da Denis Villeneuve intorno all’universo creato da Frank Herbert. Tratto dal secondo volume della saga, Dune – Parte Tre è ambientato quasi due decenni dopo che Paul Atreides ha preso il controllo dell’Impero. Mentre terrificanti nuove minacce emergono e il tradimento si annida in ogni ombra, Paul dovrà confrontarsi con il vero prezzo del potere e con i suoi effetti sul destino delle persone che ama. “Come artista, sento di essere riuscito a fare qualcosa che non ero riuscito a realizzare nei primi due film. C’è tensione, c’è un forte percorso emotivo di cui sono davvero soddisfatto. Da regista, sono contento di aver costruito questa progressione” (Denis Villeneuve).",
+   "still": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/11/Dune-Parte-Tre-1200x630.jpg",
+   "fetched_at": "2026-12-20T02:52+01:00"
+  },
   "https://cinetecadibologna.it/programmazione/proiezione/notting-hill": {
    "country": "GB, USA",
    "year": 1999,
@@ -4991,6 +4351,16 @@
    "plot": "E venne un breve giro d’anni in cui la commedia romantica inglese fu la più bella del mondo, in un modo che sterzava decisamente dallo spirito dark o grottesco o kitchen sink e celebrava il magico incontro tra cool Britannia e formula hollywoodiana. Hugh Grant e Richard Curtis, che avevano stabilito il canone con Quattro matrimoni e un funerale, danno a Notting Hill una levigatura più turistica, senza compromettere (o quasi) gli esercizi d’ironia. Lui è il libraio di quartiere, lei è Julia Roberts. La passeggiata tra le stagioni di Portobello Road si attesta tra i momenti alti del genere. (pcris)",
    "still": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2022/06/notting-hill.jpeg",
    "fetched_at": "2026-12-25T01:09+01:00"
+  },
+  "https://cinetecadibologna.it/programmazione/proiezione/succedera-questa-notte": {
+   "country": "Italia, Francia, Spagna",
+   "year": 2026,
+   "duration": 103,
+   "cast": "Jasmine Trinca e Louis Garrel",
+   "plot": "Dopo il passaggio a Venezia 2026, arriva in sala il nuovo film del leone di Monteverde, protagonisti Louis Garrel e Jasmine Trinca. “Come spesso è capitato, un altro Moretti che non ci si aspettava. Un film d’amore caldo, travolgente, come di rado se ne sono visti in Italia. Le vicende parallele di un uomo e una donna lungo i decenni, il loro incrociarsi, sfiorarsi, l’impossibilità e il persistere dei legami. E su tutto lo scorrere del tempo, malinconico e struggente, i padri e i figli. Il film, di libertà e scioltezza assoluta, è tratto da alcuni racconti di Eshkol Nevo, ma ricorda la leggerezza fulminea dei Sillabari di Parise. [...] Il sentimento pervade ogni inquadratura e il sottotono si apre a momenti lirici, visionari” (Emiliano Morreale).",
+   "trailer": "https://www.youtube.com/watch?v=f4z6pq2tCjM",
+   "still": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/11/SuccederA020notte20film-1200x630.webp",
+   "fetched_at": "2026-12-22T13:38+01:00"
   },
   "https://arlecchino.popupcinema.18tickets.it/film/142543": {
    "year": 2026,
@@ -5028,6 +4398,26 @@
    "wd_checked": true,
    "country": "Stati Uniti d'America"
   },
+  "https://www.cinemateatrogalliera.it/e-andata-cosi": {
+   "genre": "Commedia, Drammatico",
+   "duration": 120,
+   "cast": "Michele Riondino, Valentina Lodovini, Valerio Mastandrea, Indri Shiroka, Leonardo Lidi",
+   "plot": "Cecilia (Valentina Lodovini) è madre single di due figli e donna determinata. La sua vita non è mai stata noiosa, specialmente dopo tre relazioni importanti finite male. Quando un’improvvisa crisi la mette con le spalle al muro, Cecilia decide di rivolgersi agli uomini della sua vita per trovare una soluzione. Christophe (Valerio Mastandrea), il suo primo grande amore e padre della figlia maggiore, è un regista teatrale in crisi che vive nel ricordo della sua carriera sfolgorante. Guido (Leonardo Lidi), padre del secondo figlio, è un ex manager rampante che ha scelto di reinventarsi come rider. E infine, Tony (Michele Riondino), sedicente manager musicale, è l’unico che l’ha sposata, per poi anche lasciarla. Per affrontare la situazione, i tre ex finiscono per convivere con lei come una strana famiglia allargata, dando vita a una situazione improbabile in cui ciascuno cerca di trarre vantaggio dall’altro. Tra tensioni, equivoci e momenti di umorismo, la storia esplora i legami familiari, l’amore e la capacità di reinventarsi quando la vita mette tutto in discussione.",
+   "trailer": "https://www.youtube.com/watch?v=d7DgZoV4HKw",
+   "still": "https://www.cinemateatrogalliera.it/wp-content/uploads/2026/12/41.png",
+   "fetched_at": "2026-12-21T13:54+01:00"
+  },
+  "https://jolly.popupcinema.18tickets.it/film/138945": {
+   "year": 2026,
+   "cast": "Timothée Chalamet, Zendaya, Jason Momoa, Florence Pugh, Rebecca Ferguson, Isaach De Bankolé, Charlotte Rampling, Anya Taylor ... Trama Paul Atreides è diventato Imperatore dell’universo. Ma il suo dominio è minacciato dai numerosi nemici e pur avendo previsto questo futuro, Paul lo considera il meno distruttivo possibile per l’umanità. Sposato con la principessa Irulan ma innamorato di Chani, Paul non riesce ad avere figli a causa di un complotto delle Bene Gesserit. Intanto queste, insieme alla Gilda Spaziale e ai Tleilaxu, tramano per eliminarlo. Info 140 min",
+   "plot": "Paul Atreides è diventato Imperatore dell’universo. Ma il suo dominio è minacciato dai numerosi nemici e pur avendo previsto questo futuro, Paul lo considera il meno distruttivo possibile per l’umanità. Sposato con la principessa Irulan ma innamorato di Chani, Paul non riesce ad avere figli a causa di un complotto delle Bene Gesserit. Intanto queste, insieme alla Gilda Spaziale e ai Tleilaxu, tramano per eliminarlo.",
+   "genre": "Avventura, Fantascienza",
+   "duration": 140,
+   "trailer": "https://www.youtube.com/watch?v=hqO8w77vMpE",
+   "poster": "https://cdn.18tickets.net/ccb/uploads/film/playbill/138945/standard_fd640acf-3eb3-4cdd-82fc-d14f1fa51995.jpg",
+   "fetched_at": "2026-12-25T01:09+01:00",
+   "wd_checked": true
+  },
   "https://www.circuitocinemabologna.it/film/il-caso-marie-claire-v-o": {
    "cast": "Charlotte Gainsbourg, Cécile De France, Grégory Gadebois, Saul Benchetrit",
    "country": "Francia",
@@ -5039,6 +4429,81 @@
    "fetched_at": "2026-12-22T13:38+01:00",
    "poster": "https://www.circuitocinemabologna.it/wp-content/uploads/GISELE_AU_NOM_DE_TOUTES_cMarie-Camille-Orlando-e1795685920446.jpeg"
   },
+  "https://www.circuitocinemabologna.it/film/un-talento-per-il-crimine-a-talent-for-murder": {
+   "cast": "Helen Mirren, Alden Ehrenreich, Olivia Cooke, Juliet Stevenson, James Faulkner, Brid Brennan, Maddalena Vallecchi Williams, Nikolai Selikovsky, Luca Ferrini, Norbert Ortner, Alma Leiberg, Enrico Mutti",
+   "country": "Stati Uniti",
+   "duration": 106,
+   "genre": "Thriller",
+   "plot": "Un misterioso giovane collaboratore di una casa editrice newyorkese viene mandato in Svizzera per convincere la celebre scrittrice Patricia Highsmith a scrivere un ultimo capitolo della saga di Mr. Ripley.",
+   "trailer": "https://www.youtube.com/watch?v=6ESrTTwDrHM",
+   "still": "https://www.circuitocinemabologna.it/wp-content/uploads/10202026_1_173156.webp",
+   "fetched_at": "2026-12-22T13:38+01:00",
+   "poster": "https://www.circuitocinemabologna.it/wp-content/uploads/10202026_1_173156.webp"
+  },
+  "https://www.circuitocinemabologna.it/film/dune-parte-tre": {
+   "cast": "Timothée Chalamet, Zendaya, Jason Momoa, Florence Pugh, Rebecca Ferguson, Isaach De Bankolé, Charlotte Rampling, Anya Taylor Joy, Robert Pattinson, Javier Bardem, Nakoa Wolf Momoa, Josh Brolin",
+   "country": "Stati Uniti",
+   "duration": 150,
+   "genre": "Fantascienza",
+   "plot": "Quasi due decenni dopo che ha preso il controllo dell’Impero, Paul Atreides ora un Imperatore spietato che deve affrontare le conseguenze del suo regno mentre vecchi alleati fanno ritorno, terrificanti nuove minacce emergono e il tradimento si annida in ogni ombra. Tormentato dalle visioni del crollo dell’Impero e dalla ricomparsa del suo amore perduto da tempo, Paul viene trascinato in una vasta cospirazione, al cui centro si trova Chani e il mistero che la circonda. Mentre la ribellione prende forma e i nemici si avvicinano, Paul dovrà confrontarsi con il vero prezzo del potere e con il destino delle persone che ama di più.",
+   "trailer": "https://www.youtube.com/watch?v=hqO8w77vMpE",
+   "still": "https://www.circuitocinemabologna.it/wp-content/uploads/6b0e13cc027439000dbc6b42High_Res_JPEG-e1796987112968.jpeg",
+   "fetched_at": "2026-12-22T13:38+01:00",
+   "poster": "https://www.circuitocinemabologna.it/wp-content/uploads/6b0e13cc027439000dbc6b42High_Res_JPEG-e1796987112968.jpeg"
+  },
+  "https://www.circuitocinemabologna.it/film/succedera-questa-notte-2": {
+   "cast": "Louis Garrel, Jasmine Trinca, Angela Finocchiaro, Elena Lietti, Antonio De Matteo, Andrea Lattanzi, Hippolyte Girardot, Elisabetta Traversa, Nanni Moretti, Melina åkerman Kvie, Leonardo Callegaro, Pi",
+   "country": "Italia",
+   "duration": 103,
+   "genre": "Commedia",
+   "plot": "Leggendo i racconti di Eshkol Nevo quello che mi ha colpito subito è stata la precisione con cui sono descritte le relazioni e la profondità dei sentimenti. Sono storie che parlano di amori, incontri e abbandoni, ma anche di genitori e figli adulti e di tutti quei legami che ci accompagnano, in modo più o meno silenzioso, per tutta la vita. L’unità di temi e la carica emotiva che da lettore avevo percepito nei racconti mi hanno spinto a immaginare che se ne potesse trarre un film, costruire una trama unitaria. Con le sceneggiatrici Federica Pontremoli e Valia Santella abbiamo iniziato a selezionare i racconti che ci avevano maggiormente colpito. Da alcuni abbiamo preso una relazione, da altri dei personaggi, ma in qualche caso abbiamo tenuto solo un’immagine. Oltre all’intensità dei sentimenti, nei racconti è molto forte il senso del tempo e delle occasioni. Da questo è nata la voglia di raccontare una storia d’amore, ma una storia d’amore in cui una donna e un uomo si incontrano sempre nel momento sbagliato. A guidare i personaggi c’è il desiderio di una nuova occasione, c’è la volontà di credere nel fatto che la vita ci offra sempre un’altra possibilità, che ci sia sempre un tempo in cui le cose possano ancora accadere. Che arrivi sempre il momento in cui succederà.",
+   "trailer": "https://www.youtube.com/watch?v=f4z6pq2tCjM",
+   "still": "https://www.circuitocinemabologna.it/wp-content/uploads/8_SQN1_86531-e1796908100641.jpg",
+   "fetched_at": "2026-12-23T13:14+01:00",
+   "poster": "https://www.circuitocinemabologna.it/wp-content/uploads/8_SQN1_86531-e1796908100641.jpg"
+  },
+  "https://www.circuitocinemabologna.it/film/salute": {
+   "cast": "Antonio Albanese, Virginia Raffaele, Francesco Paolantoni, Biagio Izzo, Leo Gullotta, Marina Confalone, Nunzio Petti, Emilio Solfrizzi",
+   "country": "Italia",
+   "duration": 97,
+   "genre": "Commedia",
+   "plot": "Un chirurgo estetico che passa più tempo sui social che in corsia. Una primaria che si fa in quattro per i suoi pazienti e non molla mai. Un incidente con un camion che trasporta zampogne. Una regione che forse non esiste dove si trova l’ospedale più pazzo e umano del mondo. Il Sant’Onofrio Martire non è solo un policlinico ma un microcosmo coloratissimo popolato da infermieri che ballano lo Joropo, pazienti che fanno i medici, corsie dove si mangiano cotolette e pallotte cacio e ova.",
+   "trailer": "https://www.youtube.com/watch?v=bRp3Zu8dhA4",
+   "still": "https://www.circuitocinemabologna.it/wp-content/uploads/A.Albanese-V.Raffaele-Film.Salute-1120.jpg",
+   "fetched_at": "2026-12-21T23:03+01:00",
+   "poster": "https://www.circuitocinemabologna.it/wp-content/uploads/A.Albanese-V.Raffaele-Film.Salute-1120.jpg"
+  },
+  "https://cinetecadibologna.it/programmazione/proiezione/un-talento-per-il-crimine": {
+   "country": "GB, Italia",
+   "year": 2026,
+   "duration": 105,
+   "cast": "Helen Mirren",
+   "plot": "Svizzera, 1995. Patricia Highsmith, celebre autrice del ciclo di romanzi dedicato all’antieroe criminale Tom Ripley, vive in isolamento tra le montagne. A raggiungerla da New York è Edward Ridgeway, giovane emissario della casa editrice, che ha l’incarico di convincerla a scrivere il capitolo finale della serie. Come il suo predecessore, misteriosamente scomparso, Edward si trova ad affrontare una donna combattiva e imprevedibile, capace di comprendere i lati più oscuri della natura umana. Nel frattempo, Edward incontra Clementine, una giovane newyorkese che spera di convincere la ricca zia Peggy a sbloccarle il fondo fiduciario. Tra i due scatta subito l’attrazione. Quando finalmente Highsmith accetta di scrivere il nuovo romanzo a condizione che Edward la aiuti a ideare l’omicidio perfetto, il confine tra autore, personaggio e realtà si fa sempre più sottile.",
+   "trailer": "https://www.youtube.com/watch?v=ZNHny9QvydQ",
+   "still": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/12/Un-talento-per-il-crimine-1200x630.jpg",
+   "fetched_at": "2026-12-23T13:14+01:00"
+  },
+  "https://www.circuitocinemabologna.it/film/nella-gioia-e-nel-dolore": {
+   "cast": "Vanessa Scalera, Sabrina Ferilli, Luca Argentero, Miguel ángel Silvestre, Mara Venier, Geppi Cucciari, Liliana Bottone, Erik Tonelli, Carmine Recano, Alvise Rigo, Lorenzo Franzin, Marco Aceti, Amanda",
+   "country": "Italia",
+   "duration": 136,
+   "genre": "Drammatico",
+   "plot": "Adriana Parigi è una diva del cinema, celebrata e amata non solo nel pubblico ma anche nel privato. Ha un gruppo di amici con cui ha un rapporto profondo, un matrimonio che nel tempo si è trasformato e un amore nascosto, sfuggente ma passionale, che non ha mai vissuto davvero. Mentre la sua carriera è all’apice e la sua vita emotiva è sempre più intensa, Adriana inizia lentamente a sgretolarsi. Il tempo e la verità si confondono, costringendo sia lei che le persone che le sono accanto a fare i conti con sé stesse. “Nella gioia e nel dolore” è una promessa ma anche una rivoluzione, una corsa contro il tempo, per fermarlo e rendere eterno anche un solo attimo. Perché la vita può stravolgere tutto, ma non può cancellare quello che conta veramente: le persone, i legami, l’amore.",
+   "trailer": "https://www.youtube.com/watch?v=McvUAvR4bbg",
+   "still": "https://www.circuitocinemabologna.it/wp-content/uploads/NELLA-GIOIA-E-NEL-DOLORE_D3_ph-Stefania-Casellato_95A3862-p2-2-2.jpg",
+   "fetched_at": "2026-12-22T13:38+01:00",
+   "poster": "https://www.circuitocinemabologna.it/wp-content/uploads/NELLA-GIOIA-E-NEL-DOLORE_D3_ph-Stefania-Casellato_95A3862-p2-2-2.jpg"
+  },
+  "https://cinetecadibologna.it/programmazione/proiezione/fjord": {
+   "country": "Norvegia, Romania, Svezia, Finlandia, Danimarca, Francia",
+   "year": 2026,
+   "duration": 146,
+   "cast": "Renate Reinsve",
+   "plot": "“Famiglia evangelista dalla Romania alla Norvegia, causa lavoro. L’affidamento della prole (cinque bimbi, con un neonato) è tolto ai genitori (Stan e Reinsve), a causa di un livido sul volto della figlia adolescente: la loro educazione rigida (no a device e musica, sì a punizioni) non è adatta a un paese laico e progressista. Le destre protestano. Con il solito realismo lucido e sardonico Mungiu mette a paradossale processo una cultura subdola che, tramite la lingua della burocrazia, impone la propria verità” (Giulio Sangiorgio). Palma d’Oro a Cannes 2026, seconda per il regista rumeno diciassette anni dopo 4 mesi, 3 settimane, 2 giorni .",
+   "trailer": "https://www.youtube.com/watch?v=frg59VOungA",
+   "still": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/10/coverlg-1200x630.jpg",
+   "fetched_at": "2026-12-23T20:55+01:00"
+  },
   "https://cinetecadibologna.it/programmazione/proiezione/il-gatto-col-cappello": {
    "country": "USA",
    "year": 2026,
@@ -5046,6 +4511,51 @@
    "plot": "Per rallegrare Gabby e Sebastian, due fratelli alle prese con il trasferimento in una nuova città, l’I.I.I.I. (Istituto per l’Istituzione dell’Immaginazione e dell’Ispirazione Srl) invia lo stravagante Gatto col cappello. Famoso per esagerare sempre un po’ troppo, ha un’ultima occasione per dimostrare il suo valore prima di perdere il cappello magico. Dal meraviglioso mondo creato da Dr. Seuss, Il Gatto col cappello arriva per la prima volta sul grande schermo: un’avventura epica e ricca di humor, dove regnano magia, caos e tanta allegria. Animazione. Dai 6 anni in su",
    "still": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/11/COVER-1200x630.jpg",
    "fetched_at": "2026-12-25T01:09+01:00"
+  },
+  "https://www.circuitocinemabologna.it/film/i-swear-e-piu-forte-di-me": {
+   "cast": "Robert Aramayo, Maxine Peake, Peter Mullan, Shirley Henderson, Scott Ellis Watson, David Carlyle, Francesco Piacentini Smith, Somerled Campbell",
+   "country": "Regno Unito",
+   "duration": 121,
+   "genre": "Biografico",
+   "plot": "Tratto dalla vita straordinaria del noto attivista per la sindrome di Tourette John Davidson, il suo percorso da adolescente incompreso, nella Gran Bretagna degli anni Ottanta fino a diventare oggi, un importante portavoce per la conoscenza e l’accettazione della sindrome di Tourette. Diagnosticato all’età di 15 anni, John affronta, contro ogni previsione, un’adolescenza difficile e il passaggio all’età adulta, trovando in sé stesso e nella gentilezza degli altri, l’ispirazione che lo porterà a scoprire il suo vero scopo nella vita.",
+   "trailer": "https://www.youtube.com/watch?v=-6FO0xApovs",
+   "still": "https://www.circuitocinemabologna.it/wp-content/uploads/IS_1078-e1796313221914.jpg",
+   "fetched_at": "2026-12-22T13:38+01:00",
+   "poster": "https://www.circuitocinemabologna.it/wp-content/uploads/IS_1078-e1796313221914.jpg"
+  },
+  "https://bristol.popupcinema.18tickets.it/film/142476": {
+   "year": 2026,
+   "cast": "Antonio Albanese, Virginia Raffaele, Francesco Paolantoni, Biagio Izzo, Emilio Solfrizzi, Leo Gullotta, Marina Confalone, Nun... Trama Un chirurgo estetico che passa più tempo sui social che in corsia. Una primaria che si fa in quattro per i suoi pazienti e non molla mai. Un incidente con un camion che trasporta zampogne. Una regione che forse non esiste dove si trova l’ospedale più pazzo e umano del mondo. Il Sant’Onofrio Martire non è solo un policlinico ma un microcosmo coloratissimo popolato da infermieri che ballano lo Joropo, pazienti che fanno i medici, corsie dove si mangiano cotolette e pallotte cacio e ova. Info 96 min",
+   "plot": "Un chirurgo estetico che passa più tempo sui social che in corsia. Una primaria che si fa in quattro per i suoi pazienti e non molla mai. Un incidente con un camion che trasporta zampogne. Una regione che forse non esiste dove si trova l’ospedale più pazzo e umano del mondo. Il Sant’Onofrio Martire non è solo un policlinico ma un microcosmo coloratissimo popolato da infermieri che ballano lo Joropo, pazienti che fanno i medici, corsie dove si mangiano cotolette e pallotte cacio e ova.",
+   "genre": "Commedia",
+   "duration": 96,
+   "trailer": "https://www.youtube.com/watch?v=bRp3Zu8dhA4",
+   "poster": "https://cdn.18tickets.net/ccb/uploads/film/playbill/142476/standard_3947b59c-32b6-438d-a29f-7d2f15138029.jpg",
+   "fetched_at": "2026-12-22T13:38+01:00",
+   "wd_checked": true,
+   "country": "Italia"
+  },
+  "https://www.circuitocinemabologna.it/film/wild-horse-nine": {
+   "cast": "John Malkovich, Sam Rockwell, Steve Buscemi, Mariana Di Girolamo, Ailín Salas, Tom Waits, Parker Posey, Samuel Wayt",
+   "country": "Regno Unito",
+   "duration": 117,
+   "genre": "Commedia",
+   "plot": "Poco prima del golpe cileno del 1973, gli agenti della CIA Chris e Lee vengono inviati da Santiago all'Isola di Pasqua dal loro capo ufficio, MJ. Tra le iconiche statue dell'isola, mentre i due partner di lunga data fanno i conti con i propri torbidi trascorsi e con le cospirazioni in atto, il legame appena nato tra Chris e due studentesse ribelli minaccia di far precipitare la situazione per tutti in quel paradiso remoto.",
+   "trailer": "https://www.youtube.com/watch?v=5Zbl_AakI9c",
+   "still": "https://www.circuitocinemabologna.it/wp-content/uploads/3ggXqsIXgDM7IMntjSfmK4lAvKY-e1791978060366.webp",
+   "fetched_at": "2026-12-21T13:54+01:00",
+   "poster": "https://www.circuitocinemabologna.it/wp-content/uploads/3ggXqsIXgDM7IMntjSfmK4lAvKY-e1791978060366.webp"
+  },
+  "https://www.cinemateatrogalliera.it/wild-horse-nine": {
+   "country": "UK, Irlanda",
+   "year": 2026,
+   "genre": "Thriller, Commedia, Drammatico",
+   "duration": 118,
+   "cast": "Sam Rockwell, John Malkovich, Steve Buscemi, Parker Posey, Tom Waits, Mariana Di Girólamo, Ailín Salas",
+   "plot": "Poco prima del colpo di Stato cileno del 1973, gli agenti della CIA Chris (John Malkovich) e Lee (Sam Rockwell) vengono inviati da Santiago all’Isola di Pasqua dal loro capo di sezione, MJ (Steve Buscemi), per una missione che li porta nel cuore di uno dei luoghi più remoti e suggestivi del mondo. Tra le iconiche statue moai e i paesaggi incontaminati dell’isola, i due partner di lunga data si trovano a fare i conti con i propri oscuri passati e con le cospirazioni che si agitano sullo sfondo di un Cile ormai sull’orlo del cambiamento. Ma l’apparente tranquillità del luogo viene presto sconvolta quando Chris stringe un legame inatteso con due giovani studentesse ribelli (Mariana di Girolamo e Ailín Salas). Quella relazione, destinata a complicare una missione già delicata, rischia di mandare all’aria i piani di tutti e di trasformare il viaggio in quello che avrebbe dovuto essere un remoto paradiso in una situazione sempre più pericolosa e imprevedibile.",
+   "trailer": "https://www.youtube.com/watch?v=djscxQOf8bo",
+   "still": "https://www.cinemateatrogalliera.it/wp-content/uploads/2026/12/REEL-NATALE-OK-DATE-3.png",
+   "fetched_at": "2026-12-21T13:54+01:00"
   },
   "https://cinetecadibologna.it/programmazione/proiezione/casablanca": {
    "country": "USA",
@@ -5124,6 +4634,17 @@
    "fetched_at": "2026-12-21T13:54+01:00",
    "poster": "https://www.circuitocinemabologna.it/wp-content/uploads/h3XWY5mzUzOMXgt8UTMyCHPWa4l.webp"
   },
+  "https://www.cinemateatrogalliera.it/coyote-vs-acme": {
+   "country": "USA",
+   "year": 2026,
+   "genre": "Animazione, Avventura, Commedia",
+   "duration": 103,
+   "cast": "John Cena, Lana Condor, Will Forte, P.J. Byrne, Nancy Linehan Charles",
+   "plot": "Willy il Coyote, come al solito, non se la passa bene: la sua infinita caccia al velocissimo e inafferrabile Beep Beep continua a risolversi in una serie di catastrofici fallimenti, spesso determinati dal malfunzionamento della strumentazione e degli esplosivi acquistati per posta dalla ACME. Quando vede alla Tv lo spot dell’avvocato Kevin Avery, pronto a fare causa proprio alla ACME per incidenti da cartone animato, Willy parte per Albuquerque e porta con sé tutta la montagna di prodotti difettosi comprati da ACME. A Kevin la causa sembra troppo grossa, ma l’astuzia del Coyote e la solerzia di una assistente dello studio legale lo portano ad accettarla. Kevin confida di risolvere tutto in un rapido patteggiamento, ma il Coyote dà fuoco alle carte e innesca così una guerra legale senza esclusione di colpi, che coinvolgerà molti dei più celebri personaggi dei Looney Tunes.",
+   "trailer": "https://www.youtube.com/watch?v=HROwYhJGgpw",
+   "still": "https://www.cinemateatrogalliera.it/wp-content/uploads/2026/11/51.png",
+   "fetched_at": "2026-12-21T13:54+01:00"
+  },
   "https://cinetecadibologna.it/programmazione/proiezione/the-rocky-horror-picture-show": {
    "country": "USA",
    "year": 1975,
@@ -5132,6 +4653,17 @@
    "trailer": "https://www.youtube.com/watch?v=V_zxI-P6OUQ",
    "still": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2023/09/dicembre_15_venerdi_the_rocky_horror_pictures_show.jpg",
    "fetched_at": "2026-12-25T01:09+01:00"
+  },
+  "https://arlecchino.popupcinema.18tickets.it/film/134392": {
+   "year": 2026,
+   "cast": "Jordan Firstman, Reggie Absolom, Cara Delevingne, Diego Calva, Kirby Howell Baptiste, Colleen Camp, Vicki Pepperdine, Nigil W... Trama Diretto da Jordan Firstman Info 126 min",
+   "plot": "Diretto da Jordan Firstman",
+   "genre": "Commedia, Dramma",
+   "duration": 126,
+   "poster": "https://cdn.18tickets.net/ccb/uploads/film/playbill/134392/standard_2b4daf6f-6cef-4ade-b5ea-41be3601711c.jpg",
+   "fetched_at": "2026-12-24T01:14+01:00",
+   "wd_checked": true,
+   "country": "Stati Uniti d'America"
   },
   "https://arlecchino.popupcinema.18tickets.it/film/117199": {
    "year": 2026,
@@ -5200,6 +4732,14 @@
    "still": "https://www.cinemateatrogalliera.it/wp-content/uploads/2026/12/71.png",
    "fetched_at": "2026-12-21T23:03+01:00"
   },
+  "https://cinetecadibologna.it/programmazione/proiezione/la-ballata-del-re-delle-api": {
+   "country": "USA",
+   "year": 2025,
+   "duration": 130,
+   "plot": "Amziah King guida un eccentrico gruppo di sbandati uniti dalla passione per l’apicoltura e la musica bluegrass. Il ritorno della figlia adottiva è l’occasione per riallacciare i rapporti e insegnarle il lavoro – e come difenderlo. Perfettamente in parte, Matthew McConaughey è la star di questa sorta di “favola musicale western di vendetta in stile neorealista” (Owen Gleiberman). Gli splendidi paesaggi sono quelli dell’Oklahoma rurale da cui proviene il regista Andrew Patterson: “Volevo riprodurre in modo autentico i tipi di persone e gli ambienti in cui sono cresciuto”.",
+   "still": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/11/la-ballata-del-re-delle-api-2025-1200x630.jpg",
+   "fetched_at": "2026-12-24T01:14+01:00"
+  },
   "https://arlecchino.popupcinema.18tickets.it/film/131125": {
    "year": 2025,
    "cast": "Matthew Mc Conaughey, Kurt Russell, Angelina Looking Glass, Cole Sprouse, Scott Shepherd, Rob Morgan, Tony Revolori, Jake Hor... Trama Nel cuore delle zone più remote dell'Oklahoma rurale, il carismatico e talentuoso musicista Amziah King guida una strampalata band di bluegrass e gestisce la principale azienda produttrice di miele della zona. Quando la figlia adottiva, con cui non ha più rapporti da tempo, fa ritorno inaspettatamente, Amziah coglie al volo l'occasione per riallacciare i rapporti e creare un'attività di famiglia. Ma il mercato del miele è spietato e i rivali di Amziah minacciano di distruggere tutto ciò che ha costruito. Info 130 min",
@@ -5262,7 +4802,7 @@
    "duration": 112,
    "plot": "Un fine aristocratico (è François Cluzet, magnifico), paraplegico dopo un incidente, assume uno sfrontato e prestante avanzo di galera (è Omar Sy, da allora divo del cinema francese) per assisterlo nelle necessità della vita quotidiana. La disabilità e le frustrazioni dell’uno, la pelle nera e i modi elementari dell’altro sono oggetto di scambi insolenti e offensivi, ma sotto batte il cuore d’una favola morale alla Frank Capra, con tanto d’angelo giunto a portare salvezza. Un bel film, comico e commovente, che la critica americana bollò con raccapriccio di ‘evidente razzismo’. (pcris)",
    "still": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/11/PREF_e02281e750a40dfb99a7bb3f16936f2dc7f73f96c98e666bbf1d9284a3d922b1-1200x630.jpg",
-   "fetched_at": "2026-12-20T00:03+01:00"
+   "fetched_at": "2026-12-27T00:38+01:00"
   },
   "https://medica.popupcinema.18tickets.it/film/22106": {
    "plot": "C’era una volta e c’è tuttora… una grande quercia, vecchia ben 210 anni, diventata pilastro e punto di riferimento per un intero microuniverso di piccoli abitanti. Qui, lo scoiattolo raccoglie le sue provviste, le formiche edificano i loro regni e il topo selvatico trova riparo dal famelico rapace. Loro e molti altri sono i teneri protagonisti di una vibrante avventura per tutta la famiglia, una emozionante ode alla vita in cui la natura racconta se stessa: la propria bellezza, le proprie sfide e le splendide giornate di sole che sempre seguono i più violenti acquazzoni.",
@@ -5279,7 +4819,7 @@
    "duration": 118,
    "plot": "Il western all’italiana si ammanta di patente autoriale, grazie all’ingresso nel genere di un regista ‘colto’. Ma in realtà Vancini accetta di girare il film per ovviare allo sfacelo economico del suo precedente Le stagioni del nostro amore, e chiede di apparire col nome fittizio di Stan Vance (ma il trucchetto dura poco). La critica, poco sorprendentemente, storce il naso. Fernando Di Leo consegna una storia vicina al Conte di Montecristo , Giuliano Gemma è il vendicatore a lungo senza volto e fornisce la consueta verve scanzonata, Vancini ha la bella intuizione di schiacciare tutto sotto un sole eterno e implacabile. Leone lo trovava paranoico.",
    "still": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/11/PREF_Lange-Tag-Der-Rache_013-1200x630.jpeg",
-   "fetched_at": "2026-12-20T00:03+01:00"
+   "fetched_at": "2026-12-27T00:38+01:00"
   },
   "https://cinetecadibologna.it/programmazione/proiezione/il-posto-delle-fragole": {
    "country": "Svezia",
@@ -5287,7 +4827,7 @@
    "duration": 91,
    "plot": "Un vecchio e glorioso professore (Victor Sjöström, per la seconda e ultima volta diretto da Bergman) intraprende un viaggio con la nuora per ricevere il giubileo tributatogli dall’università. Il tempo del tragitto gli offre l’occasione per un esame di coscienza e per confrontarsi con l’aridità della propria esistenza. Autoritratto dell’artista da vecchio, il film racconta un viaggio articolato su due piani: nei luoghi del passato e in un labirinto mentale dove la dimensione onirica illumina le immagini della memoria. Uno dei film più catartici di Bergman. (rch)",
    "still": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2023/04/Il-posto-delle-fragole-Smultronstallet-1957-Ingmar-Bergman-06.jpeg",
-   "fetched_at": "2026-12-20T00:03+01:00"
+   "fetched_at": "2026-12-27T00:38+01:00"
   },
   "https://arlecchino.popupcinema.18tickets.it/film/141948": {
    "year": 2026,
@@ -5328,7 +4868,7 @@
    "duration": 112,
    "plot": "Seguito ideale di The Social Network di David Fincher, scritto sempre da Aaron Sorkin, qui anche dietro la macchina da presa. Racconta la storia dei Facebook Files, l’inchiesta di Jeff Horwitz che, grazie alla ‘talpa’ Frances Haugen, rivelò le ingerenze del social nella radicalizzazione politica di destra. “Il film è teso come una corda di violino, i tre attori principali (Mikey Madison/Haugen, Jeremy Allen White/Horwitz, Jeremy Strong/Zuckerberg, che viene rappresentato come un oligarca autistico e privo di scrupoli) sono eccezionali” (Alberto Crespi).",
    "still": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/11/THE_SOCIAL-07685_r-1200x630.webp",
-   "fetched_at": "2026-12-20T00:03+01:00"
+   "fetched_at": "2026-12-27T00:38+01:00"
   },
   "https://jolly.popupcinema.18tickets.it/film/142608": {
    "year": 2026,
@@ -5416,14 +4956,10 @@
    "fetched_at": "2026-12-22T04:53+01:00"
   },
   "https://www.cinemateatrogalliera.it/la-bola-negra": {
-   "country": "Spagna, Francia",
-   "year": 2026,
-   "genre": "Drammatico",
-   "duration": 155,
-   "cast": "Glenn Close, Penélope Cruz, Julio Torres, Miguel Bernardeau",
-   "plot": "Tre uomini, tre epoche, tre vite diversamente legate al destino immaginario del seguito di un romanzo incompiuto di Federico García Lorca, fucilato nell’agosto del ’36 al debutto della guerra di Spagna. Una storia di desiderio, amore, dolore e poesia che comincia da Sebastian (1937), giovane trombettista e simpatizzante fascista che scampa per un pelo a un bombardamento italiano sul suo villaggio cantabrico. Arruolato nelle milizie falangiste locali, stringe amicizia con un soldato repubblicano ferito in combattimento, Rafael Rodríguez Rapún. È lui a consegnargli il romanzo di Lorca, la cui trama si intreccia con la narrazione del film, raccontando la tragedia sociale di Carlos (1932), un giovane uomo della borghesia spagnola che vorrebbe diventare membro di un prestigioso casinò di Granada ma la sua domanda viene respinta a causa della sua omosessualità. Diversi anni dopo a Madrid, Alberto (2017), nipote di Sebastian e drammaturgo frustrato, eredita dal nonno una confessione d’amore e il prezioso manoscritto di Lorca. Il passato fa il suo giro e guarisce il presente.",
-   "still": "https://www.cinemateatrogalliera.it/wp-content/uploads/2026/12/10.png",
-   "fetched_at": "2026-12-20T00:03+01:00"
+   "plot": "LA BOLA NEGRA di Javier Calvo e Javier Ambrossi (Spagna, Francia | 2026) drammatico | durata 155 minuti con Glenn Close, Penélope Cruz, Julio Torres, Miguel Bernardeau",
+   "trailer": "https://www.youtube.com/watch?v=8yyvik8yzlw",
+   "still": "https://www.cinemateatrogalliera.it/wp-content/uploads/2026/12/102.png",
+   "fetched_at": "2026-12-27T00:38+01:00"
   },
   "https://cinetecadibologna.it/programmazione/proiezione/crimini-e-misfatti": {
    "country": "USA",
@@ -5502,7 +5038,7 @@
    "cast": "Steve Martin, Kathleen Turner, David Warner, Paul Benedict, James Cromwell",
    "plot": "Considerando che l’anno passato avevamo deciso di essere aperti, timidamente ottimisti e speranzosi per quello che doveva essere un sereno 2026, fin dalle prime settimane ci siamo decisamente dovuti ricredere. In questi mesi poi la follia ha regnato sovrana attraverso decisioni che a caduta hanno provocato quello di cui siamo testimoni, generando in molti di noi un vero e proprio corto circuito neurologico. Per questo motivo ci è subito balzato alla mente lui Steve Martin e la decisione di proporvi come FANTASTIC CULTON SCREEN di fine anno “HO PERSO LA TESTA PER UN CERVELLO” sperando nel 2027 di ritrovarlo.",
    "still": "https://www.cinemateatrogalliera.it/wp-content/uploads/2026/12/Copia-di-SAN-SILVESTRO-2025.tappo_.png",
-   "fetched_at": "2026-12-20T00:03+01:00"
+   "fetched_at": "2026-12-27T00:38+01:00"
   },
   "https://cinetecadibologna.it/programmazione/proiezione/rocky-sono-io": {
    "country": "USA",
@@ -5663,6 +5199,38 @@
    "plot": "Nella banlieue, tre ragazzi vivono una giornata di tensione dopo il pestaggio di un amico da parte della polizia. Film-simbolo del cinema francese anni Novanta, esplora i contrasti razziali della periferia parigina, gettando uno sguardo critico sulle disuguaglianze sociali e offrendo una riflessione profonda sulle radici della violenza. Premio per la miglior regia a Cannes per Kassovitz e ribalta internazionale per il protagonista Vincent Cassel.",
    "still": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2023/11/PREF_la-haine-l-odio-asian-dub-foundation-roma-1200x630.jpg",
    "fetched_at": "2026-12-26T00:56+01:00"
+  },
+  "https://cinetecadibologna.it/programmazione/proiezione/i-vitelloni": {
+   "country": "Italia",
+   "year": 1953,
+   "duration": 104,
+   "plot": "Quattro trentenni di una città di mare vivono nell’eterna attesa di diventare adulti. Li segue con ammirazione il più giovane Moraldo. Secondo film (e mezzo) per Federico Fellini: un ritorno nostalgico e poetico in una Rimini inventata. “Mi è venuta la tentazione di giocare uno scherzo a certi vecchi amici che avevo lasciato nella città di provincia dove sono nato. Così mi sono messo a raccontare quello che ricordavo delle loro avventure, le loro ambizioni, le piccole manie, il loro modo particolarissimo di passare il tempo” (Federico Fellini).",
+   "still": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/09/i-vitelloni-1953-federico-fellini-recensione-01-1200x630.jpg",
+   "fetched_at": "2026-12-27T00:38+01:00"
+  },
+  "https://cinetecadibologna.it/programmazione/proiezione/alfie": {
+   "country": "GB",
+   "year": 1966,
+   "duration": 114,
+   "plot": "Ben prima che Michael Caine diventasse un motivo in sé per andare a vedere un film, bello o meno bello che fosse, Alfie disegnò una figura d’attore e personaggio impossibile da dimenticare. Libertino proletario alle prese con cose più grandi di lui (eros e thanatos), Alfie interpella lo spettatore, guardando e parlando direttamente in macchina, come mai era successo prima. Non cerca assoluzione né complicità, spiega come va il suo mondo, dove entrano ed escono donne cui lo legano tanto un caldo affetto quanto un distratto disprezzo – e la collisione è quasi sempre devastante. La rivoluzione sessuale è alle porte ma le porte sono ancora chiuse, l’aborto è un reato, a Londra le luci swinging brillano altrove, si fa sera e resta la solitudine d’un cockney senza qualità. (pcris)",
+   "still": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/12/image-w1280-37-1200x630.jpg",
+   "fetched_at": "2026-12-27T00:38+01:00"
+  },
+  "https://cinetecadibologna.it/programmazione/proiezione/il-fuoco-che-ti-porti-dentro": {
+   "country": "Italia",
+   "year": 2026,
+   "duration": 93,
+   "plot": "A Natale sono tutti più buoni. L’adagio non vale certo per Angela, irruenta ed estrema madre di Antonio, che da Napoli va a Milano con la pretesa di festeggiare in famiglia. Sarà un gioco al massacro. Edoardo De Angelis, con gli sceneggiatori Francesco Piccolo e Ilaria Macchia, condensa in una notte il lungo e denso scontro madre-figlio al centro del romanzo autobiografico di Antonio Franchini. Riesce nell’impresa grazie all’esperienza fatta sul teatro eduardiano e alla prova di Vanessa Scalera, attrice dalle molte sfumature, alle prese con un personaggio difficile da avvicinare.",
+   "still": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/12/Il-fuoco-che-ti-porti-dentro-e1794491176252-1440x1021-1-1200x630.jpg",
+   "fetched_at": "2026-12-27T00:38+01:00"
+  },
+  "https://cinetecadibologna.it/programmazione/proiezione/tre-manifesti-a-ebbing-missouri": {
+   "country": "GB, USA",
+   "year": 2017,
+   "duration": 115,
+   "plot": "Per trovare chi ha ucciso la figlia, Mildred Hayes noleggia tre cartelloni pubblicitari su cui piazza un controverso messaggio contro la polizia locale. Martin McDonagh si conferma raffinato esploratore del lato oscuro dell’America: “sembra un film di vendetta e invece propone il superamento della rabbia, pare un pulp iperviolento ma in realtà è una commedia umana, ha la struttura del giallo ma il colpevole potrebbe pure non trovarsi mai” (Francesco Alò). Oscar a Frances Mc-Dormand, che con la sua dolorosa ostinazione è il cuore lacerato del film.",
+   "still": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2024/12/three-billboards-watching-superJumbo-v3-1200x630.jpg",
+   "fetched_at": "2026-12-27T00:38+01:00"
   },
   "https://www.circuitocinemabologna.it/film/hexe": {
    "cast": "Hailee Steinfeld, Rashida Jones, Tracey Ullman, Stephen Fry, Jodie Foster, Walton Goggins, Alan Tudyk, Emilie Claire Barlow",
