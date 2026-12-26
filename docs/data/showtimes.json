@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T00:55+01:00",
+ "generated_at": "2026-12-26T12:38+01:00",
  "sources": {
   "ccb": {
    "ok": true,
@@ -11,7 +11,7 @@
   },
   "popup": {
    "ok": true,
-   "count": 89
+   "count": 86
   },
   "galliera": {
    "ok": true,
@@ -130,32 +130,6 @@
  ],
  "shows": [
   {
-   "cinema": "medica",
-   "sala": null,
-   "title": "Linda e il pollo (Chicken for linda!)",
-   "director": "Chiara Malta, Sébastien Laudenbach",
-   "start": "2026-12-26T10:00+01:00",
-   "vos": false,
-   "tags": [],
-   "buy": "https://medica.popupcinema.18tickets.it/film/24918/357ff93d-43b9-4a64-a62d-449933467023#theater-init",
-   "info": "https://medica.popupcinema.18tickets.it/film/24918",
-   "image": "https://cdn.18tickets.net/ccb/uploads/film/playbill/24918/standard_35778e47-ac8d-4025-be43-9a80f75f268e.jpg",
-   "film": "https://medica.popupcinema.18tickets.it/film/24918"
-  },
-  {
-   "cinema": "arlecchino",
-   "sala": null,
-   "title": "You can see everything",
-   "director": "Nathan Fielder, Lance Oppenheim",
-   "start": "2026-12-26T10:30+01:00",
-   "vos": true,
-   "tags": [],
-   "buy": "https://arlecchino.popupcinema.18tickets.it/film/124326/39dd74cb-d382-481f-ac10-3cff0110fce7#theater-init",
-   "info": "https://arlecchino.popupcinema.18tickets.it/film/124326",
-   "image": "https://cdn.18tickets.net/ccb/uploads/film/playbill/124326/standard_f364dca4-462a-480e-9acb-69fa41858838.jpg",
-   "film": "https://arlecchino.popupcinema.18tickets.it/film/124326"
-  },
-  {
    "cinema": "modernissimo",
    "sala": null,
    "title": "A qualcuno piace caldo",
@@ -166,23 +140,10 @@
     "Best of Modernissimo"
    ],
    "ita": false,
-   "buy": "https://modernissimo.cinetecabologna.18tickets.it/film/6533",
+   "buy": null,
    "info": "https://cinetecadibologna.it/programmazione/proiezione/a-qualcuno-piace-caldo/?repeat=23807",
    "image": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2021/12/A-qualcuno-piace-caldo.jpg",
    "film": "https://cinetecadibologna.it/programmazione/proiezione/a-qualcuno-piace-caldo"
-  },
-  {
-   "cinema": "medica",
-   "sala": null,
-   "title": "Arco - Un’amicizia per salvare il futuro",
-   "director": "Ugo Bienvenu",
-   "start": "2026-12-26T11:35+01:00",
-   "vos": false,
-   "tags": [],
-   "buy": "https://medica.popupcinema.18tickets.it/film/61329/9c11720f-b393-4a34-92a2-7ebe3c5bc344#theater-init",
-   "info": "https://medica.popupcinema.18tickets.it/film/61329",
-   "image": "https://cdn.18tickets.net/ccb/uploads/film/playbill/61329/standard_5a8c6dd5-693d-46de-a263-0af75e00199e.jpg",
-   "film": "https://medica.popupcinema.18tickets.it/film/61329"
   },
   {
    "cinema": "arlecchino",
@@ -5122,28 +5083,6 @@
   }
  ],
  "films": {
-  "https://medica.popupcinema.18tickets.it/film/24918": {
-   "year": 2023,
-   "cast": "Mélinée Leclerc, Clotilde Hesme, Laetitia Dosch, Estéban, Patrick Pineau, Claudine Acs, Jean Marie Fonbonne, Milan Cerisier Trama Paulette si rende conto di aver punito ingiustamente sua figlia Linda. Per rimediare, promette di cucinarle un pollo con i peperoni, anche se non sa cucinare affatto. Ma dove trovare un pollo in un giorno di sciopero, quando tutti i negozi sono chiusi? Info 73 min",
-   "plot": "Paulette si rende conto di aver punito ingiustamente sua figlia Linda. Per rimediare, promette di cucinarle un pollo con i peperoni, anche se non sa cucinare affatto. Ma dove trovare un pollo in un giorno di sciopero, quando tutti i negozi sono chiusi?",
-   "genre": "Animazione, Commedia, Famiglia",
-   "duration": 73,
-   "trailer": "https://www.youtube.com/watch?v=xcQdO5371R4",
-   "poster": "https://cdn.18tickets.net/ccb/uploads/film/playbill/24918/standard_35778e47-ac8d-4025-be43-9a80f75f268e.jpg",
-   "fetched_at": "2026-12-24T13:23+01:00",
-   "wd_checked": true,
-   "country": "Italia, Francia"
-  },
-  "https://arlecchino.popupcinema.18tickets.it/film/124326": {
-   "year": 2026,
-   "cast": "Elizabeth Holmes Trama Trentaquattro giorni prima di entrare in carcere per scontare una condanna per frode, Elizabeth Holmes, fondatrice della startup Theranos, invita una troupe a documentare ogni suo movimento. Quello che comincia come un ritratto intimo si trasforma in un viaggio di tre anni, nel quale la relazione tra chi filma e chi viene filmato rende sempre più incerto il confine tra osservazione e messa in scena. Info 174 min",
-   "plot": "Trentaquattro giorni prima di entrare in carcere per scontare una condanna per frode, Elizabeth Holmes, fondatrice della startup Theranos, invita una troupe a documentare ogni suo movimento. Quello che comincia come un ritratto intimo si trasforma in un viaggio di tre anni, nel quale la relazione tra chi filma e chi viene filmato rende sempre più incerto il confine tra osservazione e messa in scena.",
-   "duration": 174,
-   "poster": "https://cdn.18tickets.net/ccb/uploads/film/playbill/124326/standard_f364dca4-462a-480e-9acb-69fa41858838.jpg",
-   "fetched_at": "2026-12-24T20:57+01:00",
-   "wd_checked": true,
-   "country": "Stati Uniti d'America"
-  },
   "https://cinetecadibologna.it/programmazione/proiezione/a-qualcuno-piace-caldo": {
    "country": "USA",
    "year": 1959,
@@ -5152,17 +5091,6 @@
    "trailer": "https://www.youtube.com/watch?v=e4Xl2CrewiE",
    "still": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2021/12/A-qualcuno-piace-caldo.jpg",
    "fetched_at": "2026-12-24T01:14+01:00"
-  },
-  "https://medica.popupcinema.18tickets.it/film/61329": {
-   "year": 2026,
-   "cast": "Margot Ringard Oldra, Oscar Tresanini, Nathanaël Perrot, Alma Jodorowsky, Swann Arlaud, Vincent Macaigne, Louis Garrel, Willi... Trama E se gli arcobaleni fossero in realtà... dei viaggiatori spaziotemporali? Arco ha dieci anni e viene da un lontanissimo futuro. Durante il suo primo viaggio nella sua tuta arcobaleno, perde il controllo e precipita nel suo passato, che è un futuro a noi prossimo. Iris, una ragazza della sua stessa età, lo vede cadere dal cielo. Farà tutto il possibile per aiutarlo a tornare a casa. Info 90 min",
-   "plot": "E se gli arcobaleni fossero in realtà... dei viaggiatori spaziotemporali? Arco ha dieci anni e viene da un lontanissimo futuro. Durante il suo primo viaggio nella sua tuta arcobaleno, perde il controllo e precipita nel suo passato, che è un futuro a noi prossimo. Iris, una ragazza della sua stessa età, lo vede cadere dal cielo. Farà tutto il possibile per aiutarlo a tornare a casa.",
-   "genre": "Animazione, Avventura, Fantascienza, Famiglia, Fantasy, Dramma",
-   "duration": 90,
-   "trailer": "https://www.youtube.com/watch?v=f_ezeM-FhFk",
-   "poster": "https://cdn.18tickets.net/ccb/uploads/film/playbill/61329/standard_5a8c6dd5-693d-46de-a263-0af75e00199e.jpg",
-   "fetched_at": "2026-12-24T20:57+01:00",
-   "wd_checked": true
   },
   "https://arlecchino.popupcinema.18tickets.it/film/142575": {
    "year": 2026,
@@ -5516,6 +5444,16 @@
    "still": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2023/11/casablanca_1-min-1200x630.jpg",
    "fetched_at": "2026-12-25T01:09+01:00"
   },
+  "https://arlecchino.popupcinema.18tickets.it/film/124326": {
+   "year": 2026,
+   "cast": "Elizabeth Holmes Trama Trentaquattro giorni prima di entrare in carcere per scontare una condanna per frode, Elizabeth Holmes, fondatrice della startup Theranos, invita una troupe a documentare ogni suo movimento. Quello che comincia come un ritratto intimo si trasforma in un viaggio di tre anni, nel quale la relazione tra chi filma e chi viene filmato rende sempre più incerto il confine tra osservazione e messa in scena. Info 174 min",
+   "plot": "Trentaquattro giorni prima di entrare in carcere per scontare una condanna per frode, Elizabeth Holmes, fondatrice della startup Theranos, invita una troupe a documentare ogni suo movimento. Quello che comincia come un ritratto intimo si trasforma in un viaggio di tre anni, nel quale la relazione tra chi filma e chi viene filmato rende sempre più incerto il confine tra osservazione e messa in scena.",
+   "duration": 174,
+   "poster": "https://cdn.18tickets.net/ccb/uploads/film/playbill/124326/standard_f364dca4-462a-480e-9acb-69fa41858838.jpg",
+   "fetched_at": "2026-12-24T20:57+01:00",
+   "wd_checked": true,
+   "country": "Stati Uniti d'America"
+  },
   "https://www.cinemateatrogalliera.it/calle-malaga": {
    "plot": "CALLE MALAGA di Maryam Touzani (Spagna | 2025) drammatico | durata 116 min. con Marta Etura, Carmen Maura, María Alfonsa Rosso, Miguel Garcés, Ahmed Boulane, Fouad Mnebhi, Sanae Regragui, Mohammed El Aouni, Ghali Errazqi, Tarik Gharbaoui, Youssef Imrani",
    "trailer": "https://www.youtube.com/watch?v=vtZOgip3yt8",
@@ -5596,6 +5534,29 @@
    "wd_checked": true,
    "country": "Stati Uniti d'America"
   },
+  "https://medica.popupcinema.18tickets.it/film/61329": {
+   "year": 2026,
+   "cast": "Margot Ringard Oldra, Oscar Tresanini, Nathanaël Perrot, Alma Jodorowsky, Swann Arlaud, Vincent Macaigne, Louis Garrel, Willi... Trama E se gli arcobaleni fossero in realtà... dei viaggiatori spaziotemporali? Arco ha dieci anni e viene da un lontanissimo futuro. Durante il suo primo viaggio nella sua tuta arcobaleno, perde il controllo e precipita nel suo passato, che è un futuro a noi prossimo. Iris, una ragazza della sua stessa età, lo vede cadere dal cielo. Farà tutto il possibile per aiutarlo a tornare a casa. Info 90 min",
+   "plot": "E se gli arcobaleni fossero in realtà... dei viaggiatori spaziotemporali? Arco ha dieci anni e viene da un lontanissimo futuro. Durante il suo primo viaggio nella sua tuta arcobaleno, perde il controllo e precipita nel suo passato, che è un futuro a noi prossimo. Iris, una ragazza della sua stessa età, lo vede cadere dal cielo. Farà tutto il possibile per aiutarlo a tornare a casa.",
+   "genre": "Animazione, Avventura, Fantascienza, Famiglia, Fantasy, Dramma",
+   "duration": 90,
+   "trailer": "https://www.youtube.com/watch?v=f_ezeM-FhFk",
+   "poster": "https://cdn.18tickets.net/ccb/uploads/film/playbill/61329/standard_5a8c6dd5-693d-46de-a263-0af75e00199e.jpg",
+   "fetched_at": "2026-12-24T20:57+01:00",
+   "wd_checked": true
+  },
+  "https://medica.popupcinema.18tickets.it/film/24918": {
+   "year": 2023,
+   "cast": "Mélinée Leclerc, Clotilde Hesme, Laetitia Dosch, Estéban, Patrick Pineau, Claudine Acs, Jean Marie Fonbonne, Milan Cerisier Trama Paulette si rende conto di aver punito ingiustamente sua figlia Linda. Per rimediare, promette di cucinarle un pollo con i peperoni, anche se non sa cucinare affatto. Ma dove trovare un pollo in un giorno di sciopero, quando tutti i negozi sono chiusi? Info 73 min",
+   "plot": "Paulette si rende conto di aver punito ingiustamente sua figlia Linda. Per rimediare, promette di cucinarle un pollo con i peperoni, anche se non sa cucinare affatto. Ma dove trovare un pollo in un giorno di sciopero, quando tutti i negozi sono chiusi?",
+   "genre": "Animazione, Commedia, Famiglia",
+   "duration": 73,
+   "trailer": "https://www.youtube.com/watch?v=xcQdO5371R4",
+   "poster": "https://cdn.18tickets.net/ccb/uploads/film/playbill/24918/standard_35778e47-ac8d-4025-be43-9a80f75f268e.jpg",
+   "fetched_at": "2026-12-24T13:23+01:00",
+   "wd_checked": true,
+   "country": "Italia, Francia"
+  },
   "https://cinetecadibologna.it/programmazione/proiezione/bellissima": {
    "country": "Italia",
    "year": 1951,
@@ -5640,7 +5601,7 @@
    "duration": 112,
    "plot": "Un film su Berlusconi che non si può fare e non si farà. Perché Berlusconi è irrappresentabile, multiforme, ubiquo, “parassita dell’immaginario” (Gianni Canova). O in fondo è solo la maschera d’una tragicommedia stantia, e la vita è altrove: in un addio dolce e straziato, nel traffico di Roma. Quando Moretti si fa Berlusconi, è la collisione di due narcisismi titanici: ne esce un personaggio cupo, scespiriano, di inverosimile altezza. Anche l’Italia è altrove. (pcris)",
    "still": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/11/il-caimano-orlando-1200x630.jpg",
-   "fetched_at": "2026-12-19T03:04+01:00"
+   "fetched_at": "2026-12-26T12:38+01:00"
   },
   "https://bristol.popupcinema.18tickets.it/film/142509": {
    "year": 2026,
@@ -5659,7 +5620,7 @@
    "year": 2013,
    "plot": "“Woody Allen ha preso a prestito la struttura di Un tram che si chiama desiderio di Tennessee Williams, nella forma d’una brillante variante contemporanea. Al posto di Blanche Du Bois, la decaduta bellezza del Sud che credeva nell’arte e si affidava alla gentilezza degli sconosciuti, Allen ci presenta Jasmine, una decaduta signora di Park Avenue che crede nel lusso e si affida alla gentilezza degli uomini ricchi. [...] Cate Blanchett offre la più complessa e ipnotica performance della sua carriera. Tra gli ultimi film di Allen questo è il più forte, il più pieno di echi” (David Denby).",
    "still": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2021/10/Blue-Jasmine-1-1024x576-1.jpg",
-   "fetched_at": "2026-12-19T03:04+01:00"
+   "fetched_at": "2026-12-26T12:38+01:00"
   },
   "https://medica.popupcinema.18tickets.it/film/16820": {
    "year": 2012,
