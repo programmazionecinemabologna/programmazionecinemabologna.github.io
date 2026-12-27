@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T00:37+01:00",
+ "generated_at": "2026-12-27T12:45+01:00",
  "sources": {
   "ccb": {
    "ok": true,
@@ -11,7 +11,7 @@
   },
   "popup": {
    "ok": true,
-   "count": 72
+   "count": 69
   },
   "galliera": {
    "ok": true,
@@ -130,45 +130,6 @@
  ],
  "shows": [
   {
-   "cinema": "jolly",
-   "sala": null,
-   "title": "Dune - Parte tre",
-   "director": "Denis Villeneuve",
-   "start": "2026-12-27T10:00+01:00",
-   "vos": true,
-   "tags": [],
-   "buy": "https://jolly.popupcinema.18tickets.it/film/138946/ff3b1abf-8304-4c68-a642-0041a836934c#theater-init",
-   "info": "https://jolly.popupcinema.18tickets.it/film/138946",
-   "image": "https://cdn.18tickets.net/ccb/uploads/film/playbill/138946/standard_1adec7c2-0121-4acf-accc-3db64f5201ad.jpg",
-   "film": "https://jolly.popupcinema.18tickets.it/film/138946"
-  },
-  {
-   "cinema": "medica",
-   "sala": null,
-   "title": "Avengers: Doomsday",
-   "director": "Joe Russo, Anthony Russo",
-   "start": "2026-12-27T10:00+01:00",
-   "vos": true,
-   "tags": [],
-   "buy": "https://medica.popupcinema.18tickets.it/film/117198/7d6b2b1f-c14d-43c0-a14c-5093dfd58776#theater-init",
-   "info": "https://medica.popupcinema.18tickets.it/film/117198",
-   "image": "https://cdn.18tickets.net/ccb/uploads/film/playbill/117198/standard_5329d09e-f352-4896-a4be-ff2d36a6ce71.jpg",
-   "film": "https://medica.popupcinema.18tickets.it/film/117198"
-  },
-  {
-   "cinema": "arlecchino",
-   "sala": null,
-   "title": "Original version: The invite - Il piacere e’ tutto nostro",
-   "director": "Olivia Wilde",
-   "start": "2026-12-27T10:30+01:00",
-   "vos": true,
-   "tags": [],
-   "buy": "https://arlecchino.popupcinema.18tickets.it/film/104592/debfb930-0f4e-4491-8e69-2872970ebba1#theater-init",
-   "info": "https://arlecchino.popupcinema.18tickets.it/film/104592",
-   "image": "https://cdn.18tickets.net/ccb/uploads/film/playbill/104592/standard_e9fbef15-6cdb-43ab-9744-ede93b5c0c37.jpg",
-   "film": "https://arlecchino.popupcinema.18tickets.it/film/104592"
-  },
-  {
    "cinema": "lumiere",
    "sala": "Sala Mastroianni",
    "title": "Dune – Parte tre",
@@ -180,7 +141,7 @@
     "Proiezione in pellicola"
    ],
    "ita": false,
-   "buy": "https://lumiere.cinetecabologna.18tickets.it/film/111851",
+   "buy": null,
    "info": "https://cinetecadibologna.it/programmazione/proiezione/dune-parte-tre/?repeat=24305",
    "image": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/11/Dune-Parte-Tre.jpg",
    "film": "https://cinetecadibologna.it/programmazione/proiezione/dune-parte-tre"
@@ -194,7 +155,7 @@
    "vos": true,
    "tags": [],
    "ita": false,
-   "buy": "https://modernissimo.cinetecabologna.18tickets.it/film/112285",
+   "buy": null,
    "info": "https://cinetecadibologna.it/programmazione/proiezione/notting-hill/?repeat=23813",
    "image": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2022/06/notting-hill.jpeg",
    "film": "https://cinetecadibologna.it/programmazione/proiezione/notting-hill"
@@ -210,7 +171,7 @@
     "Prima visione"
    ],
    "ita": true,
-   "buy": "https://lumiere.cinetecabologna.18tickets.it/film/111390",
+   "buy": null,
    "info": "https://cinetecadibologna.it/programmazione/proiezione/succedera-questa-notte/?repeat=24324",
    "image": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/11/SuccederA020notte20film.webp",
    "film": "https://cinetecadibologna.it/programmazione/proiezione/succedera-questa-notte"
@@ -4301,48 +4262,13 @@
   }
  ],
  "films": {
-  "https://jolly.popupcinema.18tickets.it/film/138946": {
-   "year": 2026,
-   "cast": "Timothée Chalamet, Zendaya, Jason Momoa, Florence Pugh, Rebecca Ferguson, Isaach De Bankolé, Charlotte Rampling, Anya Taylor ... Trama Paul Atreides è diventato Imperatore dell’universo. Ma il suo dominio è minacciato dai numerosi nemici e pur avendo previsto questo futuro, Paul lo considera il meno distruttivo possibile per l’umanità. Sposato con la principessa Irulan ma innamorato di Chani, Paul non riesce ad avere figli a causa di un complotto delle Bene Gesserit. Intanto queste, insieme alla Gilda Spaziale e ai Tleilaxu, tramano per eliminarlo. Info 140 min",
-   "plot": "Paul Atreides è diventato Imperatore dell’universo. Ma il suo dominio è minacciato dai numerosi nemici e pur avendo previsto questo futuro, Paul lo considera il meno distruttivo possibile per l’umanità. Sposato con la principessa Irulan ma innamorato di Chani, Paul non riesce ad avere figli a causa di un complotto delle Bene Gesserit. Intanto queste, insieme alla Gilda Spaziale e ai Tleilaxu, tramano per eliminarlo.",
-   "genre": "Avventura, Fantascienza",
-   "duration": 140,
-   "trailer": "https://www.youtube.com/watch?v=hqO8w77vMpE",
-   "poster": "https://cdn.18tickets.net/ccb/uploads/film/playbill/138946/standard_1adec7c2-0121-4acf-accc-3db64f5201ad.jpg",
-   "fetched_at": "2026-12-25T01:09+01:00",
-   "wd_checked": true,
-   "country": "Canada, Ungheria, Stati Uniti d'America"
-  },
-  "https://medica.popupcinema.18tickets.it/film/117198": {
-   "year": 2026,
-   "cast": "Robert Downey Jr., Chris Evans, Chris Hemsworth, Pedro Pascal, Paul Rudd, Anthony Mackie, Florence Pugh, Vanessa Kirby, Ebon ... Trama Gli universi si scontrano e la Saga del Multiverso inizia il suo capitolo finale. Gli amati eroi di tre universi distinti si troveranno su una rotta di collisione mortale e dovranno affrontare una minaccia esistenziale diversa da qualsiasi altra abbiano mai incontrato. Info 165 min",
-   "plot": "Gli universi si scontrano e la Saga del Multiverso inizia il suo capitolo finale. Gli amati eroi di tre universi distinti si troveranno su una rotta di collisione mortale e dovranno affrontare una minaccia esistenziale diversa da qualsiasi altra abbiano mai incontrato.",
-   "genre": "Avventura, Fantascienza, Azione",
-   "duration": 165,
-   "trailer": "https://www.youtube.com/watch?v=v5jz9Nmp7U0",
-   "poster": "https://cdn.18tickets.net/ccb/uploads/film/playbill/117198/standard_5329d09e-f352-4896-a4be-ff2d36a6ce71.jpg",
-   "fetched_at": "2026-12-21T13:54+01:00",
-   "wd_checked": true,
-   "country": "Stati Uniti d'America"
-  },
-  "https://arlecchino.popupcinema.18tickets.it/film/104592": {
-   "year": 2026,
-   "cast": "Seth Rogen, Olivia Wilde, Penélope Cruz, Edward Norton, Skip Howland, Mel Powell, Rachel Thurow, Mario Valdez Trama Il matrimonio di Joe e Angela è ormai logorato dalla routine, ma quando invitano a cena i loro enigmatici vicini di casa, una coppia affascinante e spregiudicata, la serata – e la loro relazione – prenderà una piega inaspettata. Info 107 min",
-   "plot": "Il matrimonio di Joe e Angela è ormai logorato dalla routine, ma quando invitano a cena i loro enigmatici vicini di casa, una coppia affascinante e spregiudicata, la serata – e la loro relazione – prenderà una piega inaspettata.",
-   "genre": "Commedia, Dramma, Romance",
-   "duration": 107,
-   "trailer": "https://www.youtube.com/watch?v=xVn866BbWAU",
-   "poster": "https://cdn.18tickets.net/ccb/uploads/film/playbill/104592/standard_e9fbef15-6cdb-43ab-9744-ede93b5c0c37.jpg",
-   "fetched_at": "2026-12-24T20:57+01:00",
-   "wd_checked": true
-  },
   "https://cinetecadibologna.it/programmazione/proiezione/dune-parte-tre": {
    "country": "USA, Canada",
    "year": 2026,
    "duration": 150,
    "plot": "Conclusione mozzafiato dell’epica trilogia costruita da Denis Villeneuve intorno all’universo creato da Frank Herbert. Tratto dal secondo volume della saga, Dune – Parte Tre è ambientato quasi due decenni dopo che Paul Atreides ha preso il controllo dell’Impero. Mentre terrificanti nuove minacce emergono e il tradimento si annida in ogni ombra, Paul dovrà confrontarsi con il vero prezzo del potere e con i suoi effetti sul destino delle persone che ama. “Come artista, sento di essere riuscito a fare qualcosa che non ero riuscito a realizzare nei primi due film. C’è tensione, c’è un forte percorso emotivo di cui sono davvero soddisfatto. Da regista, sono contento di aver costruito questa progressione” (Denis Villeneuve).",
    "still": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/11/Dune-Parte-Tre-1200x630.jpg",
-   "fetched_at": "2026-12-20T02:52+01:00"
+   "fetched_at": "2026-12-27T12:45+01:00"
   },
   "https://cinetecadibologna.it/programmazione/proiezione/notting-hill": {
    "country": "GB, USA",
@@ -4556,6 +4482,30 @@
    "trailer": "https://www.youtube.com/watch?v=djscxQOf8bo",
    "still": "https://www.cinemateatrogalliera.it/wp-content/uploads/2026/12/REEL-NATALE-OK-DATE-3.png",
    "fetched_at": "2026-12-21T13:54+01:00"
+  },
+  "https://jolly.popupcinema.18tickets.it/film/138946": {
+   "year": 2026,
+   "cast": "Timothée Chalamet, Zendaya, Jason Momoa, Florence Pugh, Rebecca Ferguson, Isaach De Bankolé, Charlotte Rampling, Anya Taylor ... Trama Paul Atreides è diventato Imperatore dell’universo. Ma il suo dominio è minacciato dai numerosi nemici e pur avendo previsto questo futuro, Paul lo considera il meno distruttivo possibile per l’umanità. Sposato con la principessa Irulan ma innamorato di Chani, Paul non riesce ad avere figli a causa di un complotto delle Bene Gesserit. Intanto queste, insieme alla Gilda Spaziale e ai Tleilaxu, tramano per eliminarlo. Info 140 min",
+   "plot": "Paul Atreides è diventato Imperatore dell’universo. Ma il suo dominio è minacciato dai numerosi nemici e pur avendo previsto questo futuro, Paul lo considera il meno distruttivo possibile per l’umanità. Sposato con la principessa Irulan ma innamorato di Chani, Paul non riesce ad avere figli a causa di un complotto delle Bene Gesserit. Intanto queste, insieme alla Gilda Spaziale e ai Tleilaxu, tramano per eliminarlo.",
+   "genre": "Avventura, Fantascienza",
+   "duration": 140,
+   "trailer": "https://www.youtube.com/watch?v=hqO8w77vMpE",
+   "poster": "https://cdn.18tickets.net/ccb/uploads/film/playbill/138946/standard_1adec7c2-0121-4acf-accc-3db64f5201ad.jpg",
+   "fetched_at": "2026-12-25T01:09+01:00",
+   "wd_checked": true,
+   "country": "Canada, Ungheria, Stati Uniti d'America"
+  },
+  "https://medica.popupcinema.18tickets.it/film/117198": {
+   "year": 2026,
+   "cast": "Robert Downey Jr., Chris Evans, Chris Hemsworth, Pedro Pascal, Paul Rudd, Anthony Mackie, Florence Pugh, Vanessa Kirby, Ebon ... Trama Gli universi si scontrano e la Saga del Multiverso inizia il suo capitolo finale. Gli amati eroi di tre universi distinti si troveranno su una rotta di collisione mortale e dovranno affrontare una minaccia esistenziale diversa da qualsiasi altra abbiano mai incontrato. Info 165 min",
+   "plot": "Gli universi si scontrano e la Saga del Multiverso inizia il suo capitolo finale. Gli amati eroi di tre universi distinti si troveranno su una rotta di collisione mortale e dovranno affrontare una minaccia esistenziale diversa da qualsiasi altra abbiano mai incontrato.",
+   "genre": "Avventura, Fantascienza, Azione",
+   "duration": 165,
+   "trailer": "https://www.youtube.com/watch?v=v5jz9Nmp7U0",
+   "poster": "https://cdn.18tickets.net/ccb/uploads/film/playbill/117198/standard_5329d09e-f352-4896-a4be-ff2d36a6ce71.jpg",
+   "fetched_at": "2026-12-21T13:54+01:00",
+   "wd_checked": true,
+   "country": "Stati Uniti d'America"
   },
   "https://cinetecadibologna.it/programmazione/proiezione/casablanca": {
    "country": "USA",
@@ -5073,7 +5023,7 @@
    "duration": 127,
    "plot": "Vent’anni dopo aver raccontato la storia di una fuga dalla provincia nei Vitelloni , Fellini ritorna in quel piccolo mondo, ricostruendo gli ambienti della sua adolescenza a Cinecittà e a Ostia. Un piccolo borgo sul mare di Romagna negli anni Trenta, sotto la cappa del fascismo rievocato nella sua brutalità e soprattutto nei suoi riti ridicoli. Protagonista è un’umanità sanguigna che l’autore caratterizza con ironia affettuosa e caustica. La vitalità delle figure che popolano il film cela una sotterranea, profonda malinconia. Oscar per il miglior film straniero. Precede, presentazione del volume fotografico Gente del Santerno. Ritratti in valle (Dario Cimonelli Editore/Fondazione Cassa di Risparmio di Imola 2026). Con l’autore Francesco Guidicini , saranno presenti Giuseppe Savini e Michele Smargiassi . In collaborazione con Coop. Sociale IL SORRISO. Comunità terapeutica Residenziale per il recupero di soggetti affetti da patologie di dipendenza da sostanze stupefacenti e alcol.",
    "still": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2020/01/amarcord-sito-gradisca-1200x630.jpg",
-   "fetched_at": "2026-12-20T02:52+01:00"
+   "fetched_at": "2026-12-27T12:45+01:00"
   },
   "https://cinetecadibologna.it/programmazione/proiezione/fargo": {
    "country": "Gran Bretagna, USA",
