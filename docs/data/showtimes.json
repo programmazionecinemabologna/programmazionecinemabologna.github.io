@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T00:46+01:00",
+ "generated_at": "2026-12-29T14:28+01:00",
  "sources": {
   "ccb": {
    "ok": true,
@@ -11,7 +11,7 @@
   },
   "popup": {
    "ok": true,
-   "count": 142
+   "count": 131
   },
   "galliera": {
    "ok": true,
@@ -130,32 +130,6 @@
  ],
  "shows": [
   {
-   "cinema": "medica",
-   "sala": null,
-   "title": "Ernest e celestine - L’avventura delle 7 note",
-   "director": "Jean Christophe Roger, Julien Chheng",
-   "start": "2026-12-29T10:00+01:00",
-   "vos": false,
-   "tags": [],
-   "buy": "https://medica.popupcinema.18tickets.it/film/16820/1e06babc-1867-48be-81c9-5b2ad7394d7b#theater-init",
-   "info": "https://medica.popupcinema.18tickets.it/film/16820",
-   "image": "https://cdn.18tickets.net/ccb/uploads/film/playbill/16820/standard_d42b147d-814f-452c-9ccb-06fbccc0e1d9.jpg",
-   "film": "https://medica.popupcinema.18tickets.it/film/16820"
-  },
-  {
-   "cinema": "arlecchino",
-   "sala": null,
-   "title": "La ballata del re delle api",
-   "director": "Andrew Patterson",
-   "start": "2026-12-29T10:30+01:00",
-   "vos": true,
-   "tags": [],
-   "buy": "https://arlecchino.popupcinema.18tickets.it/film/131125/86db675c-6c0f-4377-8222-998b6fd4f00d#theater-init",
-   "info": "https://arlecchino.popupcinema.18tickets.it/film/131125",
-   "image": "https://cdn.18tickets.net/ccb/uploads/film/playbill/131125/standard_dea9f996-ba96-4662-8c28-af80095a3ca0.jpg",
-   "film": "https://arlecchino.popupcinema.18tickets.it/film/131125"
-  },
-  {
    "cinema": "modernissimo",
    "sala": null,
    "title": "Quasi amici",
@@ -164,23 +138,10 @@
    "vos": true,
    "tags": [],
    "ita": false,
-   "buy": "https://modernissimo.cinetecabologna.18tickets.it/film/112288",
+   "buy": null,
    "info": "https://cinetecadibologna.it/programmazione/proiezione/quasi-amici/?repeat=23819",
    "image": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/11/PREF_e02281e750a40dfb99a7bb3f16936f2dc7f73f96c98e666bbf1d9284a3d922b1.jpg",
    "film": "https://cinetecadibologna.it/programmazione/proiezione/quasi-amici"
-  },
-  {
-   "cinema": "medica",
-   "sala": null,
-   "title": "La quercia e i suoi abitanti (La chene)",
-   "director": "Michel Seydoux, Laurent Charbonnier",
-   "start": "2026-12-29T11:30+01:00",
-   "vos": false,
-   "tags": [],
-   "buy": "https://medica.popupcinema.18tickets.it/film/22106/57ae90e5-d001-4815-8518-5ffebe381ac8#theater-init",
-   "info": "https://medica.popupcinema.18tickets.it/film/22106",
-   "image": "https://cdn.18tickets.net/ccb/uploads/film/playbill/22106/standard_85546585-9b07-4a23-9a69-1b6f09da26cd.jpg",
-   "film": "https://medica.popupcinema.18tickets.it/film/22106"
   },
   {
    "cinema": "arlecchino",
@@ -1811,32 +1772,6 @@
    "film": "https://cinetecadibologna.it/programmazione/proiezione/succedera-questa-notte"
   },
   {
-   "cinema": "medica",
-   "sala": null,
-   "title": "Le occasioni dell’amore (Hors saison)",
-   "director": "Stéphane Brizé",
-   "start": "2026-12-31T10:00+01:00",
-   "vos": false,
-   "tags": [],
-   "buy": "https://medica.popupcinema.18tickets.it/film/27028/20fc95e9-5262-4e15-944b-ce8fe1df4023#theater-init",
-   "info": "https://medica.popupcinema.18tickets.it/film/27028",
-   "image": "https://cdn.18tickets.net/ccb/uploads/film/playbill/27028/standard_25fab2c7-4193-4875-8590-d41166fc000d.jpg",
-   "film": "https://medica.popupcinema.18tickets.it/film/27028"
-  },
-  {
-   "cinema": "medica",
-   "sala": null,
-   "title": "Rider",
-   "director": "Davide Pavanello, Roan Johnson",
-   "start": "2026-12-31T12:15+01:00",
-   "vos": false,
-   "tags": [],
-   "buy": "https://medica.popupcinema.18tickets.it/film/117331/2428773b-29ed-4dec-9152-37abb906a380#theater-init",
-   "info": "https://medica.popupcinema.18tickets.it/film/117331",
-   "image": "https://cdn.18tickets.net/ccb/uploads/film/playbill/117331/standard_36f15a3a-e139-4eb9-994a-97df26309403.jpg",
-   "film": "https://medica.popupcinema.18tickets.it/film/117331"
-  },
-  {
    "cinema": "bristol",
    "sala": null,
    "title": "Angry birds 3 - Terremoto in famiglia.",
@@ -2580,32 +2515,6 @@
    "film": "https://cinetecadibologna.it/programmazione/proiezione/rocky-sono-io"
   },
   {
-   "cinema": "arlecchino",
-   "sala": null,
-   "title": "Everything everywhere all at once",
-   "director": "Daniel Scheinert, Daniel Kwan",
-   "start": "2026-12-31T23:59+01:00",
-   "vos": true,
-   "tags": [],
-   "buy": "https://arlecchino.popupcinema.18tickets.it/film/15737/dacb77a4-9c2d-4cf0-9a67-4d5eb1698aa7#theater-init",
-   "info": "https://arlecchino.popupcinema.18tickets.it/film/15737",
-   "image": "https://cdn.18tickets.net/ccb/uploads/film/playbill/15737/standard_f09c4f78-ff02-4608-be55-71ba735646c3.jpg",
-   "film": "https://arlecchino.popupcinema.18tickets.it/film/15737"
-  },
-  {
-   "cinema": "arlecchino",
-   "sala": null,
-   "title": "Dune - Parte tre",
-   "director": "Denis Villeneuve",
-   "start": "2027-01-01T10:30+01:00",
-   "vos": true,
-   "tags": [],
-   "buy": "https://arlecchino.popupcinema.18tickets.it/film/138946/ab4f9b8d-532b-46d6-8c91-b1e5cf55ab9d#theater-init",
-   "info": "https://arlecchino.popupcinema.18tickets.it/film/138946",
-   "image": "https://cdn.18tickets.net/ccb/uploads/film/playbill/138946/standard_1adec7c2-0121-4acf-accc-3db64f5201ad.jpg",
-   "film": "https://arlecchino.popupcinema.18tickets.it/film/138946"
-  },
-  {
    "cinema": "jolly",
    "sala": null,
    "title": "The debut - La grande occasione",
@@ -2619,19 +2528,6 @@
    "info": "https://jolly.popupcinema.18tickets.it/film/144259",
    "image": "https://cdn.18tickets.net/ccb/uploads/film/playbill/144259/standard_e5f6d0e4-2cd2-4406-ba97-c6a14e5bcb4f.jpg",
    "film": "https://jolly.popupcinema.18tickets.it/film/144259"
-  },
-  {
-   "cinema": "medica",
-   "sala": null,
-   "title": "Jumanji: Open world",
-   "director": "Jake Kasdan",
-   "start": "2027-01-01T10:30+01:00",
-   "vos": false,
-   "tags": [],
-   "buy": "https://medica.popupcinema.18tickets.it/film/142543/c0f634ab-6615-43ae-875c-848918efe314#theater-init",
-   "info": "https://medica.popupcinema.18tickets.it/film/142543",
-   "image": "https://cdn.18tickets.net/ccb/uploads/film/playbill/142543/standard_cc5b7da8-104e-46a6-bea6-03ee9d230944.jpg",
-   "film": "https://medica.popupcinema.18tickets.it/film/142543"
   },
   {
    "cinema": "medica",
@@ -3506,19 +3402,6 @@
    "film": "https://cinetecadibologna.it/programmazione/proiezione/werwulf"
   },
   {
-   "cinema": "arlecchino",
-   "sala": null,
-   "title": "Dune - Parte tre",
-   "director": "Denis Villeneuve",
-   "start": "2027-01-02T10:30+01:00",
-   "vos": true,
-   "tags": [],
-   "buy": "https://arlecchino.popupcinema.18tickets.it/film/138946/11b08a7f-1f9b-4cc6-b75a-2e852044aa5d#theater-init",
-   "info": "https://arlecchino.popupcinema.18tickets.it/film/138946",
-   "image": "https://cdn.18tickets.net/ccb/uploads/film/playbill/138946/standard_1adec7c2-0121-4acf-accc-3db64f5201ad.jpg",
-   "film": "https://arlecchino.popupcinema.18tickets.it/film/138946"
-  },
-  {
    "cinema": "jolly",
    "sala": null,
    "title": "The debut - La grande occasione",
@@ -3532,19 +3415,6 @@
    "info": "https://jolly.popupcinema.18tickets.it/film/142542",
    "image": "https://cdn.18tickets.net/ccb/uploads/film/playbill/142542/standard_8d639f72-74d7-4a83-a900-2c5b2eba1afc.jpg",
    "film": "https://jolly.popupcinema.18tickets.it/film/142542"
-  },
-  {
-   "cinema": "medica",
-   "sala": null,
-   "title": "Rocky sono io",
-   "director": "Peter Farrelly",
-   "start": "2027-01-02T10:30+01:00",
-   "vos": true,
-   "tags": [],
-   "buy": "https://medica.popupcinema.18tickets.it/film/144490/762fcf65-0f53-45c3-a343-16b54bc0269a#theater-init",
-   "info": "https://medica.popupcinema.18tickets.it/film/144490",
-   "image": "https://cdn.18tickets.net/ccb/uploads/film/playbill/144490/standard_492c0c1b-a93b-4e76-a3d2-a79fe2fb9623.jpg",
-   "film": "https://medica.popupcinema.18tickets.it/film/144490"
   },
   {
    "cinema": "modernissimo",
@@ -4452,19 +4322,6 @@
    "info": "https://cinetecadibologna.it/programmazione/proiezione/la-dolce-vita/?repeat=24181",
    "image": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2023/05/dolce_vita.jpg",
    "film": "https://cinetecadibologna.it/programmazione/proiezione/la-dolce-vita"
-  },
-  {
-   "cinema": "arlecchino",
-   "sala": null,
-   "title": "Dune - Parte tre",
-   "director": "Denis Villeneuve",
-   "start": "2027-01-03T10:30+01:00",
-   "vos": true,
-   "tags": [],
-   "buy": "https://arlecchino.popupcinema.18tickets.it/film/138946/52eb4a01-59e7-4449-b2cc-9d18dc399b1c#theater-init",
-   "info": "https://arlecchino.popupcinema.18tickets.it/film/138946",
-   "image": "https://cdn.18tickets.net/ccb/uploads/film/playbill/138946/standard_1adec7c2-0121-4acf-accc-3db64f5201ad.jpg",
-   "film": "https://arlecchino.popupcinema.18tickets.it/film/138946"
   },
   {
    "cinema": "jolly",
@@ -5620,15 +5477,15 @@
   {
    "cinema": "medica",
    "sala": null,
-   "title": "Jumanji: Open world",
-   "director": "Jake Kasdan",
+   "title": "Rocky sono io",
+   "director": "Peter Farrelly",
    "start": "2027-01-04T16:50+01:00",
    "vos": false,
    "tags": [],
-   "buy": "https://medica.popupcinema.18tickets.it/film/142543/0cca639e-24ae-423c-b292-1b366de14a59#theater-init",
-   "info": "https://medica.popupcinema.18tickets.it/film/142543",
-   "image": "https://cdn.18tickets.net/ccb/uploads/film/playbill/142543/standard_cc5b7da8-104e-46a6-bea6-03ee9d230944.jpg",
-   "film": "https://medica.popupcinema.18tickets.it/film/142543"
+   "buy": "https://medica.popupcinema.18tickets.it/film/144489/2b882a28-d773-46d2-865f-2d2211c3bf49#theater-init",
+   "info": "https://medica.popupcinema.18tickets.it/film/144489",
+   "image": "https://cdn.18tickets.net/ccb/uploads/film/playbill/144489/standard_945f4756-a97e-4ff5-a042-bcc022176402.jpg",
+   "film": "https://medica.popupcinema.18tickets.it/film/144489"
   },
   {
    "cinema": "bristol",
@@ -5901,15 +5758,15 @@
   {
    "cinema": "medica",
    "sala": null,
-   "title": "Rocky sono io",
-   "director": "Peter Farrelly",
-   "start": "2027-01-04T19:15+01:00",
-   "vos": true,
+   "title": "Jumanji: Open world",
+   "director": "Jake Kasdan",
+   "start": "2027-01-04T19:20+01:00",
+   "vos": false,
    "tags": [],
-   "buy": "https://medica.popupcinema.18tickets.it/film/144490/60ebc9da-5102-4fb1-80f9-6e1d7b66b7f3#theater-init",
-   "info": "https://medica.popupcinema.18tickets.it/film/144490",
-   "image": "https://cdn.18tickets.net/ccb/uploads/film/playbill/144490/standard_492c0c1b-a93b-4e76-a3d2-a79fe2fb9623.jpg",
-   "film": "https://medica.popupcinema.18tickets.it/film/144490"
+   "buy": "https://medica.popupcinema.18tickets.it/film/142543/86859ccd-d196-485b-bfc0-a746ffeb473e#theater-init",
+   "info": "https://medica.popupcinema.18tickets.it/film/142543",
+   "image": "https://cdn.18tickets.net/ccb/uploads/film/playbill/142543/standard_cc5b7da8-104e-46a6-bea6-03ee9d230944.jpg",
+   "film": "https://medica.popupcinema.18tickets.it/film/142543"
   },
   {
    "cinema": "rialto",
@@ -6183,12 +6040,12 @@
    "title": "Rocky sono io",
    "director": "Peter Farrelly",
    "start": "2027-01-04T21:45+01:00",
-   "vos": false,
+   "vos": true,
    "tags": [],
-   "buy": "https://medica.popupcinema.18tickets.it/film/144489/95ecff95-f3fd-401e-a05c-72f6a9cbe9fa#theater-init",
-   "info": "https://medica.popupcinema.18tickets.it/film/144489",
-   "image": "https://cdn.18tickets.net/ccb/uploads/film/playbill/144489/standard_945f4756-a97e-4ff5-a042-bcc022176402.jpg",
-   "film": "https://medica.popupcinema.18tickets.it/film/144489"
+   "buy": "https://medica.popupcinema.18tickets.it/film/144490/2fe1bb35-1d2d-4a49-abf2-4022cc246cc7#theater-init",
+   "info": "https://medica.popupcinema.18tickets.it/film/144490",
+   "image": "https://cdn.18tickets.net/ccb/uploads/film/playbill/144490/standard_492c0c1b-a93b-4e76-a3d2-a79fe2fb9623.jpg",
+   "film": "https://medica.popupcinema.18tickets.it/film/144490"
   },
   {
    "cinema": "modernissimo",
@@ -6374,15 +6231,15 @@
   {
    "cinema": "medica",
    "sala": null,
-   "title": "Jumanji: Open world",
-   "director": "Jake Kasdan",
+   "title": "Rocky sono io",
+   "director": "Peter Farrelly",
    "start": "2027-01-05T16:50+01:00",
-   "vos": false,
+   "vos": true,
    "tags": [],
-   "buy": "https://medica.popupcinema.18tickets.it/film/142543/7a421477-5e8c-460f-a63f-c2a8074bf546#theater-init",
-   "info": "https://medica.popupcinema.18tickets.it/film/142543",
-   "image": "https://cdn.18tickets.net/ccb/uploads/film/playbill/142543/standard_cc5b7da8-104e-46a6-bea6-03ee9d230944.jpg",
-   "film": "https://medica.popupcinema.18tickets.it/film/142543"
+   "buy": "https://medica.popupcinema.18tickets.it/film/144490/87c46bb4-070e-4f1e-b23e-88703a56fcb4#theater-init",
+   "info": "https://medica.popupcinema.18tickets.it/film/144490",
+   "image": "https://cdn.18tickets.net/ccb/uploads/film/playbill/144490/standard_492c0c1b-a93b-4e76-a3d2-a79fe2fb9623.jpg",
+   "film": "https://medica.popupcinema.18tickets.it/film/144490"
   },
   {
    "cinema": "bristol",
@@ -6551,15 +6408,15 @@
   {
    "cinema": "medica",
    "sala": null,
-   "title": "Rocky sono io",
-   "director": "Peter Farrelly",
-   "start": "2027-01-05T19:15+01:00",
+   "title": "Jumanji: Open world",
+   "director": "Jake Kasdan",
+   "start": "2027-01-05T19:20+01:00",
    "vos": false,
    "tags": [],
-   "buy": "https://medica.popupcinema.18tickets.it/film/144489/489701ec-e15a-4f82-b342-1676c394c258#theater-init",
-   "info": "https://medica.popupcinema.18tickets.it/film/144489",
-   "image": "https://cdn.18tickets.net/ccb/uploads/film/playbill/144489/standard_945f4756-a97e-4ff5-a042-bcc022176402.jpg",
-   "film": "https://medica.popupcinema.18tickets.it/film/144489"
+   "buy": "https://medica.popupcinema.18tickets.it/film/142543/c0eec434-28e7-424f-b418-fec415b659a7#theater-init",
+   "info": "https://medica.popupcinema.18tickets.it/film/142543",
+   "image": "https://cdn.18tickets.net/ccb/uploads/film/playbill/142543/standard_cc5b7da8-104e-46a6-bea6-03ee9d230944.jpg",
+   "film": "https://medica.popupcinema.18tickets.it/film/142543"
   },
   {
    "cinema": "lumiere",
@@ -6703,12 +6560,12 @@
    "title": "Rocky sono io",
    "director": "Peter Farrelly",
    "start": "2027-01-05T21:45+01:00",
-   "vos": true,
+   "vos": false,
    "tags": [],
-   "buy": "https://medica.popupcinema.18tickets.it/film/144490/92eba953-8ed8-428b-834b-f604e94195c2#theater-init",
-   "info": "https://medica.popupcinema.18tickets.it/film/144490",
-   "image": "https://cdn.18tickets.net/ccb/uploads/film/playbill/144490/standard_492c0c1b-a93b-4e76-a3d2-a79fe2fb9623.jpg",
-   "film": "https://medica.popupcinema.18tickets.it/film/144490"
+   "buy": "https://medica.popupcinema.18tickets.it/film/144489/ee704949-0b5e-4676-9e95-40e827d7d259#theater-init",
+   "info": "https://medica.popupcinema.18tickets.it/film/144489",
+   "image": "https://cdn.18tickets.net/ccb/uploads/film/playbill/144489/standard_945f4756-a97e-4ff5-a042-bcc022176402.jpg",
+   "film": "https://medica.popupcinema.18tickets.it/film/144489"
   },
   {
    "cinema": "modernissimo",
@@ -7377,29 +7234,6 @@
   }
  ],
  "films": {
-  "https://medica.popupcinema.18tickets.it/film/16820": {
-   "year": 2012,
-   "cast": "Lambert Wilson, Pauline Brunner, Michel Lerousseau, Céline Ronté, Lévanah Solomon, Jean Marc Pannetier, Christophe Lemoine, G... Trama Dopo la candidatura agli Oscar® Ernest e Celestine sono tornati per una nuova entusiasmante avventura: la loro amicizia unica e il loro amore per la musica li porteranno a scoprire mondi fantastici, in una storia poetica e commovente che affascinerà grandi e piccini. Per riparare il loro violino rotto, Ernest e Celestine iniziano un viaggio verso il lontano paese natale dell'orso, una terra magica dove da sempre si esibiscono i migliori musicisti del mondo e incredibili melodie riempiono l'aria di gioia. Al loro arrivo, i nostri eroi scoprono però una realtà completamente diversa: tutte le forme di musica sono state bandite! Ernest e Celestine non riescono proprio ad immaginare una vita senza musica. Insieme ai loro amici e a un misterioso fuorilegge mascherato, faranno di tutto per riportare la felicità nella Terra degli Orsi. Info 75 min",
-   "plot": "Dopo la candidatura agli Oscar® Ernest e Celestine sono tornati per una nuova entusiasmante avventura: la loro amicizia unica e il loro amore per la musica li porteranno a scoprire mondi fantastici, in una storia poetica e commovente che affascinerà grandi e piccini. Per riparare il loro violino rotto, Ernest e Celestine iniziano un viaggio verso il lontano paese natale dell'orso, una terra magica dove da sempre si esibiscono i migliori musicisti del mondo e incredibili melodie riempiono l'aria di gioia. Al loro arrivo, i nostri eroi scoprono però una realtà completamente diversa: tutte le forme di musica sono state bandite! Ernest e Celestine non riescono proprio ad immaginare una vita senza musica. Insieme ai loro amici e a un misterioso fuorilegge mascherato, faranno di tutto per riportare la felicità nella Terra degli Orsi.",
-   "genre": "Animazione, Famiglia",
-   "duration": 75,
-   "trailer": "https://www.youtube.com/watch?v=KUUDd4Oqj4w",
-   "poster": "https://cdn.18tickets.net/ccb/uploads/film/playbill/16820/standard_d42b147d-814f-452c-9ccb-06fbccc0e1d9.jpg",
-   "fetched_at": "2026-12-24T20:57+01:00",
-   "wd_checked": true
-  },
-  "https://arlecchino.popupcinema.18tickets.it/film/131125": {
-   "year": 2025,
-   "cast": "Matthew Mc Conaughey, Kurt Russell, Angelina Looking Glass, Cole Sprouse, Scott Shepherd, Rob Morgan, Tony Revolori, Jake Hor... Trama Nel cuore delle zone più remote dell'Oklahoma rurale, il carismatico e talentuoso musicista Amziah King guida una strampalata band di bluegrass e gestisce la principale azienda produttrice di miele della zona. Quando la figlia adottiva, con cui non ha più rapporti da tempo, fa ritorno inaspettatamente, Amziah coglie al volo l'occasione per riallacciare i rapporti e creare un'attività di famiglia. Ma il mercato del miele è spietato e i rivali di Amziah minacciano di distruggere tutto ciò che ha costruito. Info 130 min",
-   "plot": "Nel cuore delle zone più remote dell'Oklahoma rurale, il carismatico e talentuoso musicista Amziah King guida una strampalata band di bluegrass e gestisce la principale azienda produttrice di miele della zona. Quando la figlia adottiva, con cui non ha più rapporti da tempo, fa ritorno inaspettatamente, Amziah coglie al volo l'occasione per riallacciare i rapporti e creare un'attività di famiglia. Ma il mercato del miele è spietato e i rivali di Amziah minacciano di distruggere tutto ciò che ha costruito.",
-   "genre": "Thriller, Dramma, Crime",
-   "duration": 130,
-   "trailer": "https://www.youtube.com/watch?v=X3iIJzlJpF0",
-   "poster": "https://cdn.18tickets.net/ccb/uploads/film/playbill/131125/standard_dea9f996-ba96-4662-8c28-af80095a3ca0.jpg",
-   "fetched_at": "2026-12-22T13:38+01:00",
-   "wd_checked": true,
-   "country": "Stati Uniti d'America, Regno Unito"
-  },
   "https://cinetecadibologna.it/programmazione/proiezione/quasi-amici": {
    "country": "Francia",
    "year": 2011,
@@ -7407,15 +7241,6 @@
    "plot": "Un fine aristocratico (è François Cluzet, magnifico), paraplegico dopo un incidente, assume uno sfrontato e prestante avanzo di galera (è Omar Sy, da allora divo del cinema francese) per assisterlo nelle necessità della vita quotidiana. La disabilità e le frustrazioni dell’uno, la pelle nera e i modi elementari dell’altro sono oggetto di scambi insolenti e offensivi, ma sotto batte il cuore d’una favola morale alla Frank Capra, con tanto d’angelo giunto a portare salvezza. Un bel film, comico e commovente, che la critica americana bollò con raccapriccio di ‘evidente razzismo’. (pcris)",
    "still": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/11/PREF_e02281e750a40dfb99a7bb3f16936f2dc7f73f96c98e666bbf1d9284a3d922b1-1200x630.jpg",
    "fetched_at": "2026-12-27T00:38+01:00"
-  },
-  "https://medica.popupcinema.18tickets.it/film/22106": {
-   "plot": "C’era una volta e c’è tuttora… una grande quercia, vecchia ben 210 anni, diventata pilastro e punto di riferimento per un intero microuniverso di piccoli abitanti. Qui, lo scoiattolo raccoglie le sue provviste, le formiche edificano i loro regni e il topo selvatico trova riparo dal famelico rapace. Loro e molti altri sono i teneri protagonisti di una vibrante avventura per tutta la famiglia, una emozionante ode alla vita in cui la natura racconta se stessa: la propria bellezza, le proprie sfide e le splendide giornate di sole che sempre seguono i più violenti acquazzoni.",
-   "genre": "Documentario",
-   "duration": 80,
-   "poster": "https://cdn.18tickets.net/ccb/uploads/film/playbill/22106/standard_85546585-9b07-4a23-9a69-1b6f09da26cd.jpg",
-   "fetched_at": "2026-12-24T20:57+01:00",
-   "wd_checked": true,
-   "country": "Francia"
   },
   "https://arlecchino.popupcinema.18tickets.it/film/142543": {
    "year": 2026,
@@ -7425,7 +7250,7 @@
    "duration": 121,
    "trailer": "https://www.youtube.com/watch?v=j1q8fiYrJ9c",
    "poster": "https://cdn.18tickets.net/ccb/uploads/film/playbill/142543/standard_cc5b7da8-104e-46a6-bea6-03ee9d230944.jpg",
-   "fetched_at": "2026-12-22T13:38+01:00",
+   "fetched_at": "2026-12-29T14:28+01:00",
    "wd_checked": true,
    "country": "Stati Uniti d'America"
   },
@@ -7437,7 +7262,7 @@
    "duration": 93,
    "trailer": "https://www.youtube.com/watch?v=3yTZi6aXTDo",
    "poster": "https://cdn.18tickets.net/ccb/uploads/film/playbill/133665/standard_5c98baee-0d7a-4ea3-9025-6071aa0e71de.jpg",
-   "fetched_at": "2026-12-22T13:38+01:00",
+   "fetched_at": "2026-12-29T14:28+01:00",
    "wd_checked": true,
    "country": "Stati Uniti d'America"
   },
@@ -7484,7 +7309,7 @@
    "plot": "Novembre 1972. Al tribunale di Bobigny, un processo fuori dal comune scuote l’intera Francia. Marie-Claire Chevalier, 16 anni, è accusata di aver abortito illegalmente. Al banco dei testimoni, sua madre e tutte le donne che l’hanno aiutata. La loro avvocatessa, Gisèle Halimi, fa una scommessa folle, assurda: chiede loro di non dichiararsi colpevoli. Gisèle farà ciò che non è mai stato fatto prima, accuserà e attaccherà la legge, a rischio di perdere tutto.",
    "trailer": "https://www.youtube.com/watch?v=vAuHygZ9laE",
    "still": "https://www.circuitocinemabologna.it/wp-content/uploads/GISELE_AU_NOM_DE_TOUTES_cMarie-Camille-Orlando-e1795685920446.jpeg",
-   "fetched_at": "2026-12-22T13:38+01:00",
+   "fetched_at": "2026-12-29T14:28+01:00",
    "poster": "https://www.circuitocinemabologna.it/wp-content/uploads/GISELE_AU_NOM_DE_TOUTES_cMarie-Camille-Orlando-e1795685920446.jpeg"
   },
   "https://www.circuitocinemabologna.it/film/un-talento-per-il-crimine-a-talent-for-murder": {
@@ -7495,7 +7320,7 @@
    "plot": "Un misterioso giovane collaboratore di una casa editrice newyorkese viene mandato in Svizzera per convincere la celebre scrittrice Patricia Highsmith a scrivere un ultimo capitolo della saga di Mr. Ripley.",
    "trailer": "https://www.youtube.com/watch?v=6ESrTTwDrHM",
    "still": "https://www.circuitocinemabologna.it/wp-content/uploads/10202026_1_173156.webp",
-   "fetched_at": "2026-12-22T13:38+01:00",
+   "fetched_at": "2026-12-29T14:28+01:00",
    "poster": "https://www.circuitocinemabologna.it/wp-content/uploads/10202026_1_173156.webp"
   },
   "https://www.circuitocinemabologna.it/film/dune-parte-tre": {
@@ -7506,7 +7331,7 @@
    "plot": "Quasi due decenni dopo che ha preso il controllo dell’Impero, Paul Atreides ora un Imperatore spietato che deve affrontare le conseguenze del suo regno mentre vecchi alleati fanno ritorno, terrificanti nuove minacce emergono e il tradimento si annida in ogni ombra. Tormentato dalle visioni del crollo dell’Impero e dalla ricomparsa del suo amore perduto da tempo, Paul viene trascinato in una vasta cospirazione, al cui centro si trova Chani e il mistero che la circonda. Mentre la ribellione prende forma e i nemici si avvicinano, Paul dovrà confrontarsi con il vero prezzo del potere e con il destino delle persone che ama di più.",
    "trailer": "https://www.youtube.com/watch?v=hqO8w77vMpE",
    "still": "https://www.circuitocinemabologna.it/wp-content/uploads/6b0e13cc027439000dbc6b42High_Res_JPEG-e1796987112968.jpeg",
-   "fetched_at": "2026-12-22T13:38+01:00",
+   "fetched_at": "2026-12-29T14:28+01:00",
    "poster": "https://www.circuitocinemabologna.it/wp-content/uploads/6b0e13cc027439000dbc6b42High_Res_JPEG-e1796987112968.jpeg"
   },
   "https://www.circuitocinemabologna.it/film/succedera-questa-notte-2": {
@@ -7555,7 +7380,7 @@
    "plot": "Adriana Parigi è una diva del cinema, celebrata e amata non solo nel pubblico ma anche nel privato. Ha un gruppo di amici con cui ha un rapporto profondo, un matrimonio che nel tempo si è trasformato e un amore nascosto, sfuggente ma passionale, che non ha mai vissuto davvero. Mentre la sua carriera è all’apice e la sua vita emotiva è sempre più intensa, Adriana inizia lentamente a sgretolarsi. Il tempo e la verità si confondono, costringendo sia lei che le persone che le sono accanto a fare i conti con sé stesse. “Nella gioia e nel dolore” è una promessa ma anche una rivoluzione, una corsa contro il tempo, per fermarlo e rendere eterno anche un solo attimo. Perché la vita può stravolgere tutto, ma non può cancellare quello che conta veramente: le persone, i legami, l’amore.",
    "trailer": "https://www.youtube.com/watch?v=McvUAvR4bbg",
    "still": "https://www.circuitocinemabologna.it/wp-content/uploads/NELLA-GIOIA-E-NEL-DOLORE_D3_ph-Stefania-Casellato_95A3862-p2-2-2.jpg",
-   "fetched_at": "2026-12-22T13:38+01:00",
+   "fetched_at": "2026-12-29T14:28+01:00",
    "poster": "https://www.circuitocinemabologna.it/wp-content/uploads/NELLA-GIOIA-E-NEL-DOLORE_D3_ph-Stefania-Casellato_95A3862-p2-2-2.jpg"
   },
   "https://cinetecadibologna.it/programmazione/proiezione/fjord": {
@@ -7576,7 +7401,7 @@
    "plot": "Tratto dalla vita straordinaria del noto attivista per la sindrome di Tourette John Davidson, il suo percorso da adolescente incompreso, nella Gran Bretagna degli anni Ottanta fino a diventare oggi, un importante portavoce per la conoscenza e l’accettazione della sindrome di Tourette. Diagnosticato all’età di 15 anni, John affronta, contro ogni previsione, un’adolescenza difficile e il passaggio all’età adulta, trovando in sé stesso e nella gentilezza degli altri, l’ispirazione che lo porterà a scoprire il suo vero scopo nella vita.",
    "trailer": "https://www.youtube.com/watch?v=-6FO0xApovs",
    "still": "https://www.circuitocinemabologna.it/wp-content/uploads/IS_1078-e1796313221914.jpg",
-   "fetched_at": "2026-12-22T13:38+01:00",
+   "fetched_at": "2026-12-29T14:28+01:00",
    "poster": "https://www.circuitocinemabologna.it/wp-content/uploads/IS_1078-e1796313221914.jpg"
   },
   "https://bristol.popupcinema.18tickets.it/film/142476": {
@@ -7587,7 +7412,7 @@
    "duration": 96,
    "trailer": "https://www.youtube.com/watch?v=bRp3Zu8dhA4",
    "poster": "https://cdn.18tickets.net/ccb/uploads/film/playbill/142476/standard_3947b59c-32b6-438d-a29f-7d2f15138029.jpg",
-   "fetched_at": "2026-12-22T13:38+01:00",
+   "fetched_at": "2026-12-29T14:28+01:00",
    "wd_checked": true,
    "country": "Italia"
   },
@@ -7639,7 +7464,7 @@
    "plot": "Dopo il passaggio a Venezia 2026, arriva in sala il nuovo film del leone di Monteverde, protagonisti Louis Garrel e Jasmine Trinca. “Come spesso è capitato, un altro Moretti che non ci si aspettava. Un film d’amore caldo, travolgente, come di rado se ne sono visti in Italia. Le vicende parallele di un uomo e una donna lungo i decenni, il loro incrociarsi, sfiorarsi, l’impossibilità e il persistere dei legami. E su tutto lo scorrere del tempo, malinconico e struggente, i padri e i figli. Il film, di libertà e scioltezza assoluta, è tratto da alcuni racconti di Eshkol Nevo, ma ricorda la leggerezza fulminea dei Sillabari di Parise. [...] Il sentimento pervade ogni inquadratura e il sottotono si apre a momenti lirici, visionari” (Emiliano Morreale).",
    "trailer": "https://www.youtube.com/watch?v=f4z6pq2tCjM",
    "still": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/11/SuccederA020notte20film-1200x630.webp",
-   "fetched_at": "2026-12-22T13:38+01:00"
+   "fetched_at": "2026-12-29T14:28+01:00"
   },
   "https://www.cinemateatrogalliera.it/wild-horse-nine": {
    "country": "UK, Irlanda",
@@ -7689,7 +7514,7 @@
    "plot": "Tratto dalla vita straordinaria del noto attivista per la sindrome di Tourette John Davidson, il suo percorso da adolescente incompreso, nella Gran Bretagna degli anni Ottanta fino a diventare oggi, un importante portavoce per la conoscenza e l’accettazione della sindrome di Tourette. Diagnosticato all’età di 15 anni, John affronta, contro ogni previsione, un’adolescenza difficile e il passaggio all’età adulta, trovando in sé stesso e nella gentilezza degli altri, l’ispirazione che lo porterà a scoprire il suo vero scopo nella vita.",
    "trailer": "https://www.youtube.com/watch?v=-6FO0xApovs",
    "still": "https://www.circuitocinemabologna.it/wp-content/uploads/IS_0392-e1796313194224.jpg",
-   "fetched_at": "2026-12-22T13:38+01:00",
+   "fetched_at": "2026-12-29T14:28+01:00",
    "poster": "https://www.circuitocinemabologna.it/wp-content/uploads/IS_0392-e1796313194224.jpg"
   },
   "https://medica.popupcinema.18tickets.it/film/117165": {
@@ -7712,7 +7537,7 @@
    "plot": "Quasi due decenni dopo che ha preso il controllo dell’Impero, Paul Atreides ora un Imperatore spietato che deve affrontare le conseguenze del suo regno mentre vecchi alleati fanno ritorno, terrificanti nuove minacce emergono e il tradimento si annida in ogni ombra. Tormentato dalle visioni del crollo dell’Impero e dalla ricomparsa del suo amore perduto da tempo, Paul viene trascinato in una vasta cospirazione, al cui centro si trova Chani e il mistero che la circonda. Mentre la ribellione prende forma e i nemici si avvicinano, Paul dovrà confrontarsi con il vero prezzo del potere e con il destino delle persone che ama di più.",
    "trailer": "https://www.youtube.com/watch?v=hqO8w77vMpE",
    "still": "https://www.circuitocinemabologna.it/wp-content/uploads/Senza-titolo-e1796992609420.png",
-   "fetched_at": "2026-12-22T13:38+01:00",
+   "fetched_at": "2026-12-29T14:28+01:00",
    "poster": "https://www.circuitocinemabologna.it/wp-content/uploads/Senza-titolo-e1796992609420.png"
   },
   "https://www.circuitocinemabologna.it/film/un-talento-per-il-crimine-a-talent-for-murder-v-o": {
@@ -7723,7 +7548,7 @@
    "plot": "Un misterioso giovane collaboratore di una casa editrice newyorkese viene mandato in Svizzera per convincere la celebre scrittrice Patricia Highsmith a scrivere un ultimo capitolo della saga di Mr. Ripley.",
    "trailer": "https://www.youtube.com/watch?v=6ESrTTwDrHM",
    "still": "https://www.circuitocinemabologna.it/wp-content/uploads/22CUL-TALENT-FOR-MURDER-PIX-vcqk-videoSixteenByNine3000-v2.webp",
-   "fetched_at": "2026-12-22T13:38+01:00",
+   "fetched_at": "2026-12-29T14:28+01:00",
    "poster": "https://www.circuitocinemabologna.it/wp-content/uploads/22CUL-TALENT-FOR-MURDER-PIX-vcqk-videoSixteenByNine3000-v2.webp"
   },
   "https://www.circuitocinemabologna.it/film/wild-horse-nine-v-o": {
@@ -7756,6 +7581,17 @@
    "still": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/11/THE_SOCIAL-07685_r-1200x630.webp",
    "fetched_at": "2026-12-27T00:38+01:00"
   },
+  "https://medica.popupcinema.18tickets.it/film/16820": {
+   "year": 2012,
+   "cast": "Lambert Wilson, Pauline Brunner, Michel Lerousseau, Céline Ronté, Lévanah Solomon, Jean Marc Pannetier, Christophe Lemoine, G... Trama Dopo la candidatura agli Oscar® Ernest e Celestine sono tornati per una nuova entusiasmante avventura: la loro amicizia unica e il loro amore per la musica li porteranno a scoprire mondi fantastici, in una storia poetica e commovente che affascinerà grandi e piccini. Per riparare il loro violino rotto, Ernest e Celestine iniziano un viaggio verso il lontano paese natale dell'orso, una terra magica dove da sempre si esibiscono i migliori musicisti del mondo e incredibili melodie riempiono l'aria di gioia. Al loro arrivo, i nostri eroi scoprono però una realtà completamente diversa: tutte le forme di musica sono state bandite! Ernest e Celestine non riescono proprio ad immaginare una vita senza musica. Insieme ai loro amici e a un misterioso fuorilegge mascherato, faranno di tutto per riportare la felicità nella Terra degli Orsi. Info 75 min",
+   "plot": "Dopo la candidatura agli Oscar® Ernest e Celestine sono tornati per una nuova entusiasmante avventura: la loro amicizia unica e il loro amore per la musica li porteranno a scoprire mondi fantastici, in una storia poetica e commovente che affascinerà grandi e piccini. Per riparare il loro violino rotto, Ernest e Celestine iniziano un viaggio verso il lontano paese natale dell'orso, una terra magica dove da sempre si esibiscono i migliori musicisti del mondo e incredibili melodie riempiono l'aria di gioia. Al loro arrivo, i nostri eroi scoprono però una realtà completamente diversa: tutte le forme di musica sono state bandite! Ernest e Celestine non riescono proprio ad immaginare una vita senza musica. Insieme ai loro amici e a un misterioso fuorilegge mascherato, faranno di tutto per riportare la felicità nella Terra degli Orsi.",
+   "genre": "Animazione, Famiglia",
+   "duration": 75,
+   "trailer": "https://www.youtube.com/watch?v=KUUDd4Oqj4w",
+   "poster": "https://cdn.18tickets.net/ccb/uploads/film/playbill/16820/standard_d42b147d-814f-452c-9ccb-06fbccc0e1d9.jpg",
+   "fetched_at": "2026-12-24T20:57+01:00",
+   "wd_checked": true
+  },
   "https://jolly.popupcinema.18tickets.it/film/142608": {
    "year": 2026,
    "cast": "Julianne Moore, Paul Giamatti, Halle Bailey, Colton Ryan, Eldar İsgəndərov, K. Todd Freeman, Susan Blommaert, Jesse Eisenber... Trama Mona Friedman è una donna timida e riservata, abituata a una vita tranquilla. Tutto cambia quando viene scelta per entrare in una compagnia teatrale amatoriale. Spinta da un regista deciso a far emergere il suo talento, Mona scoprirà una passione inaspettata per la recitazione, trasformandosi in un'attrice determinata a difendere il proprio ruolo e la propria visione artistica. Info 106 min",
@@ -7764,8 +7600,17 @@
    "duration": 106,
    "trailer": "https://www.youtube.com/watch?v=UpLX64oyWqU",
    "poster": "https://cdn.18tickets.net/ccb/uploads/film/playbill/142608/standard_531863df-c51c-4680-acb6-4e1f20e4e71c.jpg",
-   "fetched_at": "2026-12-22T13:38+01:00",
+   "fetched_at": "2026-12-29T14:28+01:00",
    "wd_checked": true
+  },
+  "https://medica.popupcinema.18tickets.it/film/22106": {
+   "plot": "C’era una volta e c’è tuttora… una grande quercia, vecchia ben 210 anni, diventata pilastro e punto di riferimento per un intero microuniverso di piccoli abitanti. Qui, lo scoiattolo raccoglie le sue provviste, le formiche edificano i loro regni e il topo selvatico trova riparo dal famelico rapace. Loro e molti altri sono i teneri protagonisti di una vibrante avventura per tutta la famiglia, una emozionante ode alla vita in cui la natura racconta se stessa: la propria bellezza, le proprie sfide e le splendide giornate di sole che sempre seguono i più violenti acquazzoni.",
+   "genre": "Documentario",
+   "duration": 80,
+   "poster": "https://cdn.18tickets.net/ccb/uploads/film/playbill/22106/standard_85546585-9b07-4a23-9a69-1b6f09da26cd.jpg",
+   "fetched_at": "2026-12-24T20:57+01:00",
+   "wd_checked": true,
+   "country": "Francia"
   },
   "https://arlecchino.popupcinema.18tickets.it/film/142575": {
    "year": 2026,
@@ -7775,7 +7620,7 @@
    "duration": 121,
    "trailer": "https://www.youtube.com/watch?v=j1q8fiYrJ9c",
    "poster": "https://cdn.18tickets.net/ccb/uploads/film/playbill/142575/standard_5ea1c697-6d8e-431e-b6b3-2b49981c13d1.jpg",
-   "fetched_at": "2026-12-22T13:38+01:00",
+   "fetched_at": "2026-12-29T14:28+01:00",
    "wd_checked": true,
    "country": "Stati Uniti d'America"
   },
@@ -7836,31 +7681,8 @@
    "duration": 106,
    "trailer": "https://www.youtube.com/watch?v=UpLX64oyWqU",
    "poster": "https://cdn.18tickets.net/ccb/uploads/film/playbill/142608/standard_531863df-c51c-4680-acb6-4e1f20e4e71c.jpg",
-   "fetched_at": "2026-12-22T13:38+01:00",
+   "fetched_at": "2026-12-29T14:28+01:00",
    "wd_checked": true
-  },
-  "https://medica.popupcinema.18tickets.it/film/27028": {
-   "year": 2023,
-   "cast": "Guillaume Canet, Alba Rohrwacher, Sharif Andoura, Emmy Boissard Paumelle, Marie Drucker, Lucette Beudin, Gilberte Bellus, Hug... Trama Mathieu vive a Parigi, Alice in una piccola localita' di mare nella Francia occidentale. Lui e' un famoso attore in procinto di compiere cinquant’anni, lei un’insegnante di piano sulla quarantina. Innamorati quindici anni fa, successivamente separati. Il tempo e' passato. Ciascuno ha preso la propria strada e le ferite si sono lentamente rimarginate. Quando Mathieu va in una spa per cercare di superare la malinconia che lo attanaglia, si imbatte in Alice. Info 115 min",
-   "plot": "Mathieu vive a Parigi, Alice in una piccola localita' di mare nella Francia occidentale. Lui e' un famoso attore in procinto di compiere cinquant’anni, lei un’insegnante di piano sulla quarantina. Innamorati quindici anni fa, successivamente separati. Il tempo e' passato. Ciascuno ha preso la propria strada e le ferite si sono lentamente rimarginate. Quando Mathieu va in una spa per cercare di superare la malinconia che lo attanaglia, si imbatte in Alice.",
-   "genre": "Dramma",
-   "duration": 115,
-   "trailer": "https://www.youtube.com/watch?v=VvM8yj4X-Gk",
-   "poster": "https://cdn.18tickets.net/ccb/uploads/film/playbill/27028/standard_25fab2c7-4193-4875-8590-d41166fc000d.jpg",
-   "fetched_at": "2026-12-22T13:38+01:00",
-   "wd_checked": true
-  },
-  "https://medica.popupcinema.18tickets.it/film/117331": {
-   "year": 2026,
-   "cast": "Lorenzo Aloi, Paola Gioia Kaze Formisano, Mattia Mor, Kyshan Wilson, Johnny Marsiglia, Levante, Ensi, Rosa Chemical, Axos, Al... Trama Samuele, detto Sami, è un giovane rider, che ogni giorno si muove per le strade di Milano con la sua bici. La notte di Capodanno, mentre la città esplode di luci, consegna un enorme ordine di sushi in una lussuosa villa. Invitato a rimanere per la serata, incontra Nia, una ragazza libera e irrequieta che come lui si sente fuori posto nel mondo, con cui scatta subito una forte connessione. Ma, mentre un nuovo amore muove i primi passi, Sami dovrà decidere se affrontare le conseguenze fatali di una decisione presa d’impulso. Info 86 min",
-   "plot": "Samuele, detto Sami, è un giovane rider, che ogni giorno si muove per le strade di Milano con la sua bici. La notte di Capodanno, mentre la città esplode di luci, consegna un enorme ordine di sushi in una lussuosa villa. Invitato a rimanere per la serata, incontra Nia, una ragazza libera e irrequieta che come lui si sente fuori posto nel mondo, con cui scatta subito una forte connessione. Ma, mentre un nuovo amore muove i primi passi, Sami dovrà decidere se affrontare le conseguenze fatali di una decisione presa d’impulso.",
-   "genre": "Dramma",
-   "duration": 86,
-   "trailer": "https://www.youtube.com/watch?v=q7YWdkDbebw",
-   "poster": "https://cdn.18tickets.net/ccb/uploads/film/playbill/117331/standard_36f15a3a-e139-4eb9-994a-97df26309403.jpg",
-   "fetched_at": "2026-12-22T13:38+01:00",
-   "wd_checked": true,
-   "country": "Italia"
   },
   "https://bristol.popupcinema.18tickets.it/film/144225": {
    "year": 2026,
@@ -7879,7 +7701,7 @@
    "duration": 103,
    "plot": "Billie, è un’adolescente impulsiva e anticonformista che scopre di avere segrete doti magiche capaci di catapultarla fuori dalla periferia residenziale in cui vive, in uno spettacolare viaggio nel vasto regno delle streghe chiamato Hexe. Costretta a fare squadra con l’ansiosa madre Alice, scoprirà dei misteri di famiglia in grado di cambiare per sempre il magico mondo. Nuovo classico Disney, è una splendida saga fantasy sul passaggio all’età adulta. Animazione. Dai 7 anni in su",
    "still": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/11/hexe-il-regno-delle-streghe-ph3-cinema-cristallo-oderzo-1200x630.jpg",
-   "fetched_at": "2026-12-22T04:53+01:00"
+   "fetched_at": "2026-12-29T14:28+01:00"
   },
   "https://www.cinemateatrogalliera.it/la-bola-negra": {
    "plot": "LA BOLA NEGRA di Javier Calvo e Javier Ambrossi (Spagna, Francia | 2026) drammatico | durata 155 minuti con Glenn Close, Penélope Cruz, Julio Torres, Miguel Bernardeau",
@@ -7893,7 +7715,7 @@
    "duration": 128,
    "plot": "Il volto di Sylvester Stallone è indissolubilmente legato a quello dell’immaginario pugile italo-americano Rocky Balboa. Ma forse non tutti sanno che Stallone fu anche ideatore e sceneggiatore del film che gli diede fama imperitura. E che dovette superare non pochi ostacoli per riuscire a portarlo sullo schermo (tutti ampiamente ripagati dal successo al botteghino, dagli Oscar, dai sequel e, nel tempo, dalla trasformazione in mito). Peter Farrelly ci trasporta dietro le quinte del film, per raccontare la storia di un attore sconosciuto – e Stallone è interpretato a sua volta da un altro attore sconosciuto, Anthony Ippolito – che, come il suo personaggio, combatte per realizzare il suo sogno. Alle ore 23.00, contenuti speciali in attesa della mezzanotte e a seguire, dopo il brindisi con panettone, proiezione del film. Biglietto unico: 20 €",
    "still": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/11/i-play-rocky_still-2-2-1200x630.webp",
-   "fetched_at": "2026-12-22T04:53+01:00"
+   "fetched_at": "2026-12-29T14:28+01:00"
   },
   "https://cinetecadibologna.it/programmazione/proiezione/crimini-e-misfatti": {
    "country": "USA",
@@ -7901,7 +7723,7 @@
    "duration": 104,
    "plot": "Racconto d’autunno, riflessione su ebraismo, colpa e memoria nel crepuscolo americano del Novecento. Un’amante fastidiosa viene messa a tacere per sempre, un regista senza fortuna gira un documentario apologetico su un vanesio produttore che è pure suo cognato, un mite filosofo sopravvissuto alla Shoah lascia un messaggio di speranza e si toglie la vita, il mediocre misfatto dilaga e nessun crimine verrà punito. Non ci resta che la dolcezza del cinema che fu. E la maestria d’un regista che squarcia una tal visione sconsolata con impareggiabili lampi di commedia. (pcris)",
    "still": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2021/10/crimini-e-misfatti-crimes-and-misdemeanors-1989-woody-allen-01-e1635269500955.jpg",
-   "fetched_at": "2026-12-22T04:53+01:00"
+   "fetched_at": "2026-12-29T14:28+01:00"
   },
   "https://arlecchino.popupcinema.18tickets.it/film/144489": {
    "year": 2026,
@@ -7921,7 +7743,7 @@
    "duration": 135,
    "plot": "Un regista affermato propone un ruolo importante alla figlia che non vede da oltre un decennio e che, come attrice, non ha ancora trovato l’occasione per emergere. “Sorogoyen entra in questa relazione scontando la sorprendente – e ampiamente sottolineata – prossimità a Sentimental Value (decisamente più bergmaniano), ma rendendo tutto limpido, secco. […] Il conflitto investe il bisogno di approvazione, che tuttavia resta disperatamente legata alle gerarchie di potere, biologico e famigliare. È un’intuizione feconda, che la sceneggiatura scritta con Isabel Peña sviluppa, lasciando ai personaggi il tempo di contraddirsi. Il tutto mentre il racconto coloniale girato a Fuerteventura (il film nel film) aggiunge altre ‘echo chamber’ da attraversare” (Roy Menarini).",
    "still": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/11/el-ser-querido-1-1200x630.jpg",
-   "fetched_at": "2026-12-22T04:53+01:00"
+   "fetched_at": "2026-12-29T14:28+01:00"
   },
   "https://www.circuitocinemabologna.it/film/la-bola-negra": {
    "cast": "Guitarricadelafuente, Miguel Bernardeau, Carlos González, Milo Quifes, Lola Dueñas, Penélope Cruz, Glenn Close, Julio Torres, Yenesi, Lorenzo Zurzolo, Antonio De La Torre, María Morales",
@@ -7997,29 +7819,6 @@
    "plot": "Considerando che l’anno passato avevamo deciso di essere aperti, timidamente ottimisti e speranzosi per quello che doveva essere un sereno 2026, fin dalle prime settimane ci siamo decisamente dovuti ricredere. In questi mesi poi la follia ha regnato sovrana attraverso decisioni che a caduta hanno provocato quello di cui siamo testimoni, generando in molti di noi un vero e proprio corto circuito neurologico. Per questo motivo ci è subito balzato alla mente lui Steve Martin e la decisione di proporvi come FANTASTIC CULTON SCREEN di fine anno “HO PERSO LA TESTA PER UN CERVELLO” sperando nel 2027 di ritrovarlo.",
    "still": "https://www.cinemateatrogalliera.it/wp-content/uploads/2026/12/Copia-di-SAN-SILVESTRO-2025.tappo_.png",
    "fetched_at": "2026-12-27T00:38+01:00"
-  },
-  "https://arlecchino.popupcinema.18tickets.it/film/15737": {
-   "year": 2022,
-   "cast": "Michelle Yeoh, Stephanie Hsu, Ke Huy Quan, Jamie Lee Curtis, James Hong, Tallie Medel, Jenny Slate, Harry Shum Jr., Biff Wiff... Trama Evelyn Wang (Michelle Yeoh) gestisce una piccola lavanderia a gettoni, ha una figlia adolescente che non capisce più, un padre rintronato e un matrimonio alla frutta. Un controllo fiscale di routine diventa inaspettatamente la porta attraverso cui Evelyn viene trascinata in una avvincente e coloratissima avventura nel multiverso più innovativo e divertente mai visto al cinema. Chiamata a salvare il destino degli universi, dovrà attingere a tutto il suo coraggio per sconfiggere un nemico all’apparenza inarrestabile e riportare l’armonia nella sua famiglia. Con la sorprendente Stephanie Hsu (Shang-Chi), il film segna il ritorno alle scene dopo 40 anni del mitico Ke Huy Quan, interprete degli amatissimi Data (I Goonies) e Short Round (Indiana Jones e il tempio maledetto). Info 139 min",
-   "plot": "Evelyn Wang (Michelle Yeoh) gestisce una piccola lavanderia a gettoni, ha una figlia adolescente che non capisce più, un padre rintronato e un matrimonio alla frutta. Un controllo fiscale di routine diventa inaspettatamente la porta attraverso cui Evelyn viene trascinata in una avvincente e coloratissima avventura nel multiverso più innovativo e divertente mai visto al cinema. Chiamata a salvare il destino degli universi, dovrà attingere a tutto il suo coraggio per sconfiggere un nemico all’apparenza inarrestabile e riportare l’armonia nella sua famiglia. Con la sorprendente Stephanie Hsu (Shang-Chi), il film segna il ritorno alle scene dopo 40 anni del mitico Ke Huy Quan, interprete degli amatissimi Data (I Goonies) e Short Round (Indiana Jones e il tempio maledetto).",
-   "genre": "Avventura, Fantascienza, Azione",
-   "duration": 139,
-   "trailer": "https://www.youtube.com/watch?v=4c54mh9Yu-Q",
-   "poster": "https://cdn.18tickets.net/ccb/uploads/film/playbill/15737/standard_f09c4f78-ff02-4608-be55-71ba735646c3.jpg",
-   "fetched_at": "2026-12-22T13:38+01:00",
-   "wd_checked": true
-  },
-  "https://arlecchino.popupcinema.18tickets.it/film/138946": {
-   "year": 2026,
-   "cast": "Timothée Chalamet, Zendaya, Jason Momoa, Florence Pugh, Rebecca Ferguson, Isaach De Bankolé, Charlotte Rampling, Anya Taylor ... Trama Paul Atreides è diventato Imperatore dell’universo. Ma il suo dominio è minacciato dai numerosi nemici e pur avendo previsto questo futuro, Paul lo considera il meno distruttivo possibile per l’umanità. Sposato con la principessa Irulan ma innamorato di Chani, Paul non riesce ad avere figli a causa di un complotto delle Bene Gesserit. Intanto queste, insieme alla Gilda Spaziale e ai Tleilaxu, tramano per eliminarlo. Info 140 min",
-   "plot": "Paul Atreides è diventato Imperatore dell’universo. Ma il suo dominio è minacciato dai numerosi nemici e pur avendo previsto questo futuro, Paul lo considera il meno distruttivo possibile per l’umanità. Sposato con la principessa Irulan ma innamorato di Chani, Paul non riesce ad avere figli a causa di un complotto delle Bene Gesserit. Intanto queste, insieme alla Gilda Spaziale e ai Tleilaxu, tramano per eliminarlo.",
-   "genre": "Avventura, Fantascienza",
-   "duration": 140,
-   "trailer": "https://www.youtube.com/watch?v=hqO8w77vMpE",
-   "poster": "https://cdn.18tickets.net/ccb/uploads/film/playbill/138946/standard_1adec7c2-0121-4acf-accc-3db64f5201ad.jpg",
-   "fetched_at": "2026-12-29T00:47+01:00",
-   "wd_checked": true,
-   "country": "Canada, Ungheria, Stati Uniti d'America"
   },
   "https://jolly.popupcinema.18tickets.it/film/144259": {
    "year": 2026,
@@ -8151,6 +7950,18 @@
    "cast": "Sebastian Stan, Renate Reinsve, Lisa Carlehed, Lisa Loven Kongsli, Henrikke Lund Olsen",
    "plot": "L’ingegnere informatico romeno e devoto evangelico Mihai Gheorghiu si trasferisce in Norvegia con la famiglia: la moglie Lisbet, norvegese, e i cinque figli. L’integrazione con il vicinato e con la scuola sembra procedere nel migliore dei modi: in particolare la figlia maggiore di Mihai, Elia, stringe da subito amicizia con Noora, adolescente ribelle e figlia del preside Mats. Gli opposti metodi educativi dei padri – conservatore e pater familias Mihai, permissivo e progressista Mats – finiscono per divergere quando le insegnanti notano dei lividi sul corpo della figlia maggiore di Mihai, Elia. Per la legge norvegese scatta immediatamente la denuncia al potente organo per la Protezione dei bambini, che sottrae i figli alla patria potestà di Mihai, sospettandolo di violenze su minori.",
    "fetched_at": "2026-12-29T00:47+01:00"
+  },
+  "https://arlecchino.popupcinema.18tickets.it/film/138946": {
+   "year": 2026,
+   "cast": "Timothée Chalamet, Zendaya, Jason Momoa, Florence Pugh, Rebecca Ferguson, Isaach De Bankolé, Charlotte Rampling, Anya Taylor ... Trama Paul Atreides è diventato Imperatore dell’universo. Ma il suo dominio è minacciato dai numerosi nemici e pur avendo previsto questo futuro, Paul lo considera il meno distruttivo possibile per l’umanità. Sposato con la principessa Irulan ma innamorato di Chani, Paul non riesce ad avere figli a causa di un complotto delle Bene Gesserit. Intanto queste, insieme alla Gilda Spaziale e ai Tleilaxu, tramano per eliminarlo. Info 140 min",
+   "plot": "Paul Atreides è diventato Imperatore dell’universo. Ma il suo dominio è minacciato dai numerosi nemici e pur avendo previsto questo futuro, Paul lo considera il meno distruttivo possibile per l’umanità. Sposato con la principessa Irulan ma innamorato di Chani, Paul non riesce ad avere figli a causa di un complotto delle Bene Gesserit. Intanto queste, insieme alla Gilda Spaziale e ai Tleilaxu, tramano per eliminarlo.",
+   "genre": "Avventura, Fantascienza",
+   "duration": 140,
+   "trailer": "https://www.youtube.com/watch?v=hqO8w77vMpE",
+   "poster": "https://cdn.18tickets.net/ccb/uploads/film/playbill/138946/standard_1adec7c2-0121-4acf-accc-3db64f5201ad.jpg",
+   "fetched_at": "2026-12-29T00:47+01:00",
+   "wd_checked": true,
+   "country": "Canada, Ungheria, Stati Uniti d'America"
   },
   "https://medica.popupcinema.18tickets.it/film/144490": {
    "year": 2026,
