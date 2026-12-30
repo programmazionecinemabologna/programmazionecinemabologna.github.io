@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T22:10+01:00",
+ "generated_at": "2026-12-30T04:29+01:00",
  "sources": {
   "ccb": {
    "ok": true,
@@ -7,11 +7,11 @@
   },
   "cineteca": {
    "ok": true,
-   "count": 150
+   "count": 141
   },
   "popup": {
    "ok": true,
-   "count": 119
+   "count": 118
   },
   "galliera": {
    "ok": true,
@@ -129,247 +129,6 @@
   }
  ],
  "shows": [
-  {
-   "cinema": "modernissimo",
-   "sala": null,
-   "title": "Quasi amici",
-   "director": "Olivier Nakache ed Éric Toledano",
-   "start": "2026-12-29T10:30+01:00",
-   "vos": true,
-   "tags": [],
-   "ita": false,
-   "buy": null,
-   "info": "https://cinetecadibologna.it/programmazione/proiezione/quasi-amici/?repeat=23819",
-   "image": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/11/PREF_e02281e750a40dfb99a7bb3f16936f2dc7f73f96c98e666bbf1d9284a3d922b1.jpg",
-   "film": "https://cinetecadibologna.it/programmazione/proiezione/quasi-amici"
-  },
-  {
-   "cinema": "modernissimo",
-   "sala": null,
-   "title": "I lunghi giorni della vendetta",
-   "director": "Florestano Vancini",
-   "start": "2026-12-29T15:30+01:00",
-   "vos": false,
-   "tags": [
-    "Florestano Vancini 100"
-   ],
-   "ita": true,
-   "buy": null,
-   "info": "https://cinetecadibologna.it/programmazione/proiezione/i-lunghi-giorni-della-vendetta/?repeat=23820",
-   "image": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/11/PREF_Lange-Tag-Der-Rache_013.jpeg",
-   "film": "https://cinetecadibologna.it/programmazione/proiezione/i-lunghi-giorni-della-vendetta"
-  },
-  {
-   "cinema": "lumiere",
-   "sala": "Sala Mastroianni",
-   "title": "Dune – Parte tre",
-   "director": "Denis Villeneuve",
-   "start": "2026-12-29T15:45+01:00",
-   "vos": true,
-   "tags": [
-    "Prima visione",
-    "Proiezione in pellicola",
-    "Proiezione in 70mm."
-   ],
-   "ita": false,
-   "buy": null,
-   "info": "https://cinetecadibologna.it/programmazione/proiezione/dune-parte-tre/?repeat=24312",
-   "image": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/11/Dune-Parte-Tre.jpg",
-   "film": "https://cinetecadibologna.it/programmazione/proiezione/dune-parte-tre"
-  },
-  {
-   "cinema": "cervi",
-   "sala": null,
-   "title": "Fjord",
-   "director": "Cristian Mungiu",
-   "start": "2026-12-29T16:00+01:00",
-   "vos": true,
-   "tags": [
-    "Prima visione"
-   ],
-   "ita": false,
-   "buy": null,
-   "info": "https://cinetecadibologna.it/programmazione/proiezione/fjord/?repeat=24358",
-   "image": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/10/coverlg.jpg",
-   "film": "https://cinetecadibologna.it/programmazione/proiezione/fjord"
-  },
-  {
-   "cinema": "modernissimo",
-   "sala": null,
-   "title": "Bellissima",
-   "director": "Luchino Visconti",
-   "start": "2026-12-29T17:45+01:00",
-   "vos": false,
-   "tags": [
-    "Il Cinema Ritrovato al cinema"
-   ],
-   "ita": true,
-   "buy": null,
-   "info": "https://cinetecadibologna.it/programmazione/proiezione/bellissima/?repeat=23765",
-   "image": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2023/06/BELLISSIMA-di-Luchino-Visconti.jpg",
-   "film": "https://cinetecadibologna.it/programmazione/proiezione/bellissima"
-  },
-  {
-   "cinema": "lumiere",
-   "sala": "Sala Scorsese",
-   "title": "Succederà questa notte",
-   "director": "Nanni Moretti",
-   "start": "2026-12-29T18:00+01:00",
-   "vos": false,
-   "tags": [
-    "Prima visione"
-   ],
-   "ita": true,
-   "buy": null,
-   "info": "https://cinetecadibologna.it/programmazione/proiezione/succedera-questa-notte/?repeat=24329",
-   "image": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/11/SuccederA020notte20film.webp",
-   "film": "https://cinetecadibologna.it/programmazione/proiezione/succedera-questa-notte"
-  },
-  {
-   "cinema": "cervi",
-   "sala": null,
-   "title": "Fjord",
-   "director": "Cristian Mungiu",
-   "start": "2026-12-29T18:45+01:00",
-   "vos": true,
-   "tags": [
-    "Prima visione"
-   ],
-   "ita": false,
-   "buy": null,
-   "info": "https://cinetecadibologna.it/programmazione/proiezione/fjord/?repeat=24359",
-   "image": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/10/coverlg.jpg",
-   "film": "https://cinetecadibologna.it/programmazione/proiezione/fjord"
-  },
-  {
-   "cinema": "lumiere",
-   "sala": "Sala Mastroianni",
-   "title": "Dune – Parte tre",
-   "director": "Denis Villeneuve",
-   "start": "2026-12-29T18:45+01:00",
-   "vos": true,
-   "tags": [
-    "Prima visione",
-    "Proiezione in pellicola",
-    "Proiezione in 70mm."
-   ],
-   "ita": false,
-   "buy": null,
-   "info": "https://cinetecadibologna.it/programmazione/proiezione/dune-parte-tre/?repeat=24313",
-   "image": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/11/Dune-Parte-Tre.jpg",
-   "film": "https://cinetecadibologna.it/programmazione/proiezione/dune-parte-tre"
-  },
-  {
-   "cinema": "lumiere",
-   "sala": "Sala Scorsese",
-   "title": "Un talento per il crimine",
-   "director": "Anton Corbijn",
-   "start": "2026-12-29T20:00+01:00",
-   "vos": true,
-   "tags": [
-    "Prima visione"
-   ],
-   "ita": false,
-   "buy": null,
-   "info": "https://cinetecadibologna.it/programmazione/proiezione/un-talento-per-il-crimine/?repeat=24341",
-   "image": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/12/Un-talento-per-il-crimine.jpg",
-   "film": "https://cinetecadibologna.it/programmazione/proiezione/un-talento-per-il-crimine"
-  },
-  {
-   "cinema": "modernissimo",
-   "sala": null,
-   "title": "Il posto delle fragole",
-   "director": "Ingmar Bergman",
-   "start": "2026-12-29T20:00+01:00",
-   "vos": true,
-   "tags": [
-    "Best of Modernissimo"
-   ],
-   "ita": false,
-   "buy": null,
-   "info": "https://cinetecadibologna.it/programmazione/proiezione/il-posto-delle-fragole/?repeat=23821",
-   "image": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2023/04/Il-posto-delle-fragole-Smultronstallet-1957-Ingmar-Bergman-06.jpeg",
-   "film": "https://cinetecadibologna.it/programmazione/proiezione/il-posto-delle-fragole"
-  },
-  {
-   "cinema": "bristol",
-   "sala": null,
-   "title": "Salute!",
-   "director": "Riccardo Milani",
-   "start": "2026-12-29T21:30+01:00",
-   "vos": false,
-   "tags": [],
-   "buy": "https://bristol.popupcinema.18tickets.it/film/142476/b28d7785-6de7-4ab9-b98f-49c2b2119159#theater-init",
-   "info": "https://bristol.popupcinema.18tickets.it/film/142476",
-   "image": "https://cdn.18tickets.net/ccb/uploads/film/playbill/142476/standard_3947b59c-32b6-438d-a29f-7d2f15138029.jpg",
-   "film": "https://bristol.popupcinema.18tickets.it/film/142476"
-  },
-  {
-   "cinema": "cervi",
-   "sala": null,
-   "title": "Fjord",
-   "director": "Cristian Mungiu",
-   "start": "2026-12-29T21:30+01:00",
-   "vos": true,
-   "tags": [
-    "Prima visione"
-   ],
-   "ita": false,
-   "buy": "https://cinetecabologna.18tickets.it/film/101656",
-   "info": "https://cinetecadibologna.it/programmazione/proiezione/fjord/?repeat=24360",
-   "image": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/10/coverlg.jpg",
-   "film": "https://cinetecadibologna.it/programmazione/proiezione/fjord"
-  },
-  {
-   "cinema": "lumiere",
-   "sala": "Sala Mastroianni",
-   "title": "Dune – Parte tre",
-   "director": "Denis Villeneuve",
-   "start": "2026-12-29T21:45+01:00",
-   "vos": true,
-   "tags": [
-    "Prima visione",
-    "Proiezione in pellicola",
-    "Proiezione in 70mm."
-   ],
-   "ita": false,
-   "buy": "https://cinetecabologna.18tickets.it/film/111851",
-   "info": "https://cinetecadibologna.it/programmazione/proiezione/dune-parte-tre/?repeat=24314",
-   "image": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/11/Dune-Parte-Tre.jpg",
-   "film": "https://cinetecadibologna.it/programmazione/proiezione/dune-parte-tre"
-  },
-  {
-   "cinema": "modernissimo",
-   "sala": null,
-   "title": "The Social – Il prezzo della verità",
-   "director": "Aaron Sorkin",
-   "start": "2026-12-29T21:45+01:00",
-   "vos": true,
-   "tags": [
-    "Cinema del presente"
-   ],
-   "ita": false,
-   "buy": "https://modernissimo.cinetecabologna.18tickets.it/film/112290",
-   "info": "https://cinetecadibologna.it/programmazione/proiezione/the-social-il-prezzo-della-verita/?repeat=23822",
-   "image": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/11/THE_SOCIAL-07685_r-scaled.webp",
-   "film": "https://cinetecadibologna.it/programmazione/proiezione/the-social-il-prezzo-della-verita"
-  },
-  {
-   "cinema": "lumiere",
-   "sala": "Sala Scorsese",
-   "title": "Succederà questa notte",
-   "director": "Nanni Moretti",
-   "start": "2026-12-29T22:00+01:00",
-   "vos": false,
-   "tags": [
-    "Prima visione"
-   ],
-   "ita": true,
-   "buy": "https://lumiere.cinetecabologna.18tickets.it/film/111390",
-   "info": "https://cinetecadibologna.it/programmazione/proiezione/succedera-questa-notte/?repeat=24330",
-   "image": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/11/SuccederA020notte20film.webp",
-   "film": "https://cinetecadibologna.it/programmazione/proiezione/succedera-questa-notte"
-  },
   {
    "cinema": "medica",
    "sala": null,
@@ -6585,6 +6344,86 @@
    "film": "https://cinetecadibologna.it/programmazione/proiezione/lessere-amato"
   },
   {
+   "cinema": "modernissimo",
+   "sala": null,
+   "title": "Mustang",
+   "director": "Kasia Smutniak",
+   "start": "2027-01-08T10:30+01:00",
+   "vos": false,
+   "tags": [
+    "Cinema del presente"
+   ],
+   "ita": true,
+   "buy": "https://modernissimo.cinetecabologna.18tickets.it/film/101952/c5ecff92-7ba4-4da0-bf53-8afe0524dd1b#theater-init",
+   "info": "https://cinetecadibologna.it/programmazione/proiezione/mustang-2/?repeat=24208",
+   "image": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/10/1784013747285-scaled.jpg",
+   "film": "https://cinetecadibologna.it/programmazione/proiezione/mustang-2"
+  },
+  {
+   "cinema": "modernissimo",
+   "sala": null,
+   "title": "Le stagioni del cuore",
+   "director": "Robert Benton",
+   "start": "2027-01-08T16:00+01:00",
+   "vos": true,
+   "tags": [
+    "Essere John Malkovich"
+   ],
+   "ita": false,
+   "buy": "https://cinetecabologna.18tickets.it/film/117037?ref_date=2027-01-08",
+   "info": "https://cinetecadibologna.it/programmazione/proiezione/le-stagioni-del-cuore/?repeat=24209",
+   "image": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/12/MV5BYTU5YzE3ZTUtNWFmZi00ODViLTlhYmEtODg2N2JmNDczODJkXkEyXkFqcGc@._V1_.jpg",
+   "film": "https://cinetecadibologna.it/programmazione/proiezione/le-stagioni-del-cuore"
+  },
+  {
+   "cinema": "modernissimo",
+   "sala": null,
+   "title": "Cento e una notte",
+   "director": "Agnès Varda",
+   "start": "2027-01-08T18:00+01:00",
+   "vos": true,
+   "tags": [
+    "Viva Varda!"
+   ],
+   "ita": false,
+   "buy": "https://cinetecabologna.18tickets.it/film/101655?ref_date=2027-01-08",
+   "info": "https://cinetecadibologna.it/programmazione/proiezione/cento-e-una-notte/?repeat=24210",
+   "image": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/10/cento-e-una-notte.webp",
+   "film": "https://cinetecadibologna.it/programmazione/proiezione/cento-e-una-notte"
+  },
+  {
+   "cinema": "modernissimo",
+   "sala": null,
+   "title": "Crocevia della morte",
+   "director": "Joel e Ethan Coen",
+   "start": "2027-01-08T20:00+01:00",
+   "vos": true,
+   "tags": [
+    "Omaggio a Frances McDormand"
+   ],
+   "ita": false,
+   "buy": "https://cinetecabologna.18tickets.it/film/117039?ref_date=2027-01-08",
+   "info": "https://cinetecadibologna.it/programmazione/proiezione/crocevia-della-morte/?repeat=24211",
+   "image": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/12/MV5BMDRhN2Y2OGYtMGJkZC00M2JkLTkyYmUtZWI2ZTg5NDRjODI0XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
+   "film": "https://cinetecadibologna.it/programmazione/proiezione/crocevia-della-morte"
+  },
+  {
+   "cinema": "modernissimo",
+   "sala": null,
+   "title": "La casa dalle finestre che ridono",
+   "director": "Pupi Avati",
+   "start": "2027-01-08T22:15+01:00",
+   "vos": false,
+   "tags": [
+    "Best of Modernissimo"
+   ],
+   "ita": true,
+   "buy": "https://cinetecabologna.18tickets.it/film/15063?ref_date=2027-01-08",
+   "info": "https://cinetecadibologna.it/programmazione/proiezione/la-casa-dalle-finestre-che-ridono/?repeat=24212",
+   "image": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2023/06/Finestra_che_ride.jpg",
+   "film": "https://cinetecadibologna.it/programmazione/proiezione/la-casa-dalle-finestre-che-ridono"
+  },
+  {
    "cinema": "odeon",
    "sala": "Sala B",
    "title": "Hexe: il regno delle streghe",
@@ -6676,97 +6515,6 @@
   }
  ],
  "films": {
-  "https://cinetecadibologna.it/programmazione/proiezione/quasi-amici": {
-   "country": "Francia",
-   "year": 2011,
-   "duration": 112,
-   "plot": "Un fine aristocratico (è François Cluzet, magnifico), paraplegico dopo un incidente, assume uno sfrontato e prestante avanzo di galera (è Omar Sy, da allora divo del cinema francese) per assisterlo nelle necessità della vita quotidiana. La disabilità e le frustrazioni dell’uno, la pelle nera e i modi elementari dell’altro sono oggetto di scambi insolenti e offensivi, ma sotto batte il cuore d’una favola morale alla Frank Capra, con tanto d’angelo giunto a portare salvezza. Un bel film, comico e commovente, che la critica americana bollò con raccapriccio di ‘evidente razzismo’. (pcris)",
-   "still": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/11/PREF_e02281e750a40dfb99a7bb3f16936f2dc7f73f96c98e666bbf1d9284a3d922b1-1200x630.jpg",
-   "fetched_at": "2026-12-27T00:38+01:00"
-  },
-  "https://cinetecadibologna.it/programmazione/proiezione/i-lunghi-giorni-della-vendetta": {
-   "country": "Italia",
-   "year": 1967,
-   "duration": 118,
-   "plot": "Il western all’italiana si ammanta di patente autoriale, grazie all’ingresso nel genere di un regista ‘colto’. Ma in realtà Vancini accetta di girare il film per ovviare allo sfacelo economico del suo precedente Le stagioni del nostro amore, e chiede di apparire col nome fittizio di Stan Vance (ma il trucchetto dura poco). La critica, poco sorprendentemente, storce il naso. Fernando Di Leo consegna una storia vicina al Conte di Montecristo , Giuliano Gemma è il vendicatore a lungo senza volto e fornisce la consueta verve scanzonata, Vancini ha la bella intuizione di schiacciare tutto sotto un sole eterno e implacabile. Leone lo trovava paranoico.",
-   "still": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/11/PREF_Lange-Tag-Der-Rache_013-1200x630.jpeg",
-   "fetched_at": "2026-12-27T00:38+01:00"
-  },
-  "https://cinetecadibologna.it/programmazione/proiezione/dune-parte-tre": {
-   "country": "USA, Canada",
-   "year": 2026,
-   "duration": 150,
-   "plot": "Conclusione mozzafiato dell’epica trilogia costruita da Denis Villeneuve intorno all’universo creato da Frank Herbert. Tratto dal secondo volume della saga, Dune – Parte Tre è ambientato quasi due decenni dopo che Paul Atreides ha preso il controllo dell’Impero. Mentre terrificanti nuove minacce emergono e il tradimento si annida in ogni ombra, Paul dovrà confrontarsi con il vero prezzo del potere e con i suoi effetti sul destino delle persone che ama. “Come artista, sento di essere riuscito a fare qualcosa che non ero riuscito a realizzare nei primi due film. C’è tensione, c’è un forte percorso emotivo di cui sono davvero soddisfatto. Da regista, sono contento di aver costruito questa progressione” (Denis Villeneuve).",
-   "still": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/11/Dune-Parte-Tre-1200x630.jpg",
-   "fetched_at": "2026-12-27T12:45+01:00"
-  },
-  "https://cinetecadibologna.it/programmazione/proiezione/fjord": {
-   "country": "Norvegia, Romania, Svezia, Finlandia, Danimarca, Francia",
-   "year": 2026,
-   "duration": 146,
-   "cast": "Renate Reinsve",
-   "plot": "“Famiglia evangelista dalla Romania alla Norvegia, causa lavoro. L’affidamento della prole (cinque bimbi, con un neonato) è tolto ai genitori (Stan e Reinsve), a causa di un livido sul volto della figlia adolescente: la loro educazione rigida (no a device e musica, sì a punizioni) non è adatta a un paese laico e progressista. Le destre protestano. Con il solito realismo lucido e sardonico Mungiu mette a paradossale processo una cultura subdola che, tramite la lingua della burocrazia, impone la propria verità” (Giulio Sangiorgio). Palma d’Oro a Cannes 2026, seconda per il regista rumeno diciassette anni dopo 4 mesi, 3 settimane, 2 giorni .",
-   "trailer": "https://www.youtube.com/watch?v=frg59VOungA",
-   "still": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/10/coverlg-1200x630.jpg",
-   "fetched_at": "2026-12-23T20:55+01:00"
-  },
-  "https://cinetecadibologna.it/programmazione/proiezione/bellissima": {
-   "country": "Italia",
-   "year": 1951,
-   "duration": 115,
-   "plot": "“Bellissima è un film dove lampeggiano intuizioni poetiche, di linguaggio, molto forti”. Così Cesare Zavattini, autore del soggetto, elogia in una lettera a Luchino Visconti il terzo lungometraggio del regista milanese, giunto dopo Ossessione e La terra trema e prima di Senso . Anna Magnani è una madre disposta a tutto perché la figlia di sei anni superi i provini per un film. Ma i suoi sogni e le sue ambizioni sono destinate a scontrarsi con la grettezza della realtà. “È quasi superfluo sottolineare i tanti piccoli capolavori costituiti dagli sketch del film, vere e proprie cronache popolari. Non credo che Visconti abbia eguali nella resa di tutte queste scene di genere, in cui trionfa un’Anna Magnani in stato di grazia” (Jean Douchet).",
-   "trailer": "https://www.youtube.com/watch?v=VfeID3md1tA",
-   "still": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2023/06/BELLISSIMA-di-Luchino-Visconti.jpg",
-   "fetched_at": "2026-12-23T20:55+01:00"
-  },
-  "https://cinetecadibologna.it/programmazione/proiezione/succedera-questa-notte": {
-   "country": "Italia, Francia, Spagna",
-   "year": 2026,
-   "duration": 103,
-   "cast": "Jasmine Trinca e Louis Garrel",
-   "plot": "Dopo il passaggio a Venezia 2026, arriva in sala il nuovo film del leone di Monteverde, protagonisti Louis Garrel e Jasmine Trinca. “Come spesso è capitato, un altro Moretti che non ci si aspettava. Un film d’amore caldo, travolgente, come di rado se ne sono visti in Italia. Le vicende parallele di un uomo e una donna lungo i decenni, il loro incrociarsi, sfiorarsi, l’impossibilità e il persistere dei legami. E su tutto lo scorrere del tempo, malinconico e struggente, i padri e i figli. Il film, di libertà e scioltezza assoluta, è tratto da alcuni racconti di Eshkol Nevo, ma ricorda la leggerezza fulminea dei Sillabari di Parise. [...] Il sentimento pervade ogni inquadratura e il sottotono si apre a momenti lirici, visionari” (Emiliano Morreale).",
-   "trailer": "https://www.youtube.com/watch?v=f4z6pq2tCjM",
-   "still": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/11/SuccederA020notte20film-1200x630.webp",
-   "fetched_at": "2026-12-29T14:28+01:00"
-  },
-  "https://cinetecadibologna.it/programmazione/proiezione/un-talento-per-il-crimine": {
-   "country": "GB, Italia",
-   "year": 2026,
-   "duration": 105,
-   "cast": "Helen Mirren",
-   "plot": "Svizzera, 1995. Patricia Highsmith, celebre autrice del ciclo di romanzi dedicato all’antieroe criminale Tom Ripley, vive in isolamento tra le montagne. A raggiungerla da New York è Edward Ridgeway, giovane emissario della casa editrice, che ha l’incarico di convincerla a scrivere il capitolo finale della serie. Come il suo predecessore, misteriosamente scomparso, Edward si trova ad affrontare una donna combattiva e imprevedibile, capace di comprendere i lati più oscuri della natura umana. Nel frattempo, Edward incontra Clementine, una giovane newyorkese che spera di convincere la ricca zia Peggy a sbloccarle il fondo fiduciario. Tra i due scatta subito l’attrazione. Quando finalmente Highsmith accetta di scrivere il nuovo romanzo a condizione che Edward la aiuti a ideare l’omicidio perfetto, il confine tra autore, personaggio e realtà si fa sempre più sottile.",
-   "trailer": "https://www.youtube.com/watch?v=ZNHny9QvydQ",
-   "still": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/12/Un-talento-per-il-crimine-1200x630.jpg",
-   "fetched_at": "2026-12-23T13:14+01:00"
-  },
-  "https://cinetecadibologna.it/programmazione/proiezione/il-posto-delle-fragole": {
-   "country": "Svezia",
-   "year": 1957,
-   "duration": 91,
-   "plot": "Un vecchio e glorioso professore (Victor Sjöström, per la seconda e ultima volta diretto da Bergman) intraprende un viaggio con la nuora per ricevere il giubileo tributatogli dall’università. Il tempo del tragitto gli offre l’occasione per un esame di coscienza e per confrontarsi con l’aridità della propria esistenza. Autoritratto dell’artista da vecchio, il film racconta un viaggio articolato su due piani: nei luoghi del passato e in un labirinto mentale dove la dimensione onirica illumina le immagini della memoria. Uno dei film più catartici di Bergman. (rch)",
-   "still": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2023/04/Il-posto-delle-fragole-Smultronstallet-1957-Ingmar-Bergman-06.jpeg",
-   "fetched_at": "2026-12-27T00:38+01:00"
-  },
-  "https://bristol.popupcinema.18tickets.it/film/142476": {
-   "year": 2026,
-   "cast": "Antonio Albanese, Virginia Raffaele, Francesco Paolantoni, Biagio Izzo, Emilio Solfrizzi, Leo Gullotta, Marina Confalone, Nun... Trama Un chirurgo estetico che passa più tempo sui social che in corsia. Una primaria che si fa in quattro per i suoi pazienti e non molla mai. Un incidente con un camion che trasporta zampogne. Una regione che forse non esiste dove si trova l’ospedale più pazzo e umano del mondo. Il Sant’Onofrio Martire non è solo un policlinico ma un microcosmo coloratissimo popolato da infermieri che ballano lo Joropo, pazienti che fanno i medici, corsie dove si mangiano cotolette e pallotte cacio e ova. Info 96 min",
-   "plot": "Un chirurgo estetico che passa più tempo sui social che in corsia. Una primaria che si fa in quattro per i suoi pazienti e non molla mai. Un incidente con un camion che trasporta zampogne. Una regione che forse non esiste dove si trova l’ospedale più pazzo e umano del mondo. Il Sant’Onofrio Martire non è solo un policlinico ma un microcosmo coloratissimo popolato da infermieri che ballano lo Joropo, pazienti che fanno i medici, corsie dove si mangiano cotolette e pallotte cacio e ova.",
-   "genre": "Commedia",
-   "duration": 96,
-   "trailer": "https://www.youtube.com/watch?v=bRp3Zu8dhA4",
-   "poster": "https://cdn.18tickets.net/ccb/uploads/film/playbill/142476/standard_3947b59c-32b6-438d-a29f-7d2f15138029.jpg",
-   "fetched_at": "2026-12-29T14:28+01:00",
-   "wd_checked": true,
-   "country": "Italia"
-  },
-  "https://cinetecadibologna.it/programmazione/proiezione/the-social-il-prezzo-della-verita": {
-   "country": "USA",
-   "year": 2026,
-   "duration": 112,
-   "plot": "Seguito ideale di The Social Network di David Fincher, scritto sempre da Aaron Sorkin, qui anche dietro la macchina da presa. Racconta la storia dei Facebook Files, l’inchiesta di Jeff Horwitz che, grazie alla ‘talpa’ Frances Haugen, rivelò le ingerenze del social nella radicalizzazione politica di destra. “Il film è teso come una corda di violino, i tre attori principali (Mikey Madison/Haugen, Jeremy Allen White/Horwitz, Jeremy Strong/Zuckerberg, che viene rappresentato come un oligarca autistico e privo di scrupoli) sono eccezionali” (Alberto Crespi).",
-   "still": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/11/THE_SOCIAL-07685_r-1200x630.webp",
-   "fetched_at": "2026-12-27T00:38+01:00"
-  },
   "https://medica.popupcinema.18tickets.it/film/16820": {
    "year": 2012,
    "cast": "Lambert Wilson, Pauline Brunner, Michel Lerousseau, Céline Ronté, Lévanah Solomon, Jean Marc Pannetier, Christophe Lemoine, G... Trama Dopo la candidatura agli Oscar® Ernest e Celestine sono tornati per una nuova entusiasmante avventura: la loro amicizia unica e il loro amore per la musica li porteranno a scoprire mondi fantastici, in una storia poetica e commovente che affascinerà grandi e piccini. Per riparare il loro violino rotto, Ernest e Celestine iniziano un viaggio verso il lontano paese natale dell'orso, una terra magica dove da sempre si esibiscono i migliori musicisti del mondo e incredibili melodie riempiono l'aria di gioia. Al loro arrivo, i nostri eroi scoprono però una realtà completamente diversa: tutte le forme di musica sono state bandite! Ernest e Celestine non riescono proprio ad immaginare una vita senza musica. Insieme ai loro amici e a un misterioso fuorilegge mascherato, faranno di tutto per riportare la felicità nella Terra degli Orsi. Info 75 min",
@@ -6879,6 +6627,14 @@
    "fetched_at": "2026-12-29T00:47+01:00",
    "poster": "https://www.circuitocinemabologna.it/wp-content/uploads/3ggXqsIXgDM7IMntjSfmK4lAvKY-e1791978060366.webp"
   },
+  "https://cinetecadibologna.it/programmazione/proiezione/dune-parte-tre": {
+   "country": "USA, Canada",
+   "year": 2026,
+   "duration": 150,
+   "plot": "Conclusione mozzafiato dell’epica trilogia costruita da Denis Villeneuve intorno all’universo creato da Frank Herbert. Tratto dal secondo volume della saga, Dune – Parte Tre è ambientato quasi due decenni dopo che Paul Atreides ha preso il controllo dell’Impero. Mentre terrificanti nuove minacce emergono e il tradimento si annida in ogni ombra, Paul dovrà confrontarsi con il vero prezzo del potere e con i suoi effetti sul destino delle persone che ama. “Come artista, sento di essere riuscito a fare qualcosa che non ero riuscito a realizzare nei primi due film. C’è tensione, c’è un forte percorso emotivo di cui sono davvero soddisfatto. Da regista, sono contento di aver costruito questa progressione” (Denis Villeneuve).",
+   "still": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/11/Dune-Parte-Tre-1200x630.jpg",
+   "fetched_at": "2026-12-27T12:45+01:00"
+  },
   "https://www.circuitocinemabologna.it/film/dune-parte-tre": {
    "cast": "Timothée Chalamet, Zendaya, Jason Momoa, Florence Pugh, Rebecca Ferguson, Isaach De Bankolé, Charlotte Rampling, Anya Taylor Joy, Robert Pattinson, Javier Bardem, Nakoa Wolf Momoa, Josh Brolin",
    "country": "Stati Uniti",
@@ -6900,6 +6656,16 @@
    "still": "https://www.circuitocinemabologna.it/wp-content/uploads/NELLA-GIOIA-E-NEL-DOLORE_D3_ph-Stefania-Casellato_95A3862-p2-2-2.jpg",
    "fetched_at": "2026-12-29T14:28+01:00",
    "poster": "https://www.circuitocinemabologna.it/wp-content/uploads/NELLA-GIOIA-E-NEL-DOLORE_D3_ph-Stefania-Casellato_95A3862-p2-2-2.jpg"
+  },
+  "https://cinetecadibologna.it/programmazione/proiezione/fjord": {
+   "country": "Norvegia, Romania, Svezia, Finlandia, Danimarca, Francia",
+   "year": 2026,
+   "duration": 146,
+   "cast": "Renate Reinsve",
+   "plot": "“Famiglia evangelista dalla Romania alla Norvegia, causa lavoro. L’affidamento della prole (cinque bimbi, con un neonato) è tolto ai genitori (Stan e Reinsve), a causa di un livido sul volto della figlia adolescente: la loro educazione rigida (no a device e musica, sì a punizioni) non è adatta a un paese laico e progressista. Le destre protestano. Con il solito realismo lucido e sardonico Mungiu mette a paradossale processo una cultura subdola che, tramite la lingua della burocrazia, impone la propria verità” (Giulio Sangiorgio). Palma d’Oro a Cannes 2026, seconda per il regista rumeno diciassette anni dopo 4 mesi, 3 settimane, 2 giorni .",
+   "trailer": "https://www.youtube.com/watch?v=frg59VOungA",
+   "still": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/10/coverlg-1200x630.jpg",
+   "fetched_at": "2026-12-23T20:55+01:00"
   },
   "https://www.cinemateatrogalliera.it/calle-malaga": {
    "plot": "CALLE MALAGA di Maryam Touzani (Spagna | 2025) drammatico | durata 116 min. con Marta Etura, Carmen Maura, María Alfonsa Rosso, Miguel Garcés, Ahmed Boulane, Fouad Mnebhi, Sanae Regragui, Mohammed El Aouni, Ghali Errazqi, Tarik Gharbaoui, Youssef Imrani",
@@ -6949,6 +6715,18 @@
    "wd_checked": true,
    "country": "Stati Uniti d'America"
   },
+  "https://bristol.popupcinema.18tickets.it/film/142476": {
+   "year": 2026,
+   "cast": "Antonio Albanese, Virginia Raffaele, Francesco Paolantoni, Biagio Izzo, Emilio Solfrizzi, Leo Gullotta, Marina Confalone, Nun... Trama Un chirurgo estetico che passa più tempo sui social che in corsia. Una primaria che si fa in quattro per i suoi pazienti e non molla mai. Un incidente con un camion che trasporta zampogne. Una regione che forse non esiste dove si trova l’ospedale più pazzo e umano del mondo. Il Sant’Onofrio Martire non è solo un policlinico ma un microcosmo coloratissimo popolato da infermieri che ballano lo Joropo, pazienti che fanno i medici, corsie dove si mangiano cotolette e pallotte cacio e ova. Info 96 min",
+   "plot": "Un chirurgo estetico che passa più tempo sui social che in corsia. Una primaria che si fa in quattro per i suoi pazienti e non molla mai. Un incidente con un camion che trasporta zampogne. Una regione che forse non esiste dove si trova l’ospedale più pazzo e umano del mondo. Il Sant’Onofrio Martire non è solo un policlinico ma un microcosmo coloratissimo popolato da infermieri che ballano lo Joropo, pazienti che fanno i medici, corsie dove si mangiano cotolette e pallotte cacio e ova.",
+   "genre": "Commedia",
+   "duration": 96,
+   "trailer": "https://www.youtube.com/watch?v=bRp3Zu8dhA4",
+   "poster": "https://cdn.18tickets.net/ccb/uploads/film/playbill/142476/standard_3947b59c-32b6-438d-a29f-7d2f15138029.jpg",
+   "fetched_at": "2026-12-29T14:28+01:00",
+   "wd_checked": true,
+   "country": "Italia"
+  },
   "https://jolly.popupcinema.18tickets.it/film/138945": {
    "year": 2026,
    "cast": "Timothée Chalamet, Zendaya, Jason Momoa, Florence Pugh, Rebecca Ferguson, Isaach De Bankolé, Charlotte Rampling, Anya Taylor ... Trama Paul Atreides è diventato Imperatore dell’universo. Ma il suo dominio è minacciato dai numerosi nemici e pur avendo previsto questo futuro, Paul lo considera il meno distruttivo possibile per l’umanità. Sposato con la principessa Irulan ma innamorato di Chani, Paul non riesce ad avere figli a causa di un complotto delle Bene Gesserit. Intanto queste, insieme alla Gilda Spaziale e ai Tleilaxu, tramano per eliminarlo. Info 140 min",
@@ -6959,6 +6737,16 @@
    "poster": "https://cdn.18tickets.net/ccb/uploads/film/playbill/138945/standard_fd640acf-3eb3-4cdd-82fc-d14f1fa51995.jpg",
    "fetched_at": "2026-12-25T01:09+01:00",
    "wd_checked": true
+  },
+  "https://cinetecadibologna.it/programmazione/proiezione/un-talento-per-il-crimine": {
+   "country": "GB, Italia",
+   "year": 2026,
+   "duration": 105,
+   "cast": "Helen Mirren",
+   "plot": "Svizzera, 1995. Patricia Highsmith, celebre autrice del ciclo di romanzi dedicato all’antieroe criminale Tom Ripley, vive in isolamento tra le montagne. A raggiungerla da New York è Edward Ridgeway, giovane emissario della casa editrice, che ha l’incarico di convincerla a scrivere il capitolo finale della serie. Come il suo predecessore, misteriosamente scomparso, Edward si trova ad affrontare una donna combattiva e imprevedibile, capace di comprendere i lati più oscuri della natura umana. Nel frattempo, Edward incontra Clementine, una giovane newyorkese che spera di convincere la ricca zia Peggy a sbloccarle il fondo fiduciario. Tra i due scatta subito l’attrazione. Quando finalmente Highsmith accetta di scrivere il nuovo romanzo a condizione che Edward la aiuti a ideare l’omicidio perfetto, il confine tra autore, personaggio e realtà si fa sempre più sottile.",
+   "trailer": "https://www.youtube.com/watch?v=ZNHny9QvydQ",
+   "still": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/12/Un-talento-per-il-crimine-1200x630.jpg",
+   "fetched_at": "2026-12-23T13:14+01:00"
   },
   "https://medica.popupcinema.18tickets.it/film/117165": {
    "year": 2026,
@@ -7009,6 +6797,16 @@
    "plot": "Polifonico, pregevole pezzo d’epoca, dove le facce, gli accenti, le posture sono indicatori sociali o sentimentali (provincia francese, epoca Chirac) e le regole dell’attrazione portano affanno nelle vite di tutti. Un industriale che ha in spregio la cultura s’innamora di un’intellettuale, la sua guardia del corpo s’ingegna in ogni modo per sedurre una barista. C’è nell’aria un po’ dell’ultimo Resnais, Jaoui dirige gli intrecci con mano lieve e simmetrica, mentre il compianto e bravissimo Jean-Pierre Bacri dà al film il suo baricentro ironico e morale. (pcris)",
    "still": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/11/ob_09ccaa_gusto-1200x630.jpg",
    "fetched_at": "2026-12-29T00:47+01:00"
+  },
+  "https://cinetecadibologna.it/programmazione/proiezione/succedera-questa-notte": {
+   "country": "Italia, Francia, Spagna",
+   "year": 2026,
+   "duration": 103,
+   "cast": "Jasmine Trinca e Louis Garrel",
+   "plot": "Dopo il passaggio a Venezia 2026, arriva in sala il nuovo film del leone di Monteverde, protagonisti Louis Garrel e Jasmine Trinca. “Come spesso è capitato, un altro Moretti che non ci si aspettava. Un film d’amore caldo, travolgente, come di rado se ne sono visti in Italia. Le vicende parallele di un uomo e una donna lungo i decenni, il loro incrociarsi, sfiorarsi, l’impossibilità e il persistere dei legami. E su tutto lo scorrere del tempo, malinconico e struggente, i padri e i figli. Il film, di libertà e scioltezza assoluta, è tratto da alcuni racconti di Eshkol Nevo, ma ricorda la leggerezza fulminea dei Sillabari di Parise. [...] Il sentimento pervade ogni inquadratura e il sottotono si apre a momenti lirici, visionari” (Emiliano Morreale).",
+   "trailer": "https://www.youtube.com/watch?v=f4z6pq2tCjM",
+   "still": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/11/SuccederA020notte20film-1200x630.webp",
+   "fetched_at": "2026-12-29T14:28+01:00"
   },
   "https://www.circuitocinemabologna.it/film/un-talento-per-il-crimine-a-talent-for-murder-v-o": {
    "cast": "Helen Mirren, Alden Ehrenreich, Olivia Cooke, Juliet Stevenson, James Faulkner, Brid Brennan, Maddalena Vallecchi Williams, Nikolai Selikovsky, Luca Ferrini, Norbert Ortner, Alma Leiberg, Enrico Mutti",
@@ -7271,7 +7069,7 @@
    "duration": 103,
    "plot": "La satira esuberante di una Hollywood travolta dal sonoro, la torrenziale celebrazione dello slancio amoroso, l’energia comica che incrocia e si risolve nella perfetta stilizzazione coreografica. L’idea stessa del musical, nel fuggevole apogeo della sua felicità. È davvero il film dei magici accordi: di Stanley Donen e Gene Kelly, di una formidabile coppia di sceneggiatori come Betty Comden e Adolph Green, di un produttore di straordinario talento come Arthur Freed. La squadra che ha consegnato il musical americano all’eternità. (pcris) Musical. Dai 6 anni in su",
    "still": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2022/06/03-donen-1952-a-colore-SINGIN-IN-THE-RAIN-013-1000043331.jpg",
-   "fetched_at": "2026-12-23T04:18+01:00"
+   "fetched_at": "2026-12-30T04:29+01:00"
   },
   "https://www.cinemateatrogalliera.it/behemoth-una-vita-da-ricomporre": {
    "country": "U.S.A.",
@@ -7340,7 +7138,7 @@
    "duration": 98,
    "plot": "Sembrava un lavoro sporco, ma semplice. Poi tutto cominciò ad andare per il verso sbagliato, e la neve del Minnesota si macchiò di sangue. I Coen giocano nel proprio backyard, in una provincia di cui sanno usare, impassibili, implacabili, ogni sfumatura di disperazione, limite intellettuale, goffa tenerezza. Grandi personaggi, giustissimi attori: il venditore William H. Macy, agonizzante nell’intrico di bugie che la sua mente non è più in grado di dominare, Steve Buscemi, tragico fool , e lei, la poliziotta incinta Frances McDormand (primo Oscar), la cui mente funziona invece benissimo. Benissimo e invano. “I Coen prendono atto che ci sono stati Twin Peaks e Tarantino” (Mereghetti), ma il nocciolo è tutto loro, più scespiriano che postmoderno. (pcris)",
    "still": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2022/10/fargo-1.jpg",
-   "fetched_at": "2026-12-23T04:18+01:00"
+   "fetched_at": "2026-12-30T04:29+01:00"
   },
   "https://www.cinemateatrogalliera.it/fjord": {
    "country": "Norvegia, Romania, Svezia, Finlandia, Danimarca, Francia",
@@ -7646,6 +7444,38 @@
    "plot": "Uscito da Regina Coeli, Pasquale Baudaffi cerca lavoro con l’aiuto del cugino, impiegato all’ufficio di collocamento, ma dal garage alla fabbrica ogni tentativo si rivela inesorabilmente fallimentare. Luciano Salce costruisce il film attorno alla figura farsesca di Lino Banfi. Successo popolare all’epoca, ha una struttura episodica che si configura come una “sorta di omaggio alla comicità del mondo dell’avanspettacolo” (Marco Giusti). Ma “ritmi e meccanismi di alcune sequenze sono irresistibili” (il Mereghetti).",
    "still": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/12/image-w1280-40-1200x630.jpg",
    "fetched_at": "2026-12-29T00:47+01:00"
+  },
+  "https://cinetecadibologna.it/programmazione/proiezione/le-stagioni-del-cuore": {
+   "country": "USA",
+   "year": 1984,
+   "duration": 112,
+   "plot": "Tra John Malkovich e il cinema è colpo di fulmine. Al suo (vero) debutto sul grande schermo (prima c’è un’apparizione non accreditata in Un matrimonio di Altman) entra nella cinquina degli Oscar per il miglior attore non protagonista. Stringono l’ambita statuetta Robert Benton per la sceneggiatura e Sally Field, per il ruolo di Edna, vedova al centro di questo dramma ambientato nel Texas rurale della Grande Depressione. Malkovich è il cognato cieco, veterano della Prima guerra mondiale, che l’aiuta a difendere la sua terra dall’uomo e dalla natura.",
+   "still": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/12/MV5BYTU5YzE3ZTUtNWFmZi00ODViLTlhYmEtODg2N2JmNDczODJkXkEyXkFqcGc@._V1_-1200x630.jpg",
+   "fetched_at": "2026-12-30T04:29+01:00"
+  },
+  "https://cinetecadibologna.it/programmazione/proiezione/cento-e-una-notte": {
+   "country": "Francia, GB",
+   "year": 1995,
+   "duration": 101,
+   "plot": "“Varda si affranca progressivamente dalle regole della verosimiglianza per realizzare film incantati e spiazzanti, anche a rischio di scontentare. È ciò che accade con Cento e una notte , nato come commissione statale per celebrare il centenario della nascita del cinema. […] Provocazione euristica al buon senso, schiaffo al ciné de papa , è un festival di sketch brillanti senza un filo conduttore, un’opera provocatoria e gioiosa, che celebra con inventiva e maestria i mondi dell’illusione. […] Oggi il film non solo è invecchiato bene, ma la sua stravaganza e il suo umorismo devastante ne fanno un manifesto contro i presunti custodi della verità cinematografica e un appello ai giovani registi perché inventino il futuro del cinema”. (Laure Adler)",
+   "still": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/10/cento-e-una-notte-1200x630.webp",
+   "fetched_at": "2026-12-30T04:29+01:00"
+  },
+  "https://cinetecadibologna.it/programmazione/proiezione/crocevia-della-morte": {
+   "country": "USA",
+   "year": 1990,
+   "duration": 115,
+   "plot": "Nell’America del proibizionismo, il consigliere di un boss irlandese si muove tra bande rivali, tradimenti e ambigue alleanze, cercando di sopravvivere a una sanguinosa guerra per il potere. I Coen in versione neo-classica rileggono la tradizione del gangster movie attraverso una straordinaria elaborazione visiva (attenzione alla foggia dei cappelli) e una scrittura densa di sottigliezze. Frances McDormand, in un ruolo marginale ma gustoso (è la segretaria del sindaco), dimostra già la dote inimitabile di dare personalità anche ai personaggi minori.",
+   "still": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/12/MV5BMDRhN2Y2OGYtMGJkZC00M2JkLTkyYmUtZWI2ZTg5NDRjODI0XkEyXkFqcGc@._V1_FMjpg_UX1000_-1000x630.jpg",
+   "fetched_at": "2026-12-30T04:29+01:00"
+  },
+  "https://cinetecadibologna.it/programmazione/proiezione/la-casa-dalle-finestre-che-ridono": {
+   "country": "Italia",
+   "year": 1976,
+   "duration": 110,
+   "plot": "“Un lato fantastico e fiabesco è presente anche nella provincia padana, e Avati ammette l’influenza diretta delle storie di campagna. Si sa, infatti, come ogni luogo a contatto con la natura possieda una spiccata tendenza a mettersi in contatto con l’irrazionale e a perpetuare leggende folkloriche. Ebbene, La casa dalle finestre che ridono ottiene di esibire le radici un po’ nordiche del terrore padano attraverso l’articolazione di codici desunti dal mondo angloamericano. La villa di campagna viene trattata visivamente alla stessa stregua di un castello infestato”. (Roy Menarini)",
+   "still": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2023/06/Finestra_che_ride.jpg",
+   "fetched_at": "2026-12-30T04:29+01:00"
   },
   "https://www.circuitocinemabologna.it/film/hexe": {
    "cast": "Hailee Steinfeld, Rashida Jones, Tracey Ullman, Stephen Fry, Jodie Foster, Walton Goggins, Alan Tudyk, Emilie Claire Barlow",
