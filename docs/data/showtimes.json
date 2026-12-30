@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-30T04:29+01:00",
+ "generated_at": "2026-12-30T13:46+01:00",
  "sources": {
   "ccb": {
    "ok": true,
-   "count": 161
+   "count": 162
   },
   "cineteca": {
    "ok": true,
@@ -11,7 +11,7 @@
   },
   "popup": {
    "ok": true,
-   "count": 118
+   "count": 117
   },
   "galliera": {
    "ok": true,
@@ -129,47 +129,6 @@
   }
  ],
  "shows": [
-  {
-   "cinema": "medica",
-   "sala": null,
-   "title": "Ernest e celestine - L’avventura delle 7 note",
-   "director": "Jean Christophe Roger, Julien Chheng",
-   "start": "2026-12-30T10:00+01:00",
-   "vos": false,
-   "tags": [],
-   "buy": "https://medica.popupcinema.18tickets.it/film/16820/149b3e72-095a-49c9-9d82-17eaf16e8f4f#theater-init",
-   "info": "https://medica.popupcinema.18tickets.it/film/16820",
-   "image": "https://cdn.18tickets.net/ccb/uploads/film/playbill/16820/standard_d42b147d-814f-452c-9ccb-06fbccc0e1d9.jpg",
-   "film": "https://medica.popupcinema.18tickets.it/film/16820"
-  },
-  {
-   "cinema": "jolly",
-   "sala": null,
-   "title": "The debut - La grande occasione",
-   "director": "Jesse Eisenberg",
-   "start": "2026-12-30T10:30+01:00",
-   "vos": true,
-   "tags": [
-    "In anteprima"
-   ],
-   "buy": "https://jolly.popupcinema.18tickets.it/film/142608/f198211c-e1eb-4e18-b370-202a385fb2bd#theater-init",
-   "info": "https://jolly.popupcinema.18tickets.it/film/142608",
-   "image": "https://cdn.18tickets.net/ccb/uploads/film/playbill/142608/standard_531863df-c51c-4680-acb6-4e1f20e4e71c.jpg",
-   "film": "https://jolly.popupcinema.18tickets.it/film/142608"
-  },
-  {
-   "cinema": "medica",
-   "sala": null,
-   "title": "La quercia e i suoi abitanti (La chene)",
-   "director": "Michel Seydoux, Laurent Charbonnier",
-   "start": "2026-12-30T11:30+01:00",
-   "vos": false,
-   "tags": [],
-   "buy": "https://medica.popupcinema.18tickets.it/film/22106/391fc681-0ff4-47d0-bd2a-9b5741c85d47#theater-init",
-   "info": "https://medica.popupcinema.18tickets.it/film/22106",
-   "image": "https://cdn.18tickets.net/ccb/uploads/film/playbill/22106/standard_85546585-9b07-4a23-9a69-1b6f09da26cd.jpg",
-   "film": "https://medica.popupcinema.18tickets.it/film/22106"
-  },
   {
    "cinema": "arlecchino",
    "sala": null,
@@ -1467,6 +1426,21 @@
    "info": "https://medica.popupcinema.18tickets.it/film/117198",
    "image": "https://cdn.18tickets.net/ccb/uploads/film/playbill/117198/standard_5329d09e-f352-4896-a4be-ff2d36a6ce71.jpg",
    "film": "https://medica.popupcinema.18tickets.it/film/117198"
+  },
+  {
+   "cinema": "odeon",
+   "sala": "Sala D",
+   "title": "La Bola Negra",
+   "director": "Javier Ambrossi, Javier Calvo",
+   "start": "2026-12-31T20:45+01:00",
+   "vos": true,
+   "tags": [
+    "Anteprima"
+   ],
+   "buy": "https://odeon.ccb.18tickets.it/film/la-bola-negra_2026/890811#sala",
+   "info": "https://www.circuitocinemabologna.it/film/la-bola-negra/",
+   "image": "https://www.circuitocinemabologna.it/wp-content/uploads/bDsmYvrzto7xrEwqDpLC3SPhn9A.jpg",
+   "film": "https://www.circuitocinemabologna.it/film/la-bola-negra"
   },
   {
    "cinema": "odeon",
@@ -6470,6 +6444,38 @@
    "film": "https://www.circuitocinemabologna.it/film/il-grido-i-settecento-giorni-di-gaza"
   },
   {
+   "cinema": "arlecchino",
+   "sala": null,
+   "title": "River",
+   "director": "Joshua Giuliano",
+   "start": "2027-01-15T21:45+01:00",
+   "vos": true,
+   "tags": [
+    "In anteprima",
+    "V.m. 14"
+   ],
+   "buy": "https://arlecchino.popupcinema.18tickets.it/film/144720/fabbbdba-ccb9-4244-a2b9-1b8a2579a1c1#theater-init",
+   "info": "https://arlecchino.popupcinema.18tickets.it/film/144720",
+   "image": "https://cdn.18tickets.net/ccb/uploads/film/playbill/144720/standard_76a5eaba-b164-4bbd-91d4-1b38f56f04b6.jpg",
+   "film": "https://arlecchino.popupcinema.18tickets.it/film/144720"
+  },
+  {
+   "cinema": "arlecchino",
+   "sala": null,
+   "title": "River",
+   "director": "Joshua Giuliano",
+   "start": "2027-01-16T21:45+01:00",
+   "vos": true,
+   "tags": [
+    "In anteprima",
+    "V.m. 14"
+   ],
+   "buy": "https://arlecchino.popupcinema.18tickets.it/film/144720/aac15ea0-481e-40b1-9996-61979f038c7b#theater-init",
+   "info": "https://arlecchino.popupcinema.18tickets.it/film/144720",
+   "image": "https://cdn.18tickets.net/ccb/uploads/film/playbill/144720/standard_76a5eaba-b164-4bbd-91d4-1b38f56f04b6.jpg",
+   "film": "https://arlecchino.popupcinema.18tickets.it/film/144720"
+  },
+  {
    "cinema": "galliera",
    "sala": null,
    "title": "Mad max: Fury road – Black & chrome edition",
@@ -6515,37 +6521,6 @@
   }
  ],
  "films": {
-  "https://medica.popupcinema.18tickets.it/film/16820": {
-   "year": 2012,
-   "cast": "Lambert Wilson, Pauline Brunner, Michel Lerousseau, Céline Ronté, Lévanah Solomon, Jean Marc Pannetier, Christophe Lemoine, G... Trama Dopo la candidatura agli Oscar® Ernest e Celestine sono tornati per una nuova entusiasmante avventura: la loro amicizia unica e il loro amore per la musica li porteranno a scoprire mondi fantastici, in una storia poetica e commovente che affascinerà grandi e piccini. Per riparare il loro violino rotto, Ernest e Celestine iniziano un viaggio verso il lontano paese natale dell'orso, una terra magica dove da sempre si esibiscono i migliori musicisti del mondo e incredibili melodie riempiono l'aria di gioia. Al loro arrivo, i nostri eroi scoprono però una realtà completamente diversa: tutte le forme di musica sono state bandite! Ernest e Celestine non riescono proprio ad immaginare una vita senza musica. Insieme ai loro amici e a un misterioso fuorilegge mascherato, faranno di tutto per riportare la felicità nella Terra degli Orsi. Info 75 min",
-   "plot": "Dopo la candidatura agli Oscar® Ernest e Celestine sono tornati per una nuova entusiasmante avventura: la loro amicizia unica e il loro amore per la musica li porteranno a scoprire mondi fantastici, in una storia poetica e commovente che affascinerà grandi e piccini. Per riparare il loro violino rotto, Ernest e Celestine iniziano un viaggio verso il lontano paese natale dell'orso, una terra magica dove da sempre si esibiscono i migliori musicisti del mondo e incredibili melodie riempiono l'aria di gioia. Al loro arrivo, i nostri eroi scoprono però una realtà completamente diversa: tutte le forme di musica sono state bandite! Ernest e Celestine non riescono proprio ad immaginare una vita senza musica. Insieme ai loro amici e a un misterioso fuorilegge mascherato, faranno di tutto per riportare la felicità nella Terra degli Orsi.",
-   "genre": "Animazione, Famiglia",
-   "duration": 75,
-   "trailer": "https://www.youtube.com/watch?v=KUUDd4Oqj4w",
-   "poster": "https://cdn.18tickets.net/ccb/uploads/film/playbill/16820/standard_d42b147d-814f-452c-9ccb-06fbccc0e1d9.jpg",
-   "fetched_at": "2026-12-24T20:57+01:00",
-   "wd_checked": true
-  },
-  "https://jolly.popupcinema.18tickets.it/film/142608": {
-   "year": 2026,
-   "cast": "Julianne Moore, Paul Giamatti, Halle Bailey, Colton Ryan, Eldar İsgəndərov, K. Todd Freeman, Susan Blommaert, Jesse Eisenber... Trama Mona Friedman è una donna timida e riservata, abituata a una vita tranquilla. Tutto cambia quando viene scelta per entrare in una compagnia teatrale amatoriale. Spinta da un regista deciso a far emergere il suo talento, Mona scoprirà una passione inaspettata per la recitazione, trasformandosi in un'attrice determinata a difendere il proprio ruolo e la propria visione artistica. Info 106 min",
-   "plot": "Mona Friedman è una donna timida e riservata, abituata a una vita tranquilla. Tutto cambia quando viene scelta per entrare in una compagnia teatrale amatoriale. Spinta da un regista deciso a far emergere il suo talento, Mona scoprirà una passione inaspettata per la recitazione, trasformandosi in un'attrice determinata a difendere il proprio ruolo e la propria visione artistica.",
-   "genre": "Commedia, Musica, Dramma",
-   "duration": 106,
-   "trailer": "https://www.youtube.com/watch?v=UpLX64oyWqU",
-   "poster": "https://cdn.18tickets.net/ccb/uploads/film/playbill/142608/standard_531863df-c51c-4680-acb6-4e1f20e4e71c.jpg",
-   "fetched_at": "2026-12-29T14:28+01:00",
-   "wd_checked": true
-  },
-  "https://medica.popupcinema.18tickets.it/film/22106": {
-   "plot": "C’era una volta e c’è tuttora… una grande quercia, vecchia ben 210 anni, diventata pilastro e punto di riferimento per un intero microuniverso di piccoli abitanti. Qui, lo scoiattolo raccoglie le sue provviste, le formiche edificano i loro regni e il topo selvatico trova riparo dal famelico rapace. Loro e molti altri sono i teneri protagonisti di una vibrante avventura per tutta la famiglia, una emozionante ode alla vita in cui la natura racconta se stessa: la propria bellezza, le proprie sfide e le splendide giornate di sole che sempre seguono i più violenti acquazzoni.",
-   "genre": "Documentario",
-   "duration": 80,
-   "poster": "https://cdn.18tickets.net/ccb/uploads/film/playbill/22106/standard_85546585-9b07-4a23-9a69-1b6f09da26cd.jpg",
-   "fetched_at": "2026-12-24T20:57+01:00",
-   "wd_checked": true,
-   "country": "Francia"
-  },
   "https://arlecchino.popupcinema.18tickets.it/film/142575": {
    "year": 2026,
    "cast": "Dwayne Johnson, Kevin Hart, Jack Black, Karen Gillan, Alex Wolff, Morgan Turner, Madison Iseman, Ser'darius Blain, Brittany O... Trama DOPO ESSERE SOPRAVVISSUTI ALLE GIUNGLE DI JUMANJI, I PROTAGONISTI AFFRONTANO UNA MINACCIA ANCORA PIÙ GRANDE: IL GIOCO RIESCE A LIBERARSI DALLA CONSOLE. Info 121 min",
@@ -6602,7 +6577,7 @@
    "plot": "Leggendo i racconti di Eshkol Nevo quello che mi ha colpito subito è stata la precisione con cui sono descritte le relazioni e la profondità dei sentimenti. Sono storie che parlano di amori, incontri e abbandoni, ma anche di genitori e figli adulti e di tutti quei legami che ci accompagnano, in modo più o meno silenzioso, per tutta la vita. L’unità di temi e la carica emotiva che da lettore avevo percepito nei racconti mi hanno spinto a immaginare che se ne potesse trarre un film, costruire una trama unitaria. Con le sceneggiatrici Federica Pontremoli e Valia Santella abbiamo iniziato a selezionare i racconti che ci avevano maggiormente colpito. Da alcuni abbiamo preso una relazione, da altri dei personaggi, ma in qualche caso abbiamo tenuto solo un’immagine. Oltre all’intensità dei sentimenti, nei racconti è molto forte il senso del tempo e delle occasioni. Da questo è nata la voglia di raccontare una storia d’amore, ma una storia d’amore in cui una donna e un uomo si incontrano sempre nel momento sbagliato. A guidare i personaggi c’è il desiderio di una nuova occasione, c’è la volontà di credere nel fatto che la vita ci offra sempre un’altra possibilità, che ci sia sempre un tempo in cui le cose possano ancora accadere. Che arrivi sempre il momento in cui succederà.",
    "trailer": "https://www.youtube.com/watch?v=f4z6pq2tCjM",
    "still": "https://www.circuitocinemabologna.it/wp-content/uploads/8_SQN1_86531-e1796908100641.jpg",
-   "fetched_at": "2026-12-23T13:14+01:00",
+   "fetched_at": "2026-12-30T13:46+01:00",
    "poster": "https://www.circuitocinemabologna.it/wp-content/uploads/8_SQN1_86531-e1796908100641.jpg"
   },
   "https://www.circuitocinemabologna.it/film/salute": {
@@ -6746,7 +6721,7 @@
    "plot": "Svizzera, 1995. Patricia Highsmith, celebre autrice del ciclo di romanzi dedicato all’antieroe criminale Tom Ripley, vive in isolamento tra le montagne. A raggiungerla da New York è Edward Ridgeway, giovane emissario della casa editrice, che ha l’incarico di convincerla a scrivere il capitolo finale della serie. Come il suo predecessore, misteriosamente scomparso, Edward si trova ad affrontare una donna combattiva e imprevedibile, capace di comprendere i lati più oscuri della natura umana. Nel frattempo, Edward incontra Clementine, una giovane newyorkese che spera di convincere la ricca zia Peggy a sbloccarle il fondo fiduciario. Tra i due scatta subito l’attrazione. Quando finalmente Highsmith accetta di scrivere il nuovo romanzo a condizione che Edward la aiuti a ideare l’omicidio perfetto, il confine tra autore, personaggio e realtà si fa sempre più sottile.",
    "trailer": "https://www.youtube.com/watch?v=ZNHny9QvydQ",
    "still": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/12/Un-talento-per-il-crimine-1200x630.jpg",
-   "fetched_at": "2026-12-23T13:14+01:00"
+   "fetched_at": "2026-12-30T13:46+01:00"
   },
   "https://medica.popupcinema.18tickets.it/film/117165": {
    "year": 2026,
@@ -7507,6 +7482,16 @@
    "still": "https://www.circuitocinemabologna.it/wp-content/uploads/1769436373148-e1798105416203.jpg",
    "fetched_at": "2026-12-29T22:11+01:00",
    "poster": "https://www.circuitocinemabologna.it/wp-content/uploads/1769436373148-e1798105416203.jpg"
+  },
+  "https://arlecchino.popupcinema.18tickets.it/film/144720": {
+   "year": 2026,
+   "cast": "Jane Levy, Jessica Rothe, Max Mattern, Dane Di Liegro, Mickey Dolan, Addison Smith, Aubree Liscotti, Westley Bator, Josh Nunc... Trama Tre fratelli – Lucy, Carla e Drew – si ritrovano dopo la morte del padre per disperderne le ceneri. Quando raggiungono in barca il suo posto preferito, lungo un fiume isolato, il motore si ferma, è già buio e i telefoni non prendono. Sulla riva, una figura mascherata li osserva. Quello che doveva essere un ultimo saluto diventa una lotta per la sopravvivenza. Dai produttori di Backrooms e Obsession, arriva una nuova, viscerale visione slasher, un folgorante e terrificante esordio firmato dalla nuova voce del cinema horror Joshua Giuliano. Info 92 min",
+   "plot": "Tre fratelli – Lucy, Carla e Drew – si ritrovano dopo la morte del padre per disperderne le ceneri. Quando raggiungono in barca il suo posto preferito, lungo un fiume isolato, il motore si ferma, è già buio e i telefoni non prendono. Sulla riva, una figura mascherata li osserva. Quello che doveva essere un ultimo saluto diventa una lotta per la sopravvivenza. Dai produttori di Backrooms e Obsession, arriva una nuova, viscerale visione slasher, un folgorante e terrificante esordio firmato dalla nuova voce del cinema horror Joshua Giuliano.",
+   "genre": "Horror, Thriller",
+   "duration": 92,
+   "poster": "https://cdn.18tickets.net/ccb/uploads/film/playbill/144720/standard_76a5eaba-b164-4bbd-91d4-1b38f56f04b6.jpg",
+   "fetched_at": "2026-12-30T13:46+01:00",
+   "wd_checked": true
   },
   "https://www.cinemateatrogalliera.it/mad-max-fury-road-black-chrome-edition": {
    "country": "USA, Australia",
