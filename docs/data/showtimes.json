@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T22:18+01:00",
+ "generated_at": "2027-01-02T04:24+01:00",
  "sources": {
   "ccb": {
    "ok": true,
@@ -7,15 +7,15 @@
   },
   "cineteca": {
    "ok": true,
-   "count": 124
+   "count": 110
   },
   "popup": {
    "ok": true,
-   "count": 77
+   "count": 74
   },
   "galliera": {
    "ok": true,
-   "count": 23
+   "count": 21
   }
  },
  "cinemas": [
@@ -129,378 +129,6 @@
   }
  ],
  "shows": [
-  {
-   "cinema": "lumiere",
-   "sala": "Sala DAMSLab",
-   "title": "Werwulf",
-   "director": "Robert Eggers",
-   "start": "2027-01-01T15:00+01:00",
-   "vos": true,
-   "tags": [
-    "Prima visione"
-   ],
-   "ita": false,
-   "buy": null,
-   "info": "https://cinetecadibologna.it/programmazione/proiezione/werwulf/?repeat=24364",
-   "image": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/12/Werwulf.jpg",
-   "film": "https://cinetecadibologna.it/programmazione/proiezione/werwulf"
-  },
-  {
-   "cinema": "lumiere",
-   "sala": "Sala Scorsese",
-   "title": "Rocky sono io",
-   "director": "Peter Farrelly",
-   "start": "2027-01-01T15:15+01:00",
-   "vos": true,
-   "tags": [
-    "Prima visione"
-   ],
-   "ita": false,
-   "buy": null,
-   "info": "https://cinetecadibologna.it/programmazione/proiezione/rocky-sono-io/?repeat=24389",
-   "image": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/11/i-play-rocky_still-2-2-scaled.webp",
-   "film": "https://cinetecadibologna.it/programmazione/proiezione/rocky-sono-io"
-  },
-  {
-   "cinema": "modernissimo",
-   "sala": null,
-   "title": "Cantando sotto la pioggia",
-   "director": "Stanley Donen e Gene Kelly",
-   "start": "2027-01-01T15:30+01:00",
-   "vos": false,
-   "tags": [
-    "Schermi e Lavagne"
-   ],
-   "ita": false,
-   "buy": null,
-   "info": "https://cinetecadibologna.it/programmazione/proiezione/8649/?repeat=24159",
-   "image": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2022/06/03-donen-1952-a-colore-SINGIN-IN-THE-RAIN-013-1000043331.jpg",
-   "film": "https://cinetecadibologna.it/programmazione/proiezione/8649"
-  },
-  {
-   "cinema": "lumiere",
-   "sala": "Sala Mastroianni",
-   "title": "Dune – Parte tre",
-   "director": "Denis Villeneuve",
-   "start": "2027-01-01T15:45+01:00",
-   "vos": true,
-   "tags": [
-    "Prima visione",
-    "Proiezione in pellicola",
-    "Proiezione in 70mm."
-   ],
-   "ita": false,
-   "buy": null,
-   "info": "https://cinetecadibologna.it/programmazione/proiezione/dune-parte-tre/?repeat=24413",
-   "image": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/11/Dune-Parte-Tre.jpg",
-   "film": "https://cinetecadibologna.it/programmazione/proiezione/dune-parte-tre"
-  },
-  {
-   "cinema": "cervi",
-   "sala": null,
-   "title": "Fjord",
-   "director": "Cristian Mungiu",
-   "start": "2027-01-01T16:00+01:00",
-   "vos": true,
-   "tags": [
-    "Prima visione"
-   ],
-   "ita": false,
-   "buy": null,
-   "info": "https://cinetecadibologna.it/programmazione/proiezione/fjord/?repeat=24433",
-   "image": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/10/coverlg.jpg",
-   "film": "https://cinetecadibologna.it/programmazione/proiezione/fjord"
-  },
-  {
-   "cinema": "galliera",
-   "sala": null,
-   "title": "Behemoth!",
-   "director": "Tony Gilroy",
-   "start": "2027-01-01T16:00+01:00",
-   "vos": false,
-   "tags": [],
-   "buy": "https://linktr.ee/Galliera_Prenotazioni",
-   "info": "https://www.cinemateatrogalliera.it/behemoth-una-vita-da-ricomporre/",
-   "image": null,
-   "film": "https://www.cinemateatrogalliera.it/behemoth-una-vita-da-ricomporre"
-  },
-  {
-   "cinema": "lumiere",
-   "sala": "Sala DAMSLab",
-   "title": "Rocky sono io",
-   "director": "Peter Farrelly",
-   "start": "2027-01-01T17:15+01:00",
-   "vos": true,
-   "tags": [
-    "Prima visione"
-   ],
-   "ita": false,
-   "buy": null,
-   "info": "https://cinetecadibologna.it/programmazione/proiezione/rocky-sono-io/?repeat=24390",
-   "image": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/11/i-play-rocky_still-2-2-scaled.webp",
-   "film": "https://cinetecadibologna.it/programmazione/proiezione/rocky-sono-io"
-  },
-  {
-   "cinema": "modernissimo",
-   "sala": null,
-   "title": "Amarcord",
-   "director": "Federico Fellini",
-   "start": "2027-01-01T17:30+01:00",
-   "vos": false,
-   "tags": [
-    "Fellini 8½"
-   ],
-   "ita": true,
-   "buy": null,
-   "info": "https://cinetecadibologna.it/programmazione/proiezione/amarcord/?repeat=24160",
-   "image": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2020/01/amarcord-sito-gradisca.jpg",
-   "film": "https://cinetecadibologna.it/programmazione/proiezione/amarcord"
-  },
-  {
-   "cinema": "lumiere",
-   "sala": "Sala Scorsese",
-   "title": "Werwulf",
-   "director": "Robert Eggers",
-   "start": "2027-01-01T17:45+01:00",
-   "vos": true,
-   "tags": [
-    "Prima visione"
-   ],
-   "ita": false,
-   "buy": null,
-   "info": "https://cinetecadibologna.it/programmazione/proiezione/werwulf/?repeat=24365",
-   "image": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/12/Werwulf.jpg",
-   "film": "https://cinetecadibologna.it/programmazione/proiezione/werwulf"
-  },
-  {
-   "cinema": "galliera",
-   "sala": null,
-   "title": "Il caso marie-Claire",
-   "director": "Lauriane Escaffre e Yvo Muller",
-   "start": "2027-01-01T18:30+01:00",
-   "vos": false,
-   "tags": [],
-   "buy": "https://linktr.ee/Galliera_Prenotazioni",
-   "info": "https://www.cinemateatrogalliera.it/il-caso-marie-claire/",
-   "image": null,
-   "film": "https://www.cinemateatrogalliera.it/il-caso-marie-claire"
-  },
-  {
-   "cinema": "cervi",
-   "sala": null,
-   "title": "Fjord",
-   "director": "Cristian Mungiu",
-   "start": "2027-01-01T18:45+01:00",
-   "vos": true,
-   "tags": [
-    "Prima visione"
-   ],
-   "ita": false,
-   "buy": null,
-   "info": "https://cinetecadibologna.it/programmazione/proiezione/fjord/?repeat=24434",
-   "image": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/10/coverlg.jpg",
-   "film": "https://cinetecadibologna.it/programmazione/proiezione/fjord"
-  },
-  {
-   "cinema": "lumiere",
-   "sala": "Sala Mastroianni",
-   "title": "Dune – Parte tre",
-   "director": "Denis Villeneuve",
-   "start": "2027-01-01T18:45+01:00",
-   "vos": true,
-   "tags": [
-    "Prima visione",
-    "Proiezione in pellicola",
-    "Proiezione in 70mm."
-   ],
-   "ita": false,
-   "buy": null,
-   "info": "https://cinetecadibologna.it/programmazione/proiezione/dune-parte-tre/?repeat=24414",
-   "image": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/11/Dune-Parte-Tre.jpg",
-   "film": "https://cinetecadibologna.it/programmazione/proiezione/dune-parte-tre"
-  },
-  {
-   "cinema": "lumiere",
-   "sala": "Sala DAMSLab",
-   "title": "Werwulf",
-   "director": "Robert Eggers",
-   "start": "2027-01-01T19:45+01:00",
-   "vos": true,
-   "tags": [
-    "Prima visione"
-   ],
-   "ita": false,
-   "buy": null,
-   "info": "https://cinetecadibologna.it/programmazione/proiezione/werwulf/?repeat=24366",
-   "image": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/12/Werwulf.jpg",
-   "film": "https://cinetecadibologna.it/programmazione/proiezione/werwulf"
-  },
-  {
-   "cinema": "modernissimo",
-   "sala": null,
-   "title": "Fargo",
-   "director": "Joel e Ethan Coen",
-   "start": "2027-01-01T19:45+01:00",
-   "vos": true,
-   "tags": [],
-   "ita": false,
-   "buy": null,
-   "info": "https://cinetecadibologna.it/programmazione/proiezione/fargo/?repeat=24162",
-   "image": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2022/10/fargo-1.jpg",
-   "film": "https://cinetecadibologna.it/programmazione/proiezione/fargo"
-  },
-  {
-   "cinema": "lumiere",
-   "sala": "Sala Scorsese",
-   "title": "Rocky sono io",
-   "director": "Peter Farrelly",
-   "start": "2027-01-01T20:00+01:00",
-   "vos": true,
-   "tags": [
-    "Prima visione"
-   ],
-   "ita": false,
-   "buy": null,
-   "info": "https://cinetecadibologna.it/programmazione/proiezione/rocky-sono-io/?repeat=24391",
-   "image": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/11/i-play-rocky_still-2-2-scaled.webp",
-   "film": "https://cinetecadibologna.it/programmazione/proiezione/rocky-sono-io"
-  },
-  {
-   "cinema": "galliera",
-   "sala": null,
-   "title": "Fjord",
-   "director": "Cristian Mungiu",
-   "start": "2027-01-01T21:00+01:00",
-   "vos": false,
-   "tags": [],
-   "buy": "https://linktr.ee/Galliera_Prenotazioni",
-   "info": "https://www.cinemateatrogalliera.it/fjord/",
-   "image": null,
-   "film": "https://www.cinemateatrogalliera.it/fjord"
-  },
-  {
-   "cinema": "bristol",
-   "sala": null,
-   "title": "Salute!",
-   "director": "Riccardo Milani",
-   "start": "2027-01-01T21:30+01:00",
-   "vos": false,
-   "tags": [],
-   "buy": "https://bristol.popupcinema.18tickets.it/film/142476/505500ee-b866-405f-a1f0-94e64b0bdd95#theater-init",
-   "info": "https://bristol.popupcinema.18tickets.it/film/142476",
-   "image": "https://cdn.18tickets.net/ccb/uploads/film/playbill/142476/standard_3947b59c-32b6-438d-a29f-7d2f15138029.jpg",
-   "film": "https://bristol.popupcinema.18tickets.it/film/142476"
-  },
-  {
-   "cinema": "cervi",
-   "sala": null,
-   "title": "Fjord",
-   "director": "Cristian Mungiu",
-   "start": "2027-01-01T21:30+01:00",
-   "vos": true,
-   "tags": [
-    "Prima visione"
-   ],
-   "ita": false,
-   "buy": "https://cinetecabologna.18tickets.it/film/101656",
-   "info": "https://cinetecadibologna.it/programmazione/proiezione/fjord/?repeat=24435",
-   "image": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/10/coverlg.jpg",
-   "film": "https://cinetecadibologna.it/programmazione/proiezione/fjord"
-  },
-  {
-   "cinema": "jolly",
-   "sala": null,
-   "title": "The debut - La grande occasione",
-   "director": "Jesse Eisenberg",
-   "start": "2027-01-01T21:30+01:00",
-   "vos": false,
-   "tags": [
-    "In prevendita"
-   ],
-   "buy": "https://jolly.popupcinema.18tickets.it/film/142542/e74eda0e-1352-4d13-96d4-009d6ca589d9#theater-init",
-   "info": "https://jolly.popupcinema.18tickets.it/film/142542",
-   "image": "https://cdn.18tickets.net/ccb/uploads/film/playbill/142542/standard_8d639f72-74d7-4a83-a900-2c5b2eba1afc.jpg",
-   "film": "https://jolly.popupcinema.18tickets.it/film/142542"
-  },
-  {
-   "cinema": "lumiere",
-   "sala": "Sala Mastroianni",
-   "title": "Dune – Parte tre",
-   "director": "Denis Villeneuve",
-   "start": "2027-01-01T21:45+01:00",
-   "vos": true,
-   "tags": [
-    "Prima visione",
-    "Proiezione in pellicola",
-    "Proiezione in 70mm."
-   ],
-   "ita": false,
-   "buy": "https://cinetecabologna.18tickets.it/film/111851",
-   "info": "https://cinetecadibologna.it/programmazione/proiezione/dune-parte-tre/?repeat=24415",
-   "image": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/11/Dune-Parte-Tre.jpg",
-   "film": "https://cinetecadibologna.it/programmazione/proiezione/dune-parte-tre"
-  },
-  {
-   "cinema": "medica",
-   "sala": null,
-   "title": "Rocky sono io",
-   "director": "Peter Farrelly",
-   "start": "2027-01-01T21:45+01:00",
-   "vos": true,
-   "tags": [],
-   "buy": "https://medica.popupcinema.18tickets.it/film/144490/00d901c4-5748-4f1c-8d29-81d53b40b7d9#theater-init",
-   "info": "https://medica.popupcinema.18tickets.it/film/144490",
-   "image": "https://cdn.18tickets.net/ccb/uploads/film/playbill/144490/standard_492c0c1b-a93b-4e76-a3d2-a79fe2fb9623.jpg",
-   "film": "https://medica.popupcinema.18tickets.it/film/144490"
-  },
-  {
-   "cinema": "modernissimo",
-   "sala": null,
-   "title": "The Rocky Horror Picture Show",
-   "director": "Jim Sharman",
-   "start": "2027-01-01T21:45+01:00",
-   "vos": true,
-   "tags": [
-    "Best of Modernissimo"
-   ],
-   "ita": false,
-   "buy": "https://modernissimo.cinetecabologna.18tickets.it/film/15065",
-   "info": "https://cinetecadibologna.it/programmazione/proiezione/the-rocky-horror-picture-show/?repeat=24173",
-   "image": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2023/09/dicembre_15_venerdi_the_rocky_horror_pictures_show.jpg",
-   "film": "https://cinetecadibologna.it/programmazione/proiezione/the-rocky-horror-picture-show"
-  },
-  {
-   "cinema": "lumiere",
-   "sala": "Sala DAMSLab",
-   "title": "Rocky sono io",
-   "director": "Peter Farrelly",
-   "start": "2027-01-01T22:00+01:00",
-   "vos": true,
-   "tags": [
-    "Prima visione"
-   ],
-   "ita": false,
-   "buy": "https://lumiere.cinetecabologna.18tickets.it/film/112295",
-   "info": "https://cinetecadibologna.it/programmazione/proiezione/rocky-sono-io/?repeat=24392",
-   "image": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/11/i-play-rocky_still-2-2-scaled.webp",
-   "film": "https://cinetecadibologna.it/programmazione/proiezione/rocky-sono-io"
-  },
-  {
-   "cinema": "lumiere",
-   "sala": "Sala Scorsese",
-   "title": "Werwulf",
-   "director": "Robert Eggers",
-   "start": "2027-01-01T22:15+01:00",
-   "vos": true,
-   "tags": [
-    "Prima visione"
-   ],
-   "ita": false,
-   "buy": "https://cinetecabologna.18tickets.it/film/120002/",
-   "info": "https://cinetecadibologna.it/programmazione/proiezione/werwulf/?repeat=24367",
-   "image": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/12/Werwulf.jpg",
-   "film": "https://cinetecadibologna.it/programmazione/proiezione/werwulf"
-  },
   {
    "cinema": "jolly",
    "sala": null,
@@ -931,7 +559,7 @@
    "cinema": "galliera",
    "sala": null,
    "title": "Fjord",
-   "director": "Cristian Mungi",
+   "director": "Cristian Mungiu",
    "start": "2027-01-02T18:30+01:00",
    "vos": false,
    "tags": [],
@@ -1599,7 +1227,7 @@
    "cinema": "galliera",
    "sala": null,
    "title": "Fjord",
-   "director": "Cristian Mungi",
+   "director": "Cristian Mungiu",
    "start": "2027-01-03T15:30+01:00",
    "vos": false,
    "tags": [],
@@ -3570,7 +3198,7 @@
    "cinema": "galliera",
    "sala": null,
    "title": "Fjord",
-   "director": "Cristian Mungi",
+   "director": "Cristian Mungiu",
    "start": "2027-01-05T21:00+01:00",
    "vos": true,
    "tags": [],
@@ -4530,6 +4158,82 @@
    "film": "https://cinetecadibologna.it/programmazione/proiezione/senza-tetto-ne-legge"
   },
   {
+   "cinema": "modernissimo",
+   "sala": null,
+   "title": "Luci del varietà",
+   "director": "Federico Fellini e Alberto Lattuada",
+   "start": "2027-01-11T15:30+01:00",
+   "vos": false,
+   "tags": [
+    "Fellini 8½"
+   ],
+   "ita": true,
+   "buy": "https://modernissimo.cinetecabologna.18tickets.it/film/15727?ref_date=2027-01-04",
+   "info": "https://cinetecadibologna.it/programmazione/proiezione/luci-del-varieta/?repeat=24188",
+   "image": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2024/01/cover-film-luci-varieta.png",
+   "film": "https://cinetecadibologna.it/programmazione/proiezione/luci-del-varieta"
+  },
+  {
+   "cinema": "modernissimo",
+   "sala": null,
+   "title": "Peppermint Candy",
+   "director": "Lee Chang-dong",
+   "start": "2027-01-11T17:30+01:00",
+   "vos": true,
+   "tags": [
+    "Lee Chang-dong, cinema che brucia"
+   ],
+   "ita": false,
+   "buy": "https://modernissimo.cinetecabologna.18tickets.it/film/117041?ref_date=2027-01-11",
+   "info": "https://cinetecadibologna.it/programmazione/proiezione/peppermint-candy/?repeat=24221",
+   "image": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/12/813dnpc7phmg1.jpg",
+   "film": "https://cinetecadibologna.it/programmazione/proiezione/peppermint-candy"
+  },
+  {
+   "cinema": "modernissimo",
+   "sala": null,
+   "title": "Il gabinetto del dottor Caligari",
+   "director": "Robert Wiene",
+   "start": "2027-01-11T20:00+01:00",
+   "vos": false,
+   "tags": [
+    "Film muto",
+    "Best of Modernissimo"
+   ],
+   "ita": false,
+   "buy": "https://modernissimo.cinetecabologna.18tickets.it/film/117626?ref_date=2027-01-11",
+   "info": "https://cinetecadibologna.it/programmazione/proiezione/il-gabinetto-del-dottor-caligari/?repeat=24222",
+   "image": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2021/11/caligariscreenshotrestauro09-scaled.jpg",
+   "film": "https://cinetecadibologna.it/programmazione/proiezione/il-gabinetto-del-dottor-caligari"
+  },
+  {
+   "cinema": "galliera",
+   "sala": null,
+   "title": "",
+   "director": null,
+   "start": "2027-01-11T21:30+01:00",
+   "vos": false,
+   "tags": [],
+   "buy": "https://linktr.ee/Galliera_Prenotazioni",
+   "info": "https://www.cinemateatrogalliera.it/agenda-spettacoli-2026/",
+   "image": null,
+   "film": "https://www.cinemateatrogalliera.it/agenda-spettacoli-2026"
+  },
+  {
+   "cinema": "modernissimo",
+   "sala": null,
+   "title": "Fargo",
+   "director": "Joel e Ethan Coen",
+   "start": "2027-01-11T21:30+01:00",
+   "vos": true,
+   "tags": [],
+   "ita": false,
+   "buy": "https://cinetecabologna.18tickets.it/film/11328?ref_date=2027-01-10",
+   "info": "https://cinetecadibologna.it/programmazione/proiezione/fargo/?repeat=24164",
+   "image": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2022/10/fargo-1.jpg",
+   "film": "https://cinetecadibologna.it/programmazione/proiezione/fargo"
+  },
+  {
    "cinema": "europa",
    "sala": null,
    "title": "Il grido - I settecento giorni di Gaza",
@@ -4607,105 +4311,6 @@
   }
  ],
  "films": {
-  "https://cinetecadibologna.it/programmazione/proiezione/werwulf": {
-   "country": "GB, USA",
-   "year": 2026,
-   "duration": 120,
-   "cast": "Lily-Rose Depp e Aaron Taylor-Johnson",
-   "plot": "All’inizio ululati nel buio. Poi l’immagine del lupo mannaro, in bianco e nero, girato in 35 mm e scolpito nel formato Academy Ratio, per aumentare l’altezza degli alberi e la claustrofobia degli interni. È una figura familiare, eppure Werwulf riscrive radicalmente l’archetipo del licantropo e gli dona nuovo senso. Per farlo Robert Eggers torna alla fonte, depurando l’immaginario cinematografico che conosciamo: niente morso che contagia, niente proiettili d’argento. C’è solo la luna piena. Per costruire il quinto lungometraggio il regista si abbevera ai libri di Montague Summers, scrittore ecclesiastico di inizio Novecento, che descriveva i licantropi in The Werewolf in Lore and Legend (1933): nel Medioevo gli uomini che compivano atti estremi venivano chiamati lupi mannari, perfino loro si convincevano di esserlo. “Jeffrey Dahmer sarebbe un lupo mannaro”, dice Eggers. Il lupo come versione maschile della strega, dunque, con l’intervento del trauma perché spesso erano individui traumatizzati. Ed ecco una trovata primaria: immaginare il Diavolo come forma del trauma. Emanuele Di Nicola Cinematografo.it",
-   "trailer": "https://www.youtube.com/watch?v=cmjpadVj-Vk",
-   "still": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/12/Werwulf-1200x630.jpg",
-   "fetched_at": "2026-12-29T00:47+01:00"
-  },
-  "https://cinetecadibologna.it/programmazione/proiezione/rocky-sono-io": {
-   "country": "USA",
-   "year": 2026,
-   "duration": 128,
-   "plot": "Il volto di Sylvester Stallone è indissolubilmente legato a quello dell’immaginario pugile italo-americano Rocky Balboa. Ma forse non tutti sanno che Stallone fu anche ideatore e sceneggiatore del film che gli diede fama imperitura. E che dovette superare non pochi ostacoli per riuscire a portarlo sullo schermo (tutti ampiamente ripagati dal successo al botteghino, dagli Oscar, dai sequel e, nel tempo, dalla trasformazione in mito). Peter Farrelly ci trasporta dietro le quinte del film, per raccontare la storia di un attore sconosciuto – e Stallone è interpretato a sua volta da un altro attore sconosciuto, Anthony Ippolito – che, come il suo personaggio, combatte per realizzare il suo sogno. Alle ore 23.00, contenuti speciali in attesa della mezzanotte e a seguire, dopo il brindisi con panettone, proiezione del film. Biglietto unico: 20 €",
-   "still": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/11/i-play-rocky_still-2-2-1200x630.webp",
-   "fetched_at": "2026-12-29T14:28+01:00"
-  },
-  "https://cinetecadibologna.it/programmazione/proiezione/8649": {
-   "country": "USA",
-   "year": 1952,
-   "duration": 103,
-   "plot": "La satira esuberante di una Hollywood travolta dal sonoro, la torrenziale celebrazione dello slancio amoroso, l’energia comica che incrocia e si risolve nella perfetta stilizzazione coreografica. L’idea stessa del musical, nel fuggevole apogeo della sua felicità. È davvero il film dei magici accordi: di Stanley Donen e Gene Kelly, di una formidabile coppia di sceneggiatori come Betty Comden e Adolph Green, di un produttore di straordinario talento come Arthur Freed. La squadra che ha consegnato il musical americano all’eternità. (pcris) Musical. Dai 6 anni in su",
-   "still": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2022/06/03-donen-1952-a-colore-SINGIN-IN-THE-RAIN-013-1000043331.jpg",
-   "fetched_at": "2026-12-30T04:29+01:00"
-  },
-  "https://cinetecadibologna.it/programmazione/proiezione/dune-parte-tre": {
-   "country": "USA, Canada",
-   "year": 2026,
-   "duration": 150,
-   "plot": "Conclusione mozzafiato dell’epica trilogia costruita da Denis Villeneuve intorno all’universo creato da Frank Herbert. Tratto dal secondo volume della saga, Dune – Parte Tre è ambientato quasi due decenni dopo che Paul Atreides ha preso il controllo dell’Impero. Mentre terrificanti nuove minacce emergono e il tradimento si annida in ogni ombra, Paul dovrà confrontarsi con il vero prezzo del potere e con i suoi effetti sul destino delle persone che ama. “Come artista, sento di essere riuscito a fare qualcosa che non ero riuscito a realizzare nei primi due film. C’è tensione, c’è un forte percorso emotivo di cui sono davvero soddisfatto. Da regista, sono contento di aver costruito questa progressione” (Denis Villeneuve).",
-   "still": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/11/Dune-Parte-Tre-1200x630.jpg",
-   "fetched_at": "2026-12-27T12:45+01:00"
-  },
-  "https://cinetecadibologna.it/programmazione/proiezione/fjord": {
-   "country": "Norvegia, Romania, Svezia, Finlandia, Danimarca, Francia",
-   "year": 2026,
-   "duration": 146,
-   "cast": "Renate Reinsve",
-   "plot": "“Famiglia evangelista dalla Romania alla Norvegia, causa lavoro. L’affidamento della prole (cinque bimbi, con un neonato) è tolto ai genitori (Stan e Reinsve), a causa di un livido sul volto della figlia adolescente: la loro educazione rigida (no a device e musica, sì a punizioni) non è adatta a un paese laico e progressista. Le destre protestano. Con il solito realismo lucido e sardonico Mungiu mette a paradossale processo una cultura subdola che, tramite la lingua della burocrazia, impone la propria verità” (Giulio Sangiorgio). Palma d’Oro a Cannes 2026, seconda per il regista rumeno diciassette anni dopo 4 mesi, 3 settimane, 2 giorni .",
-   "trailer": "https://www.youtube.com/watch?v=frg59VOungA",
-   "still": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/10/coverlg-1200x630.jpg",
-   "fetched_at": "2026-12-31T00:38+01:00"
-  },
-  "https://www.cinemateatrogalliera.it/behemoth-una-vita-da-ricomporre": {
-   "country": "U.S.A.",
-   "year": 2026,
-   "genre": "Drammatico",
-   "duration": 124,
-   "cast": "Pedro Pascal, Olivia Wilde, Eva Victor, Matthew Lillard, Margarita Levieva, Will Arnett, Hank Azaria, JoBeth Williams, Adam Rose, Eden Epstein, Barry Livingston, Miles Anderson, Alexa Swinton",
-   "plot": "Alex ( Pedro Pascal ) è un ex bambino prodigio e violoncellista di terza generazione cresciuto in una famiglia di grandi musicisti. Ha trascorso oltre vent’anni viaggiando per il mondo e mettendo il proprio talento al servizio di orchestre e produzioni musicali. Quando decide di tornare a Los Angeles per lavorare come compositore di colonne sonore per il cinema, è costretto a confrontarsi con il passato che aveva cercato di lasciarsi alle spalle. Ogni nuova partitura che interpreta o compone risveglia in lui vecchi ricordi. Le sue melodie evocano frammenti della sua vita rivelando le ragioni che lo spinsero ad andarsene e che, dopo quasi venticinque anni, lo riportano a casa. Mentre passato e presente si intrecciano in un viaggio intimo ed emozionante, Alex riscopre il legame con la propria famiglia, con la sua città e con la musica che ha sempre rappresentato il filo conduttore della sua esistenza. Una toccante lettera d’amore alla musica per il cinema e agli artisti che le danno vita, in cui ogni nota diventa il tassello di una storia di memoria, appartenenza e riconciliazione.",
-   "fetched_at": "2026-12-29T00:47+01:00"
-  },
-  "https://cinetecadibologna.it/programmazione/proiezione/amarcord": {
-   "country": "Italia",
-   "year": 1973,
-   "duration": 127,
-   "plot": "Vent’anni dopo aver raccontato la storia di una fuga dalla provincia nei Vitelloni , Fellini ritorna in quel piccolo mondo, ricostruendo gli ambienti della sua adolescenza a Cinecittà e a Ostia. Un piccolo borgo sul mare di Romagna negli anni Trenta, sotto la cappa del fascismo rievocato nella sua brutalità e soprattutto nei suoi riti ridicoli. Protagonista è un’umanità sanguigna che l’autore caratterizza con ironia affettuosa e caustica. La vitalità delle figure che popolano il film cela una sotterranea, profonda malinconia. Oscar per il miglior film straniero. Precede, presentazione del volume fotografico Gente del Santerno. Ritratti in valle (Dario Cimonelli Editore/Fondazione Cassa di Risparmio di Imola 2026). Con l’autore Francesco Guidicini , saranno presenti Giuseppe Savini e Michele Smargiassi . In collaborazione con Coop. Sociale IL SORRISO. Comunità terapeutica Residenziale per il recupero di soggetti affetti da patologie di dipendenza da sostanze stupefacenti e alcol.",
-   "still": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2020/01/amarcord-sito-gradisca-1200x630.jpg",
-   "fetched_at": "2026-12-27T12:45+01:00"
-  },
-  "https://www.cinemateatrogalliera.it/il-caso-marie-claire": {
-   "country": "Francia",
-   "year": 2026,
-   "genre": "Drammatico",
-   "duration": 102,
-   "cast": "Charlotte Gainsbourg, Cécile De France, Grégory Gadebois, Saul Benchetrit",
-   "plot": "Bobigny, 1972. Michelle Chevalier, madre single di tre ragazze, e sua figlia sedicenne Marie-Claire vengono accusate a causa dell’aborto compiuto dalla minorenne. A denunciarle è stato proprio il ragazzo che aveva violentato e messa incinta Marie-Claire, e con loro sono accusate anche la donna che ha procurato l’aborto e la collega di Michelle che aveva trovato il contatto. Nessuno vuole difenderle tranne Gisèle Halimi, un’avvocatessa di origine tunisina vicina ai movimenti femministi e amica della scrittrice e filosofa Simone de Beauvoir.",
-   "fetched_at": "2026-12-29T00:47+01:00"
-  },
-  "https://cinetecadibologna.it/programmazione/proiezione/fargo": {
-   "country": "Gran Bretagna, USA",
-   "year": 1996,
-   "duration": 98,
-   "plot": "Sembrava un lavoro sporco, ma semplice. Poi tutto cominciò ad andare per il verso sbagliato, e la neve del Minnesota si macchiò di sangue. I Coen giocano nel proprio backyard, in una provincia di cui sanno usare, impassibili, implacabili, ogni sfumatura di disperazione, limite intellettuale, goffa tenerezza. Grandi personaggi, giustissimi attori: il venditore William H. Macy, agonizzante nell’intrico di bugie che la sua mente non è più in grado di dominare, Steve Buscemi, tragico fool , e lei, la poliziotta incinta Frances McDormand (primo Oscar), la cui mente funziona invece benissimo. Benissimo e invano. “I Coen prendono atto che ci sono stati Twin Peaks e Tarantino” (Mereghetti), ma il nocciolo è tutto loro, più scespiriano che postmoderno. (pcris)",
-   "still": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2022/10/fargo-1.jpg",
-   "fetched_at": "2026-12-30T04:29+01:00"
-  },
-  "https://www.cinemateatrogalliera.it/fjord": {
-   "country": "Norvegia, Romania, Svezia, Finlandia, Danimarca, Francia",
-   "year": 2026,
-   "genre": "Drammatico",
-   "duration": 146,
-   "cast": "Sebastian Stan, Renate Reinsve, Lisa Carlehed, Lisa Loven Kongsli, Henrikke Lund Olsen",
-   "plot": "L’ingegnere informatico romeno e devoto evangelico Mihai Gheorghiu si trasferisce in Norvegia con la famiglia: la moglie Lisbet, norvegese, e i cinque figli. L’integrazione con il vicinato e con la scuola sembra procedere nel migliore dei modi: in particolare la figlia maggiore di Mihai, Elia, stringe da subito amicizia con Noora, adolescente ribelle e figlia del preside Mats. Gli opposti metodi educativi dei padri – conservatore e pater familias Mihai, permissivo e progressista Mats – finiscono per divergere quando le insegnanti notano dei lividi sul corpo della figlia maggiore di Mihai, Elia. Per la legge norvegese scatta immediatamente la denuncia al potente organo per la Protezione dei bambini, che sottrae i figli alla patria potestà di Mihai, sospettandolo di violenze su minori.",
-   "fetched_at": "2026-12-29T00:47+01:00"
-  },
-  "https://bristol.popupcinema.18tickets.it/film/142476": {
-   "year": 2026,
-   "cast": "Antonio Albanese, Virginia Raffaele, Francesco Paolantoni, Biagio Izzo, Emilio Solfrizzi, Leo Gullotta, Marina Confalone, Nun... Trama Un chirurgo estetico che passa più tempo sui social che in corsia. Una primaria che si fa in quattro per i suoi pazienti e non molla mai. Un incidente con un camion che trasporta zampogne. Una regione che forse non esiste dove si trova l’ospedale più pazzo e umano del mondo. Il Sant’Onofrio Martire non è solo un policlinico ma un microcosmo coloratissimo popolato da infermieri che ballano lo Joropo, pazienti che fanno i medici, corsie dove si mangiano cotolette e pallotte cacio e ova. Info 96 min",
-   "plot": "Un chirurgo estetico che passa più tempo sui social che in corsia. Una primaria che si fa in quattro per i suoi pazienti e non molla mai. Un incidente con un camion che trasporta zampogne. Una regione che forse non esiste dove si trova l’ospedale più pazzo e umano del mondo. Il Sant’Onofrio Martire non è solo un policlinico ma un microcosmo coloratissimo popolato da infermieri che ballano lo Joropo, pazienti che fanno i medici, corsie dove si mangiano cotolette e pallotte cacio e ova.",
-   "genre": "Commedia",
-   "duration": 96,
-   "trailer": "https://www.youtube.com/watch?v=bRp3Zu8dhA4",
-   "poster": "https://cdn.18tickets.net/ccb/uploads/film/playbill/142476/standard_3947b59c-32b6-438d-a29f-7d2f15138029.jpg",
-   "fetched_at": "2026-12-29T14:28+01:00",
-   "wd_checked": true,
-   "country": "Italia"
-  },
   "https://jolly.popupcinema.18tickets.it/film/142542": {
    "year": 2026,
    "cast": "Julianne Moore, Paul Giamatti, Halle Bailey, Colton Ryan, Eldar İsgəndərov, K. Todd Freeman, Susan Blommaert, Jesse Eisenber... Trama Mona Friedman è una donna timida e riservata, abituata a una vita tranquilla. Tutto cambia quando viene scelta per entrare in una compagnia teatrale amatoriale. Spinta da un regista deciso a far emergere il suo talento, Mona scoprirà una passione inaspettata per la recitazione, trasformandosi in un'attrice determinata a difendere il proprio ruolo e la propria visione artistica. Info 105 min",
@@ -4716,27 +4321,6 @@
    "poster": "https://cdn.18tickets.net/ccb/uploads/film/playbill/142542/standard_8d639f72-74d7-4a83-a900-2c5b2eba1afc.jpg",
    "fetched_at": "2026-12-29T00:47+01:00",
    "wd_checked": true
-  },
-  "https://medica.popupcinema.18tickets.it/film/144490": {
-   "year": 2026,
-   "cast": "Anthony Ippolito, Anna Sophia Robb, P.J. Byrne, Toby Kebbell, Jay Duplass, Tracy Letts, Matt Dillon, Stephan James, Kiki Seto... Trama La vera e appassionante storia di un attore sconosciuto, Sylvester Stallone, convinto di non essere destinato solo a scrivere Rocky, ma a interpretare Rocky Balboa. Dopo aver ricevuto rifiuti a ogni passo, scommette tutto su se stesso e non cede sul desiderio di interpretare il protagonista, contro ogni previsione. Info 128 min",
-   "plot": "La vera e appassionante storia di un attore sconosciuto, Sylvester Stallone, convinto di non essere destinato solo a scrivere Rocky, ma a interpretare Rocky Balboa. Dopo aver ricevuto rifiuti a ogni passo, scommette tutto su se stesso e non cede sul desiderio di interpretare il protagonista, contro ogni previsione.",
-   "genre": "Storia, Dramma",
-   "duration": 128,
-   "trailer": "https://www.youtube.com/watch?v=Z9LyVOPt9iM",
-   "poster": "https://cdn.18tickets.net/ccb/uploads/film/playbill/144490/standard_492c0c1b-a93b-4e76-a3d2-a79fe2fb9623.jpg",
-   "fetched_at": "2026-12-29T00:47+01:00",
-   "wd_checked": true,
-   "country": "Stati Uniti d'America"
-  },
-  "https://cinetecadibologna.it/programmazione/proiezione/the-rocky-horror-picture-show": {
-   "country": "USA",
-   "year": 1975,
-   "duration": 100,
-   "plot": "Intramontabile, con schiere di fan che frequentano mascherati le proiezioni in giro per il mondo. Inno ai piaceri sessuali (d’ogni gusto e gender) come strada maestra verso la libertà, è uno spettacolo d’arte varia che tiene insieme alieni travestiti, case infestate e una poderosa colonna sonora kitsch-rock. I motivi del multiepocale successo possono non risultare evidenti a tutti, ma è questa la natura degli oggetti di culto. Susan Sarandon scatenava i sensi d’una tremebonda sposina americana; oggi è anche una visione in loving memory di Tim Curry. (pcris)",
-   "trailer": "https://www.youtube.com/watch?v=V_zxI-P6OUQ",
-   "still": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2023/09/dicembre_15_venerdi_the_rocky_horror_pictures_show.jpg",
-   "fetched_at": "2027-01-01T04:46+01:00"
   },
   "https://cinetecadibologna.it/programmazione/proiezione/io-e-annie": {
    "country": "USA",
@@ -4783,6 +4367,24 @@
    "wd_checked": true,
    "country": "Stati Uniti d'America"
   },
+  "https://cinetecadibologna.it/programmazione/proiezione/werwulf": {
+   "country": "GB, USA",
+   "year": 2026,
+   "duration": 120,
+   "cast": "Lily-Rose Depp e Aaron Taylor-Johnson",
+   "plot": "All’inizio ululati nel buio. Poi l’immagine del lupo mannaro, in bianco e nero, girato in 35 mm e scolpito nel formato Academy Ratio, per aumentare l’altezza degli alberi e la claustrofobia degli interni. È una figura familiare, eppure Werwulf riscrive radicalmente l’archetipo del licantropo e gli dona nuovo senso. Per farlo Robert Eggers torna alla fonte, depurando l’immaginario cinematografico che conosciamo: niente morso che contagia, niente proiettili d’argento. C’è solo la luna piena. Per costruire il quinto lungometraggio il regista si abbevera ai libri di Montague Summers, scrittore ecclesiastico di inizio Novecento, che descriveva i licantropi in The Werewolf in Lore and Legend (1933): nel Medioevo gli uomini che compivano atti estremi venivano chiamati lupi mannari, perfino loro si convincevano di esserlo. “Jeffrey Dahmer sarebbe un lupo mannaro”, dice Eggers. Il lupo come versione maschile della strega, dunque, con l’intervento del trauma perché spesso erano individui traumatizzati. Ed ecco una trovata primaria: immaginare il Diavolo come forma del trauma. Emanuele Di Nicola Cinematografo.it",
+   "trailer": "https://www.youtube.com/watch?v=cmjpadVj-Vk",
+   "still": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/12/Werwulf-1200x630.jpg",
+   "fetched_at": "2026-12-29T00:47+01:00"
+  },
+  "https://cinetecadibologna.it/programmazione/proiezione/rocky-sono-io": {
+   "country": "USA",
+   "year": 2026,
+   "duration": 128,
+   "plot": "Il volto di Sylvester Stallone è indissolubilmente legato a quello dell’immaginario pugile italo-americano Rocky Balboa. Ma forse non tutti sanno che Stallone fu anche ideatore e sceneggiatore del film che gli diede fama imperitura. E che dovette superare non pochi ostacoli per riuscire a portarlo sullo schermo (tutti ampiamente ripagati dal successo al botteghino, dagli Oscar, dai sequel e, nel tempo, dalla trasformazione in mito). Peter Farrelly ci trasporta dietro le quinte del film, per raccontare la storia di un attore sconosciuto – e Stallone è interpretato a sua volta da un altro attore sconosciuto, Anthony Ippolito – che, come il suo personaggio, combatte per realizzare il suo sogno. Alle ore 23.00, contenuti speciali in attesa della mezzanotte e a seguire, dopo il brindisi con panettone, proiezione del film. Biglietto unico: 20 €",
+   "still": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/11/i-play-rocky_still-2-2-1200x630.webp",
+   "fetched_at": "2026-12-29T14:28+01:00"
+  },
   "https://www.circuitocinemabologna.it/film/succedera-questa-notte-2": {
    "cast": "Louis Garrel, Jasmine Trinca, Angela Finocchiaro, Elena Lietti, Antonio De Matteo, Andrea Lattanzi, Hippolyte Girardot, Elisabetta Traversa, Nanni Moretti, Melina åkerman Kvie, Leonardo Callegaro, Pi",
    "country": "Italia",
@@ -4816,6 +4418,14 @@
    "fetched_at": "2026-12-29T00:47+01:00",
    "poster": "https://www.circuitocinemabologna.it/wp-content/uploads/3ggXqsIXgDM7IMntjSfmK4lAvKY-e1791978060366.webp"
   },
+  "https://cinetecadibologna.it/programmazione/proiezione/dune-parte-tre": {
+   "country": "USA, Canada",
+   "year": 2026,
+   "duration": 150,
+   "plot": "Conclusione mozzafiato dell’epica trilogia costruita da Denis Villeneuve intorno all’universo creato da Frank Herbert. Tratto dal secondo volume della saga, Dune – Parte Tre è ambientato quasi due decenni dopo che Paul Atreides ha preso il controllo dell’Impero. Mentre terrificanti nuove minacce emergono e il tradimento si annida in ogni ombra, Paul dovrà confrontarsi con il vero prezzo del potere e con i suoi effetti sul destino delle persone che ama. “Come artista, sento di essere riuscito a fare qualcosa che non ero riuscito a realizzare nei primi due film. C’è tensione, c’è un forte percorso emotivo di cui sono davvero soddisfatto. Da regista, sono contento di aver costruito questa progressione” (Denis Villeneuve).",
+   "still": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/11/Dune-Parte-Tre-1200x630.jpg",
+   "fetched_at": "2026-12-27T12:45+01:00"
+  },
   "https://www.circuitocinemabologna.it/film/dune-parte-tre": {
    "cast": "Timothée Chalamet, Zendaya, Jason Momoa, Florence Pugh, Rebecca Ferguson, Isaach De Bankolé, Charlotte Rampling, Anya Taylor Joy, Robert Pattinson, Javier Bardem, Nakoa Wolf Momoa, Josh Brolin",
    "country": "Stati Uniti",
@@ -4837,6 +4447,16 @@
    "still": "https://www.circuitocinemabologna.it/wp-content/uploads/NELLA-GIOIA-E-NEL-DOLORE_D3_ph-Stefania-Casellato_95A3862-p2-2-2.jpg",
    "fetched_at": "2026-12-29T14:28+01:00",
    "poster": "https://www.circuitocinemabologna.it/wp-content/uploads/NELLA-GIOIA-E-NEL-DOLORE_D3_ph-Stefania-Casellato_95A3862-p2-2-2.jpg"
+  },
+  "https://cinetecadibologna.it/programmazione/proiezione/fjord": {
+   "country": "Norvegia, Romania, Svezia, Finlandia, Danimarca, Francia",
+   "year": 2026,
+   "duration": 146,
+   "cast": "Renate Reinsve",
+   "plot": "“Famiglia evangelista dalla Romania alla Norvegia, causa lavoro. L’affidamento della prole (cinque bimbi, con un neonato) è tolto ai genitori (Stan e Reinsve), a causa di un livido sul volto della figlia adolescente: la loro educazione rigida (no a device e musica, sì a punizioni) non è adatta a un paese laico e progressista. Le destre protestano. Con il solito realismo lucido e sardonico Mungiu mette a paradossale processo una cultura subdola che, tramite la lingua della burocrazia, impone la propria verità” (Giulio Sangiorgio). Palma d’Oro a Cannes 2026, seconda per il regista rumeno diciassette anni dopo 4 mesi, 3 settimane, 2 giorni .",
+   "trailer": "https://www.youtube.com/watch?v=frg59VOungA",
+   "still": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/10/coverlg-1200x630.jpg",
+   "fetched_at": "2026-12-31T00:38+01:00"
   },
   "https://www.cinemateatrogalliera.it/e-andata-cosi": {
    "genre": "Commedia, Drammatico",
@@ -4877,6 +4497,18 @@
    "fetched_at": "2026-12-29T14:28+01:00",
    "poster": "https://www.circuitocinemabologna.it/wp-content/uploads/10202026_1_173156.webp"
   },
+  "https://bristol.popupcinema.18tickets.it/film/142476": {
+   "year": 2026,
+   "cast": "Antonio Albanese, Virginia Raffaele, Francesco Paolantoni, Biagio Izzo, Emilio Solfrizzi, Leo Gullotta, Marina Confalone, Nun... Trama Un chirurgo estetico che passa più tempo sui social che in corsia. Una primaria che si fa in quattro per i suoi pazienti e non molla mai. Un incidente con un camion che trasporta zampogne. Una regione che forse non esiste dove si trova l’ospedale più pazzo e umano del mondo. Il Sant’Onofrio Martire non è solo un policlinico ma un microcosmo coloratissimo popolato da infermieri che ballano lo Joropo, pazienti che fanno i medici, corsie dove si mangiano cotolette e pallotte cacio e ova. Info 96 min",
+   "plot": "Un chirurgo estetico che passa più tempo sui social che in corsia. Una primaria che si fa in quattro per i suoi pazienti e non molla mai. Un incidente con un camion che trasporta zampogne. Una regione che forse non esiste dove si trova l’ospedale più pazzo e umano del mondo. Il Sant’Onofrio Martire non è solo un policlinico ma un microcosmo coloratissimo popolato da infermieri che ballano lo Joropo, pazienti che fanno i medici, corsie dove si mangiano cotolette e pallotte cacio e ova.",
+   "genre": "Commedia",
+   "duration": 96,
+   "trailer": "https://www.youtube.com/watch?v=bRp3Zu8dhA4",
+   "poster": "https://cdn.18tickets.net/ccb/uploads/film/playbill/142476/standard_3947b59c-32b6-438d-a29f-7d2f15138029.jpg",
+   "fetched_at": "2026-12-29T14:28+01:00",
+   "wd_checked": true,
+   "country": "Italia"
+  },
   "https://jolly.popupcinema.18tickets.it/film/144259": {
    "year": 2026,
    "cast": "Julianne Moore, Paul Giamatti, Halle Bailey, Colton Ryan, Eldar İsgəndərov, K. Todd Freeman, Susan Blommaert, Jesse Eisenber... Trama Mona Friedman è una donna timida e riservata, abituata a una vita tranquilla. Tutto cambia quando viene scelta per entrare in una compagnia teatrale amatoriale. Spinta da un regista deciso a far emergere il suo talento, Mona scoprirà una passione inaspettata per la recitazione, trasformandosi in un'attrice determinata a difendere il proprio ruolo e la propria visione artistica. Info 106 min",
@@ -4907,6 +4539,27 @@
    "fetched_at": "2026-12-29T00:47+01:00",
    "wd_checked": true,
    "country": "Canada, Ungheria, Stati Uniti d'America"
+  },
+  "https://www.cinemateatrogalliera.it/fjord": {
+   "country": "Norvegia, Romania, Svezia, Finlandia, Danimarca, Francia",
+   "year": 2026,
+   "genre": "Drammatico",
+   "duration": 146,
+   "cast": "Sebastian Stan, Renate Reinsve, Lisa Carlehed, Lisa Loven Kongsli, Henrikke Lund Olsen",
+   "plot": "L’ingegnere informatico romeno e devoto evangelico Mihai Gheorghiu si trasferisce in Norvegia con la famiglia: la moglie Lisbet, norvegese, e i cinque figli. L’integrazione con il vicinato e con la scuola sembra procedere nel migliore dei modi: in particolare la figlia maggiore di Mihai, Elia, stringe da subito amicizia con Noora, adolescente ribelle e figlia del preside Mats. Gli opposti metodi educativi dei padri – conservatore e pater familias Mihai, permissivo e progressista Mats – finiscono per divergere quando le insegnanti notano dei lividi sul corpo della figlia maggiore di Mihai, Elia. Per la legge norvegese scatta immediatamente la denuncia al potente organo per la Protezione dei bambini, che sottrae i figli alla patria potestà di Mihai, sospettandolo di violenze su minori.",
+   "fetched_at": "2026-12-29T00:47+01:00"
+  },
+  "https://medica.popupcinema.18tickets.it/film/144490": {
+   "year": 2026,
+   "cast": "Anthony Ippolito, Anna Sophia Robb, P.J. Byrne, Toby Kebbell, Jay Duplass, Tracy Letts, Matt Dillon, Stephan James, Kiki Seto... Trama La vera e appassionante storia di un attore sconosciuto, Sylvester Stallone, convinto di non essere destinato solo a scrivere Rocky, ma a interpretare Rocky Balboa. Dopo aver ricevuto rifiuti a ogni passo, scommette tutto su se stesso e non cede sul desiderio di interpretare il protagonista, contro ogni previsione. Info 128 min",
+   "plot": "La vera e appassionante storia di un attore sconosciuto, Sylvester Stallone, convinto di non essere destinato solo a scrivere Rocky, ma a interpretare Rocky Balboa. Dopo aver ricevuto rifiuti a ogni passo, scommette tutto su se stesso e non cede sul desiderio di interpretare il protagonista, contro ogni previsione.",
+   "genre": "Storia, Dramma",
+   "duration": 128,
+   "trailer": "https://www.youtube.com/watch?v=Z9LyVOPt9iM",
+   "poster": "https://cdn.18tickets.net/ccb/uploads/film/playbill/144490/standard_492c0c1b-a93b-4e76-a3d2-a79fe2fb9623.jpg",
+   "fetched_at": "2026-12-29T00:47+01:00",
+   "wd_checked": true,
+   "country": "Stati Uniti d'America"
   },
   "https://cinetecadibologna.it/programmazione/proiezione/la-pointe-courte": {
    "country": "Francia",
@@ -4983,6 +4636,15 @@
    "still": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/12/image-w1280-36-1200x630.jpg",
    "fetched_at": "2027-01-01T04:46+01:00"
   },
+  "https://www.cinemateatrogalliera.it/il-caso-marie-claire": {
+   "country": "Francia",
+   "year": 2026,
+   "genre": "Drammatico",
+   "duration": 102,
+   "cast": "Charlotte Gainsbourg, Cécile De France, Grégory Gadebois, Saul Benchetrit",
+   "plot": "Bobigny, 1972. Michelle Chevalier, madre single di tre ragazze, e sua figlia sedicenne Marie-Claire vengono accusate a causa dell’aborto compiuto dalla minorenne. A denunciarle è stato proprio il ragazzo che aveva violentato e messa incinta Marie-Claire, e con loro sono accusate anche la donna che ha procurato l’aborto e la collega di Michelle che aveva trovato il contatto. Nessuno vuole difenderle tranne Gisèle Halimi, un’avvocatessa di origine tunisina vicina ai movimenti femministi e amica della scrittrice e filosofa Simone de Beauvoir.",
+   "fetched_at": "2026-12-29T00:47+01:00"
+  },
   "https://cinetecadibologna.it/programmazione/proiezione/1336": {
    "country": "Francia",
    "year": 1962,
@@ -5001,6 +4663,15 @@
    "still": "https://www.circuitocinemabologna.it/wp-content/uploads/22CUL-TALENT-FOR-MURDER-PIX-vcqk-videoSixteenByNine3000-v2.webp",
    "fetched_at": "2026-12-29T14:28+01:00",
    "poster": "https://www.circuitocinemabologna.it/wp-content/uploads/22CUL-TALENT-FOR-MURDER-PIX-vcqk-videoSixteenByNine3000-v2.webp"
+  },
+  "https://www.cinemateatrogalliera.it/behemoth-una-vita-da-ricomporre": {
+   "country": "U.S.A.",
+   "year": 2026,
+   "genre": "Drammatico",
+   "duration": 124,
+   "cast": "Pedro Pascal, Olivia Wilde, Eva Victor, Matthew Lillard, Margarita Levieva, Will Arnett, Hank Azaria, JoBeth Williams, Adam Rose, Eden Epstein, Barry Livingston, Miles Anderson, Alexa Swinton",
+   "plot": "Alex ( Pedro Pascal ) è un ex bambino prodigio e violoncellista di terza generazione cresciuto in una famiglia di grandi musicisti. Ha trascorso oltre vent’anni viaggiando per il mondo e mettendo il proprio talento al servizio di orchestre e produzioni musicali. Quando decide di tornare a Los Angeles per lavorare come compositore di colonne sonore per il cinema, è costretto a confrontarsi con il passato che aveva cercato di lasciarsi alle spalle. Ogni nuova partitura che interpreta o compone risveglia in lui vecchi ricordi. Le sue melodie evocano frammenti della sua vita rivelando le ragioni che lo spinsero ad andarsene e che, dopo quasi venticinque anni, lo riportano a casa. Mentre passato e presente si intrecciano in un viaggio intimo ed emozionante, Alex riscopre il legame con la propria famiglia, con la sua città e con la musica che ha sempre rappresentato il filo conduttore della sua esistenza. Una toccante lettera d’amore alla musica per il cinema e agli artisti che le danno vita, in cui ogni nota diventa il tassello di una storia di memoria, appartenenza e riconciliazione.",
+   "fetched_at": "2026-12-29T00:47+01:00"
   },
   "https://www.circuitocinemabologna.it/film/dune-parte-tre-v-o": {
    "cast": "Timothée Chalamet, Zendaya, Jason Momoa, Florence Pugh, Rebecca Ferguson, Isaach De Bankolé, Charlotte Rampling, Anya Taylor Joy, Robert Pattinson, Javier Bardem, Nakoa Wolf Momoa, Josh Brolin",
@@ -5049,7 +4720,7 @@
    "duration": 90,
    "plot": "Fellini esordisce alla regia firmando con Lattuada un ritratto del mondo dell’avanspettacolo (nello stesso 1950 di Vita da cani ). “Luci del varietà l’ho ideato e sentito come un film mio, c’erano dentro ricordi, alcuni veri, altri inventati: certe atmosfere di provincia che conoscevo bene. Però a spalleggiarmi c’era Lattuada con la sua capacità di decidere, con la forza dell’esperienza, col fischietto. Il regista era Alberto, lui diceva ‘motore’, ‘silenzio’, ‘stop’; io stavo al suo fianco in una situazione abbastanza felice di irresponsabilità” (Federico Fellini).",
    "still": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2024/01/cover-film-luci-varieta-1200x630.png",
-   "fetched_at": "2026-12-26T00:56+01:00"
+   "fetched_at": "2027-01-02T04:25+01:00"
   },
   "https://cinetecadibologna.it/programmazione/proiezione/mustang-2": {
    "country": "Italia",
@@ -5058,7 +4729,7 @@
    "plot": "Nel 2003 Kasia e Pietro, zaino in spalla e una piccola videocamera, partono per il Mustang, nel Nepal. Quel luogo sospeso nel tempo diventa parte di loro e lì si scambiano una promessa: tornare e fare qualcosa per proteggere quella cultura. Anni dopo, la figlia Sophie ritrova le immagini di quel viaggio e parte a sua volta per quei luoghi, raccogliendo il testimone dei genitori. Attraverso oltre vent’anni di riprese, tra memoria privata e storia collettiva, Kasia Smutniak dà forma a un racconto sul tempo, la perdita e ciò che resiste al cambiamento.",
    "trailer": "https://www.youtube.com/watch?v=0wvgNljFkQg",
    "still": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/10/1784013747285-1200x630.jpg",
-   "fetched_at": "2026-12-26T00:56+01:00"
+   "fetched_at": "2027-01-02T04:25+01:00"
   },
   "https://cinetecadibologna.it/programmazione/proiezione/nomadland": {
    "country": "USA",
@@ -5068,7 +4739,7 @@
    "plot": "Vedova e senza lavoro, Fern lascia il Nevada in cerca di una vita al di fuori della società convenzionale. Terzo lungometraggio della cinese Chloé Zhao, s’immerge nei passaggi dell’Ovest con spirito uguale e opposto a quello della frontiera: non rinuncia all’epica e all’elegia ma ci porta ai confini estremi del sogno americano, dove pochi prosperano sulle spalle di molti. A fare da amalgama tra realtà e finzione, in continuo dialogo con i veri homeless che incontra sul suo cammino, un’incredibile Frances McDormand (anche produttrice), a cui è andato il terzo meritatissimo Oscar.",
    "trailer": "https://www.youtube.com/watch?v=6sxCFZ8_d84",
    "still": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2021/04/Nomadland.jpg",
-   "fetched_at": "2026-12-26T00:56+01:00"
+   "fetched_at": "2027-01-02T04:25+01:00"
   },
   "https://cinetecadibologna.it/programmazione/proiezione/lodio": {
    "country": "Francia",
@@ -5076,7 +4747,7 @@
    "duration": 98,
    "plot": "Nella banlieue, tre ragazzi vivono una giornata di tensione dopo il pestaggio di un amico da parte della polizia. Film-simbolo del cinema francese anni Novanta, esplora i contrasti razziali della periferia parigina, gettando uno sguardo critico sulle disuguaglianze sociali e offrendo una riflessione profonda sulle radici della violenza. Premio per la miglior regia a Cannes per Kassovitz e ribalta internazionale per il protagonista Vincent Cassel.",
    "still": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2023/11/PREF_la-haine-l-odio-asian-dub-foundation-roma-1200x630.jpg",
-   "fetched_at": "2026-12-26T00:56+01:00"
+   "fetched_at": "2027-01-02T04:25+01:00"
   },
   "https://cinetecadibologna.it/programmazione/proiezione/i-vitelloni": {
    "country": "Italia",
@@ -5298,6 +4969,14 @@
    "still": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2021/09/mk2_solaris3.jpg",
    "fetched_at": "2026-12-31T00:38+01:00"
   },
+  "https://cinetecadibologna.it/programmazione/proiezione/fargo": {
+   "country": "Gran Bretagna, USA",
+   "year": 1996,
+   "duration": 98,
+   "plot": "Sembrava un lavoro sporco, ma semplice. Poi tutto cominciò ad andare per il verso sbagliato, e la neve del Minnesota si macchiò di sangue. I Coen giocano nel proprio backyard, in una provincia di cui sanno usare, impassibili, implacabili, ogni sfumatura di disperazione, limite intellettuale, goffa tenerezza. Grandi personaggi, giustissimi attori: il venditore William H. Macy, agonizzante nell’intrico di bugie che la sua mente non è più in grado di dominare, Steve Buscemi, tragico fool , e lei, la poliziotta incinta Frances McDormand (primo Oscar), la cui mente funziona invece benissimo. Benissimo e invano. “I Coen prendono atto che ci sono stati Twin Peaks e Tarantino” (Mereghetti), ma il nocciolo è tutto loro, più scespiriano che postmoderno. (pcris)",
+   "still": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2022/10/fargo-1.jpg",
+   "fetched_at": "2026-12-30T04:29+01:00"
+  },
   "https://www.circuitocinemabologna.it/film/hexe": {
    "cast": "Hailee Steinfeld, Rashida Jones, Tracey Ullman, Stephen Fry, Jodie Foster, Walton Goggins, Alan Tudyk, Emilie Claire Barlow",
    "country": "Stati Uniti",
@@ -5345,6 +5024,22 @@
    "still": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2020/05/tetto.jpg",
    "fetched_at": "2027-01-01T04:46+01:00"
   },
+  "https://cinetecadibologna.it/programmazione/proiezione/peppermint-candy": {
+   "country": "Corea del Sud",
+   "year": 1999,
+   "duration": 130,
+   "plot": "Le caramelle di menta del titolo non possono nulla contro le amarezze e i traumi di una vita. Dal 1999 e indietro fino al 1979, Lee Chang-dong riavvolge i capitoli della drammatica esistenza di Kim Young-ho e di vent’anni di storia coreana. Si prende il tempo d’incastrare ogni frammento e compone un quadro doloroso e complesso in cui le scelte fatte e subite, la violenza patita e perpetrata da un singolo individuo s’intrecciano in profondità alle vicende del paese. Si apre e si chiude con due sguardi verso il cielo, ma non c’è fede, non c’è speranza sulla terra. (aa)",
+   "still": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/12/813dnpc7phmg1-1200x630.jpg",
+   "fetched_at": "2027-01-02T04:25+01:00"
+  },
+  "https://cinetecadibologna.it/programmazione/proiezione/il-gabinetto-del-dottor-caligari": {
+   "country": "Germania",
+   "year": 1920,
+   "duration": 77,
+   "plot": "Leggendario classico del muto, precoce esempio di thriller psicologico, primo successo internazionale della cinematografia tedesca dopo la Prima guerra mondiale, è il prototipo del cinema espressionista, grazie all’originalità e la bizzarria della sceneggiatura e a quelle architetture dell’allucinazione che “sembrano vibrare di una straordinaria vita interiore” (Lotte H. Eisner). Una fantasmagoria allucinata che ci chiama a percorsi sghembi, a notturne angosce, a metafore politiche (la Germania di Weimar) sfumate nel fantastico.",
+   "still": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2021/11/caligariscreenshotrestauro09-scaled.jpg",
+   "fetched_at": "2027-01-02T04:25+01:00"
+  },
   "https://www.circuitocinemabologna.it/film/il-grido-i-settecento-giorni-di-gaza": {
    "country": "Italia",
    "duration": 78,
@@ -5371,7 +5066,7 @@
    "duration": 120,
    "cast": "Tom Hardy, Charlize Theron, Zoë Kravitz, Nicholas Hoult",
    "plot": "RASSEGNAti – il Filmclub della Bolognina > giovedì 21 gennaio 2027 ore 21:00 V.O.S.* >>> a fine proiezione quattro chiacchere sul film con Leo Canali (Casaba 1) e Emma Marinoni (Casaba 4), mentre al bar troverete i ragazzi del Gallery16 pronti a prepararvi un drink!",
-   "fetched_at": "2026-12-26T00:56+01:00"
+   "fetched_at": "2027-01-02T04:25+01:00"
   },
   "https://www.circuitocinemabologna.it/film/taddeo-lesploratore-e-la-lampada-magica": {
    "cast": "óscar Barberán, Michelle Jenner, Luis Posada, Joseph Balderrama, Trevor White",
