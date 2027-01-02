@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T04:24+01:00",
+ "generated_at": "2027-01-02T13:08+01:00",
  "sources": {
   "ccb": {
    "ok": true,
@@ -11,7 +11,7 @@
   },
   "popup": {
    "ok": true,
-   "count": 74
+   "count": 73
   },
   "galliera": {
    "ok": true,
@@ -130,21 +130,6 @@
  ],
  "shows": [
   {
-   "cinema": "jolly",
-   "sala": null,
-   "title": "The debut - La grande occasione",
-   "director": "Jesse Eisenberg",
-   "start": "2027-01-02T10:30+01:00",
-   "vos": false,
-   "tags": [
-    "In prevendita"
-   ],
-   "buy": "https://jolly.popupcinema.18tickets.it/film/142542/d663027b-b278-4435-b8ed-9118d394e433#theater-init",
-   "info": "https://jolly.popupcinema.18tickets.it/film/142542",
-   "image": "https://cdn.18tickets.net/ccb/uploads/film/playbill/142542/standard_8d639f72-74d7-4a83-a900-2c5b2eba1afc.jpg",
-   "film": "https://jolly.popupcinema.18tickets.it/film/142542"
-  },
-  {
    "cinema": "modernissimo",
    "sala": null,
    "title": "Io e Annie",
@@ -155,7 +140,7 @@
     "Best of Modernissimo"
    ],
    "ita": false,
-   "buy": "https://modernissimo.cinetecabologna.18tickets.it/film/8556/6cbc0acc-c4d0-4dee-85f5-72f9ce0f167a#theater-init",
+   "buy": null,
    "info": "https://cinetecadibologna.it/programmazione/proiezione/io-e-annie/?repeat=24174",
    "image": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2021/10/AnnieHall2-mod-1-e1635266961855.jpg",
    "film": "https://cinetecadibologna.it/programmazione/proiezione/io-e-annie"
@@ -193,9 +178,7 @@
    "director": "Jesse Eisenberg",
    "start": "2027-01-02T14:45+01:00",
    "vos": false,
-   "tags": [
-    "In prevendita"
-   ],
+   "tags": [],
    "buy": "https://jolly.popupcinema.18tickets.it/film/142542/29726a3f-78b0-4f31-a0eb-98e34063a150#theater-init",
    "info": "https://jolly.popupcinema.18tickets.it/film/142542",
    "image": "https://cdn.18tickets.net/ccb/uploads/film/playbill/142542/standard_8d639f72-74d7-4a83-a900-2c5b2eba1afc.jpg",
@@ -447,9 +430,7 @@
    "director": "Jesse Eisenberg",
    "start": "2027-01-02T17:00+01:00",
    "vos": true,
-   "tags": [
-    "In prevendita"
-   ],
+   "tags": [],
    "buy": "https://jolly.popupcinema.18tickets.it/film/144259/617c0701-df7e-45cf-8ba2-4e0b49bd1b7b#theater-init",
    "info": "https://jolly.popupcinema.18tickets.it/film/144259",
    "image": "https://cdn.18tickets.net/ccb/uploads/film/playbill/144259/standard_e5f6d0e4-2cd2-4406-ba97-c6a14e5bcb4f.jpg",
@@ -508,7 +489,7 @@
     "Fellini 8½"
    ],
    "ita": true,
-   "buy": "https://modernissimo.cinetecabologna.18tickets.it/film/8761?ref_date=2027-01-30",
+   "buy": "https://modernissimo.cinetecabologna.18tickets.it/film/8761",
    "info": "https://cinetecadibologna.it/programmazione/proiezione/8%c2%bd/?repeat=24176",
    "image": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2021/11/PREF_8-Point-Five-Photofest-.jpg",
    "film": "https://cinetecadibologna.it/programmazione/proiezione/8%c2%bd"
@@ -687,9 +668,7 @@
    "director": "Jesse Eisenberg",
    "start": "2027-01-02T19:15+01:00",
    "vos": false,
-   "tags": [
-    "In prevendita"
-   ],
+   "tags": [],
    "buy": "https://jolly.popupcinema.18tickets.it/film/142542/0b061a11-ad46-4a86-874b-c9d74c5aeaa7#theater-init",
    "info": "https://jolly.popupcinema.18tickets.it/film/142542",
    "image": "https://cdn.18tickets.net/ccb/uploads/film/playbill/142542/standard_8d639f72-74d7-4a83-a900-2c5b2eba1afc.jpg",
@@ -935,9 +914,7 @@
    "director": "Jesse Eisenberg",
    "start": "2027-01-02T21:30+01:00",
    "vos": true,
-   "tags": [
-    "In prevendita"
-   ],
+   "tags": [],
    "buy": "https://jolly.popupcinema.18tickets.it/film/144259/dbfc8795-0725-4f0e-a465-7c7b5ea5530c#theater-init",
    "info": "https://jolly.popupcinema.18tickets.it/film/144259",
    "image": "https://cdn.18tickets.net/ccb/uploads/film/playbill/144259/standard_e5f6d0e4-2cd2-4406-ba97-c6a14e5bcb4f.jpg",
@@ -954,7 +931,7 @@
     "Cinema del presente"
    ],
    "ita": true,
-   "buy": "https://cinetecabologna.18tickets.it/film/117032?ref_date=2027-01-05",
+   "buy": "https://cinetecabologna.18tickets.it/film/117032",
    "info": "https://cinetecadibologna.it/programmazione/proiezione/je-so-pazzo/?repeat=24179",
    "image": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/12/jesopazzo.png",
    "film": "https://cinetecadibologna.it/programmazione/proiezione/je-so-pazzo"
@@ -1036,31 +1013,13 @@
    "film": "https://cinetecadibologna.it/programmazione/proiezione/werwulf"
   },
   {
-   "cinema": "modernissimo",
-   "sala": null,
-   "title": "La dolce vita",
-   "director": "Federico Fellini",
-   "start": "2027-01-03T10:00+01:00",
-   "vos": false,
-   "tags": [
-    "Fellini 8½ | Domenica Matinée"
-   ],
-   "ita": true,
-   "buy": "https://modernissimo.cinetecabologna.18tickets.it/film/13298/a3fb0a7d-c233-4d53-8198-38f88de32041#theater-init",
-   "info": "https://cinetecadibologna.it/programmazione/proiezione/la-dolce-vita/?repeat=24181",
-   "image": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2023/05/dolce_vita.jpg",
-   "film": "https://cinetecadibologna.it/programmazione/proiezione/la-dolce-vita"
-  },
-  {
    "cinema": "jolly",
    "sala": null,
    "title": "The debut - La grande occasione",
    "director": "Jesse Eisenberg",
    "start": "2027-01-03T10:30+01:00",
    "vos": true,
-   "tags": [
-    "In prevendita"
-   ],
+   "tags": [],
    "buy": "https://jolly.popupcinema.18tickets.it/film/144259/0033d692-6a13-44c6-a669-e3fdf0a9f7a2#theater-init",
    "info": "https://jolly.popupcinema.18tickets.it/film/144259",
    "image": "https://cdn.18tickets.net/ccb/uploads/film/playbill/144259/standard_e5f6d0e4-2cd2-4406-ba97-c6a14e5bcb4f.jpg",
@@ -1094,6 +1053,22 @@
    "info": "https://medica.popupcinema.18tickets.it/film/142543",
    "image": "https://cdn.18tickets.net/ccb/uploads/film/playbill/142543/standard_cc5b7da8-104e-46a6-bea6-03ee9d230944.jpg",
    "film": "https://medica.popupcinema.18tickets.it/film/142543"
+  },
+  {
+   "cinema": "modernissimo",
+   "sala": null,
+   "title": "La dolce vita",
+   "director": "Federico Fellini",
+   "start": "2027-01-03T10:30+01:00",
+   "vos": false,
+   "tags": [
+    "Fellini 8½ | Domenica Matinée"
+   ],
+   "ita": true,
+   "buy": "https://modernissimo.cinetecabologna.18tickets.it/film/13298",
+   "info": "https://cinetecadibologna.it/programmazione/proiezione/la-dolce-vita/?repeat=24181",
+   "image": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2023/05/dolce_vita.jpg",
+   "film": "https://cinetecadibologna.it/programmazione/proiezione/la-dolce-vita"
   },
   {
    "cinema": "lumiere",
@@ -1144,9 +1119,7 @@
    "director": "Jesse Eisenberg",
    "start": "2027-01-03T14:45+01:00",
    "vos": true,
-   "tags": [
-    "In prevendita"
-   ],
+   "tags": [],
    "buy": "https://jolly.popupcinema.18tickets.it/film/144259/0ffaf484-ff65-455c-b6e6-e70f9a3ffdfa#theater-init",
    "info": "https://jolly.popupcinema.18tickets.it/film/144259",
    "image": "https://cdn.18tickets.net/ccb/uploads/film/playbill/144259/standard_e5f6d0e4-2cd2-4406-ba97-c6a14e5bcb4f.jpg",
@@ -1397,9 +1370,7 @@
    "director": "Jesse Eisenberg",
    "start": "2027-01-03T17:00+01:00",
    "vos": false,
-   "tags": [
-    "In prevendita"
-   ],
+   "tags": [],
    "buy": "https://jolly.popupcinema.18tickets.it/film/142542/4606f192-902e-4b96-a5ef-5a0facb84dab#theater-init",
    "info": "https://jolly.popupcinema.18tickets.it/film/142542",
    "image": "https://cdn.18tickets.net/ccb/uploads/film/playbill/142542/standard_8d639f72-74d7-4a83-a900-2c5b2eba1afc.jpg",
@@ -1637,9 +1608,7 @@
    "director": "Jesse Eisenberg",
    "start": "2027-01-03T19:15+01:00",
    "vos": false,
-   "tags": [
-    "In prevendita"
-   ],
+   "tags": [],
    "buy": "https://jolly.popupcinema.18tickets.it/film/142542/b008c600-4b80-4eae-b37a-fe18d39e9322#theater-init",
    "info": "https://jolly.popupcinema.18tickets.it/film/142542",
    "image": "https://cdn.18tickets.net/ccb/uploads/film/playbill/142542/standard_8d639f72-74d7-4a83-a900-2c5b2eba1afc.jpg",
@@ -1897,9 +1866,7 @@
    "director": "Jesse Eisenberg",
    "start": "2027-01-03T21:30+01:00",
    "vos": true,
-   "tags": [
-    "In prevendita"
-   ],
+   "tags": [],
    "buy": "https://jolly.popupcinema.18tickets.it/film/144259/20968f42-ab1f-4ca6-9a17-574f3eb6fba5#theater-init",
    "info": "https://jolly.popupcinema.18tickets.it/film/144259",
    "image": "https://cdn.18tickets.net/ccb/uploads/film/playbill/144259/standard_e5f6d0e4-2cd2-4406-ba97-c6a14e5bcb4f.jpg",
@@ -2014,9 +1981,7 @@
    "director": "Jesse Eisenberg",
    "start": "2027-01-04T14:45+01:00",
    "vos": false,
-   "tags": [
-    "In prevendita"
-   ],
+   "tags": [],
    "buy": "https://jolly.popupcinema.18tickets.it/film/142542/5aaaa0ff-6f7e-4ffa-a4cf-6ce082f0589e#theater-init",
    "info": "https://jolly.popupcinema.18tickets.it/film/142542",
    "image": "https://cdn.18tickets.net/ccb/uploads/film/playbill/142542/standard_8d639f72-74d7-4a83-a900-2c5b2eba1afc.jpg",
@@ -2103,7 +2068,7 @@
     "Fellini 8½"
    ],
    "ita": true,
-   "buy": "https://modernissimo.cinetecabologna.18tickets.it/film/15727?ref_date=2027-01-04",
+   "buy": "https://modernissimo.cinetecabologna.18tickets.it/film/15727",
    "info": "https://cinetecadibologna.it/programmazione/proiezione/luci-del-varieta/?repeat=24187",
    "image": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2024/01/cover-film-luci-varieta.png",
    "film": "https://cinetecadibologna.it/programmazione/proiezione/luci-del-varieta"
@@ -2235,9 +2200,7 @@
    "director": "Jesse Eisenberg",
    "start": "2027-01-04T17:00+01:00",
    "vos": true,
-   "tags": [
-    "In prevendita"
-   ],
+   "tags": [],
    "buy": "https://jolly.popupcinema.18tickets.it/film/144259/744a4db1-c8b3-4e76-952a-6c356d711222#theater-init",
    "info": "https://jolly.popupcinema.18tickets.it/film/144259",
    "image": "https://cdn.18tickets.net/ccb/uploads/film/playbill/144259/standard_e5f6d0e4-2cd2-4406-ba97-c6a14e5bcb4f.jpg",
@@ -2312,7 +2275,7 @@
     "Cinema del presente"
    ],
    "ita": false,
-   "buy": "https://modernissimo.cinetecabologna.18tickets.it/film/101952/c5ecff92-7ba4-4da0-bf53-8afe0524dd1b#theater-init",
+   "buy": "https://modernissimo.cinetecabologna.18tickets.it/film/101952",
    "info": "https://cinetecadibologna.it/programmazione/proiezione/mustang-2/?repeat=24190",
    "image": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/10/1784013747285-scaled.jpg",
    "film": "https://cinetecadibologna.it/programmazione/proiezione/mustang-2"
@@ -2475,9 +2438,7 @@
    "director": "Jesse Eisenberg",
    "start": "2027-01-04T19:15+01:00",
    "vos": false,
-   "tags": [
-    "In prevendita"
-   ],
+   "tags": [],
    "buy": "https://jolly.popupcinema.18tickets.it/film/142542/353d83d5-f206-4c39-8668-6ddecd8cc095#theater-init",
    "info": "https://jolly.popupcinema.18tickets.it/film/142542",
    "image": "https://cdn.18tickets.net/ccb/uploads/film/playbill/142542/standard_8d639f72-74d7-4a83-a900-2c5b2eba1afc.jpg",
@@ -2723,9 +2684,7 @@
    "director": "Jesse Eisenberg",
    "start": "2027-01-04T21:30+01:00",
    "vos": true,
-   "tags": [
-    "In prevendita"
-   ],
+   "tags": [],
    "buy": "https://jolly.popupcinema.18tickets.it/film/144259/e48fc64e-8d4c-43a3-aa88-0809843c37eb#theater-init",
    "info": "https://jolly.popupcinema.18tickets.it/film/144259",
    "image": "https://cdn.18tickets.net/ccb/uploads/film/playbill/144259/standard_e5f6d0e4-2cd2-4406-ba97-c6a14e5bcb4f.jpg",
@@ -2834,7 +2793,7 @@
     "Cinema del presente"
    ],
    "ita": true,
-   "buy": "https://cinetecabologna.18tickets.it/film/117032?ref_date=2027-01-05",
+   "buy": "https://cinetecabologna.18tickets.it/film/117032",
    "info": "https://cinetecadibologna.it/programmazione/proiezione/je-so-pazzo/?repeat=24180",
    "image": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/12/jesopazzo.png",
    "film": "https://cinetecadibologna.it/programmazione/proiezione/je-so-pazzo"
@@ -2872,9 +2831,7 @@
    "director": "Jesse Eisenberg",
    "start": "2027-01-05T14:45+01:00",
    "vos": true,
-   "tags": [
-    "In prevendita"
-   ],
+   "tags": [],
    "buy": "https://jolly.popupcinema.18tickets.it/film/144259/559939c0-c760-4979-ab4c-c1c869d3206c#theater-init",
    "info": "https://jolly.popupcinema.18tickets.it/film/144259",
    "image": "https://cdn.18tickets.net/ccb/uploads/film/playbill/144259/standard_e5f6d0e4-2cd2-4406-ba97-c6a14e5bcb4f.jpg",
@@ -2989,9 +2946,7 @@
    "director": "Jesse Eisenberg",
    "start": "2027-01-05T17:00+01:00",
    "vos": false,
-   "tags": [
-    "In prevendita"
-   ],
+   "tags": [],
    "buy": "https://jolly.popupcinema.18tickets.it/film/142542/b771f546-b024-4925-9b52-ed4347ce5d76#theater-init",
    "info": "https://jolly.popupcinema.18tickets.it/film/142542",
    "image": "https://cdn.18tickets.net/ccb/uploads/film/playbill/142542/standard_8d639f72-74d7-4a83-a900-2c5b2eba1afc.jpg",
@@ -3125,9 +3080,7 @@
    "director": "Jesse Eisenberg",
    "start": "2027-01-05T19:15+01:00",
    "vos": true,
-   "tags": [
-    "In prevendita"
-   ],
+   "tags": [],
    "buy": "https://jolly.popupcinema.18tickets.it/film/144259/6ab32c9c-0750-4740-a033-473b2ad13d37#theater-init",
    "info": "https://jolly.popupcinema.18tickets.it/film/144259",
    "image": "https://cdn.18tickets.net/ccb/uploads/film/playbill/144259/standard_e5f6d0e4-2cd2-4406-ba97-c6a14e5bcb4f.jpg",
@@ -3256,9 +3209,7 @@
    "director": "Jesse Eisenberg",
    "start": "2027-01-05T21:30+01:00",
    "vos": false,
-   "tags": [
-    "In prevendita"
-   ],
+   "tags": [],
    "buy": "https://jolly.popupcinema.18tickets.it/film/142542/21f0b2b3-a437-4fbf-b54b-224ad08fff51#theater-init",
    "info": "https://jolly.popupcinema.18tickets.it/film/142542",
    "image": "https://cdn.18tickets.net/ccb/uploads/film/playbill/142542/standard_8d639f72-74d7-4a83-a900-2c5b2eba1afc.jpg",
@@ -3350,9 +3301,7 @@
    "director": "Jesse Eisenberg",
    "start": "2027-01-06T10:30+01:00",
    "vos": true,
-   "tags": [
-    "In prevendita"
-   ],
+   "tags": [],
    "buy": "https://jolly.popupcinema.18tickets.it/film/144259/8cdc6008-b847-486c-8083-230ea33307bc#theater-init",
    "info": "https://jolly.popupcinema.18tickets.it/film/144259",
    "image": "https://cdn.18tickets.net/ccb/uploads/film/playbill/144259/standard_e5f6d0e4-2cd2-4406-ba97-c6a14e5bcb4f.jpg",
@@ -3409,9 +3358,7 @@
    "director": "Jesse Eisenberg",
    "start": "2027-01-06T14:45+01:00",
    "vos": false,
-   "tags": [
-    "In prevendita"
-   ],
+   "tags": [],
    "buy": "https://jolly.popupcinema.18tickets.it/film/142542/fe700bed-9948-4810-a077-795fbfa26858#theater-init",
    "info": "https://jolly.popupcinema.18tickets.it/film/142542",
    "image": "https://cdn.18tickets.net/ccb/uploads/film/playbill/142542/standard_8d639f72-74d7-4a83-a900-2c5b2eba1afc.jpg",
@@ -3528,9 +3475,7 @@
    "director": "Jesse Eisenberg",
    "start": "2027-01-06T17:00+01:00",
    "vos": true,
-   "tags": [
-    "In prevendita"
-   ],
+   "tags": [],
    "buy": "https://jolly.popupcinema.18tickets.it/film/144259/b4c5a02a-0822-47e1-ad71-5b7633e6bf78#theater-init",
    "info": "https://jolly.popupcinema.18tickets.it/film/144259",
    "image": "https://cdn.18tickets.net/ccb/uploads/film/playbill/144259/standard_e5f6d0e4-2cd2-4406-ba97-c6a14e5bcb4f.jpg",
@@ -3636,9 +3581,7 @@
    "director": "Jesse Eisenberg",
    "start": "2027-01-06T19:15+01:00",
    "vos": false,
-   "tags": [
-    "In prevendita"
-   ],
+   "tags": [],
    "buy": "https://jolly.popupcinema.18tickets.it/film/142542/4f21e4ec-669c-4c7f-828d-ae708a683d4c#theater-init",
    "info": "https://jolly.popupcinema.18tickets.it/film/142542",
    "image": "https://cdn.18tickets.net/ccb/uploads/film/playbill/142542/standard_8d639f72-74d7-4a83-a900-2c5b2eba1afc.jpg",
@@ -3740,9 +3683,7 @@
    "director": "Jesse Eisenberg",
    "start": "2027-01-06T21:30+01:00",
    "vos": true,
-   "tags": [
-    "In prevendita"
-   ],
+   "tags": [],
    "buy": "https://jolly.popupcinema.18tickets.it/film/144259/9cb7af18-420c-46bc-8ccb-60dff1abdb8f#theater-init",
    "info": "https://jolly.popupcinema.18tickets.it/film/144259",
    "image": "https://cdn.18tickets.net/ccb/uploads/film/playbill/144259/standard_e5f6d0e4-2cd2-4406-ba97-c6a14e5bcb4f.jpg",
@@ -3757,7 +3698,7 @@
    "vos": true,
    "tags": [],
    "ita": false,
-   "buy": "https://modernissimo.cinetecabologna.18tickets.it/film/100367?ref_date=2027-01-31",
+   "buy": "https://modernissimo.cinetecabologna.18tickets.it/film/100367",
    "info": "https://cinetecadibologna.it/programmazione/proiezione/wild-horse-nine/?repeat=24201",
    "image": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/10/Wild-Horse-Nine.jpg",
    "film": "https://cinetecadibologna.it/programmazione/proiezione/wild-horse-nine"
@@ -3911,7 +3852,7 @@
     "Cinema del presente"
    ],
    "ita": true,
-   "buy": "https://modernissimo.cinetecabologna.18tickets.it/film/101952/c5ecff92-7ba4-4da0-bf53-8afe0524dd1b#theater-init",
+   "buy": "https://modernissimo.cinetecabologna.18tickets.it/film/101952",
    "info": "https://cinetecadibologna.it/programmazione/proiezione/mustang-2/?repeat=24208",
    "image": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2026/10/1784013747285-scaled.jpg",
    "film": "https://cinetecadibologna.it/programmazione/proiezione/mustang-2"
@@ -4071,7 +4012,7 @@
    "vos": true,
    "tags": [],
    "ita": false,
-   "buy": "https://cinetecabologna.18tickets.it/film/11328?ref_date=2027-01-10",
+   "buy": "https://cinetecabologna.18tickets.it/film/11328",
    "info": "https://cinetecadibologna.it/programmazione/proiezione/fargo/?repeat=24163",
    "image": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2022/10/fargo-1.jpg",
    "film": "https://cinetecadibologna.it/programmazione/proiezione/fargo"
@@ -4168,7 +4109,7 @@
     "Fellini 8½"
    ],
    "ita": true,
-   "buy": "https://modernissimo.cinetecabologna.18tickets.it/film/15727?ref_date=2027-01-04",
+   "buy": "https://modernissimo.cinetecabologna.18tickets.it/film/15727",
    "info": "https://cinetecadibologna.it/programmazione/proiezione/luci-del-varieta/?repeat=24188",
    "image": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2024/01/cover-film-luci-varieta.png",
    "film": "https://cinetecadibologna.it/programmazione/proiezione/luci-del-varieta"
@@ -4228,7 +4169,7 @@
    "vos": true,
    "tags": [],
    "ita": false,
-   "buy": "https://cinetecabologna.18tickets.it/film/11328?ref_date=2027-01-10",
+   "buy": "https://cinetecabologna.18tickets.it/film/11328",
    "info": "https://cinetecadibologna.it/programmazione/proiezione/fargo/?repeat=24164",
    "image": "https://cinetecadibologna.it/programmazione/wp-content/uploads/2022/10/fargo-1.jpg",
    "film": "https://cinetecadibologna.it/programmazione/proiezione/fargo"
@@ -4311,17 +4252,6 @@
   }
  ],
  "films": {
-  "https://jolly.popupcinema.18tickets.it/film/142542": {
-   "year": 2026,
-   "cast": "Julianne Moore, Paul Giamatti, Halle Bailey, Colton Ryan, Eldar İsgəndərov, K. Todd Freeman, Susan Blommaert, Jesse Eisenber... Trama Mona Friedman è una donna timida e riservata, abituata a una vita tranquilla. Tutto cambia quando viene scelta per entrare in una compagnia teatrale amatoriale. Spinta da un regista deciso a far emergere il suo talento, Mona scoprirà una passione inaspettata per la recitazione, trasformandosi in un'attrice determinata a difendere il proprio ruolo e la propria visione artistica. Info 105 min",
-   "plot": "Mona Friedman è una donna timida e riservata, abituata a una vita tranquilla. Tutto cambia quando viene scelta per entrare in una compagnia teatrale amatoriale. Spinta da un regista deciso a far emergere il suo talento, Mona scoprirà una passione inaspettata per la recitazione, trasformandosi in un'attrice determinata a difendere il proprio ruolo e la propria visione artistica.",
-   "genre": "Commedia, Musica, Dramma",
-   "duration": 105,
-   "trailer": "https://www.youtube.com/watch?v=UpLX64oyWqU",
-   "poster": "https://cdn.18tickets.net/ccb/uploads/film/playbill/142542/standard_8d639f72-74d7-4a83-a900-2c5b2eba1afc.jpg",
-   "fetched_at": "2026-12-29T00:47+01:00",
-   "wd_checked": true
-  },
   "https://cinetecadibologna.it/programmazione/proiezione/io-e-annie": {
    "country": "USA",
    "year": 1977,
@@ -4352,6 +4282,17 @@
    "duration": 98,
    "trailer": "https://www.youtube.com/watch?v=qxgWThuCrU8",
    "poster": "https://cdn.18tickets.net/ccb/uploads/film/playbill/144225/standard_ab0d15be-a1d7-40a9-9766-1645ed1d8ca1.jpg",
+   "fetched_at": "2026-12-29T00:47+01:00",
+   "wd_checked": true
+  },
+  "https://jolly.popupcinema.18tickets.it/film/142542": {
+   "year": 2026,
+   "cast": "Julianne Moore, Paul Giamatti, Halle Bailey, Colton Ryan, Eldar İsgəndərov, K. Todd Freeman, Susan Blommaert, Jesse Eisenber... Trama Mona Friedman è una donna timida e riservata, abituata a una vita tranquilla. Tutto cambia quando viene scelta per entrare in una compagnia teatrale amatoriale. Spinta da un regista deciso a far emergere il suo talento, Mona scoprirà una passione inaspettata per la recitazione, trasformandosi in un'attrice determinata a difendere il proprio ruolo e la propria visione artistica. Info 105 min",
+   "plot": "Mona Friedman è una donna timida e riservata, abituata a una vita tranquilla. Tutto cambia quando viene scelta per entrare in una compagnia teatrale amatoriale. Spinta da un regista deciso a far emergere il suo talento, Mona scoprirà una passione inaspettata per la recitazione, trasformandosi in un'attrice determinata a difendere il proprio ruolo e la propria visione artistica.",
+   "genre": "Commedia, Musica, Dramma",
+   "duration": 105,
+   "trailer": "https://www.youtube.com/watch?v=UpLX64oyWqU",
+   "poster": "https://cdn.18tickets.net/ccb/uploads/film/playbill/142542/standard_8d639f72-74d7-4a83-a900-2c5b2eba1afc.jpg",
    "fetched_at": "2026-12-29T00:47+01:00",
    "wd_checked": true
   },
